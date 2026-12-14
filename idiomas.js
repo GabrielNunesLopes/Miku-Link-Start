@@ -1,6 +1,13 @@
 /* Traduções da wiki. Cada linha: [português (original), inglês, espanhol].
    Linhas com tags (<b>, <kbd>, <a>) trocam o parágrafo inteiro e precisam do HTML igualzinho ao da página. */
 const TXT=[
+[`Os números já contam estes consumíveis em uso, e só valem enquanto o efeito dura.`,`The numbers already count these consumables in use, and only hold while the effect lasts.`,`Los números ya cuentan estos consumibles en uso, y solo valen mientras dura el efecto.`],
+[`sem consumíveis:`,`without consumables:`,`sin consumibles:`],
+[`Quanto vem da comida, da poção e da resina`,`How much comes from food, potion and resin`,`Cuánto viene de la comida, la poción y la resina`],
+[`Já está somado no total. Quando o efeito acaba, você perde essa parte.`,`Already included in the total. When the effect ends, you lose this part.`,`Ya está sumado en el total. Cuando termina el efecto, pierdes esta parte.`],
+[`Comida:`,`Food:`,`Comida:`],
+[`Poção:`,`Potion:`,`Poción:`],
+[`Resina da arma:`,`Weapon resin:`,`Resina del arma:`],
 [`Não existe uma meta certa no jogo.`,`There's no definitive meta in the game.`,`No existe una meta definitiva en el juego.`],
 [`Tem muita coisa, e eu ainda não tenho todos os itens, então pode faltar algum aqui ou ter uma opção melhor. Achou? Me chame no Discord e mande o print: ajuda muito, e você ganha crédito na wiki.`,`There's a lot out there, and I don't have every item yet, so one may be missing here or there may be a better option. Found one? Message me on Discord with a screenshot: it helps a lot, and you get credit on the wiki.`,`Hay muchísimas cosas, y todavía no tengo todos los objetos, así que puede faltar alguno aquí o haber una opción mejor. ¿Encontraste uno? Escríbeme por Discord con la captura: ayuda mucho, y te damos crédito en la wiki.`],
 [`Mandar no Discord`,`Send it on Discord`,`Enviar por Discord`],

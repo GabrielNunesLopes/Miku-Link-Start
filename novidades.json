@@ -1,30 +1,27 @@
-{"id":"b840b5387a99","em":"2026-12-14T20:11:43Z",
+{"id":"dcac58d73dc9","em":"2026-12-14T20:16:40Z",
   "en": {
-    "titulo": "New gear, and we want your help!",
+    "titulo": "Meta Builds: numbers with and without potions!",
     "itens": [
-      "🥋 **Nightrune Underarmor:** level 26, with +3% crit chance, +14 HP and +4% resist. It's now in the DPS Meta",
-      "🗡️ **Duskbrand:** the full recipe and where to make it",
-      "🌺 **Flowering Nepent:** now has its own page in the Bestiary",
-      "💬 **There's no definitive meta in the game:** I don't have every item yet, so something may be missing. Got one that's not on the wiki? Message abad0nz on Discord with a screenshot, and you get credit"
+      "🧪 **With consumables:** the build numbers count 1 food, 1 potion and 1 resin in use, and the page now says so",
+      "📉 **Without consumables:** each number also shows how much you keep when the effect ends. In the DPS Meta, crit chance goes from +26% to +21%",
+      "📋 **Full set total:** see how much comes from food, potion and resin alone"
     ]
   },
   "es": {
-    "titulo": "¡Equipo nuevo, y queremos tu ayuda!",
+    "titulo": "Meta Builds: ¡números con y sin pociones!",
     "itens": [
-      "🥋 **Nightrune Underarmor:** nivel 26, con +3% de probabilidad de crítico, +14 de HP y +4% de resistencia. Ya está en la Meta DPS",
-      "🗡️ **Duskbrand:** la receta completa y dónde hacerla",
-      "🌺 **Flowering Nepent:** ahora tiene su propia página en el Bestiario",
-      "💬 **No existe una meta definitiva en el juego:** todavía no tengo todos los objetos, así que puede faltar algo. ¿Tienes uno que no está en la wiki? Escríbele a abad0nz por Discord con la captura, y te damos crédito"
+      "🧪 **Con consumibles:** los números de las builds cuentan 1 comida, 1 poción y 1 resina en uso, y ahora la página lo avisa",
+      "📉 **Sin consumibles:** cada número también muestra cuánto te queda cuando termina el efecto. En la Meta DPS, el crítico pasa de +26% a +21%",
+      "📋 **Total del set completo:** mira cuánto viene solo de la comida, la poción y la resina"
     ]
   },
   "pt": {
-    "titulo": "Equipamento novo, e queremos a sua ajuda!",
+    "titulo": "Meta Builds: números com e sem poção!",
     "itens": [
-      "🥋 **Nightrune Underarmor:** nível 26, com +3% de chance de crítico, +14 de HP e +4% de resistência. Já está na Meta DPS",
-      "🗡️ **Duskbrand:** a receita completa e onde fazer",
-      "🌺 **Flowering Nepent:** agora tem página própria no Bestiário",
-      "💬 **Não existe uma meta certa no jogo:** eu ainda não tenho todos os itens, então pode faltar alguma coisa. Tem algum que não está na wiki? Chame o abad0nz no Discord com o print, e você ganha crédito"
+      "🧪 **Com consumíveis:** os números das builds contam 1 comida, 1 poção e 1 resina em uso, e agora a página avisa isso",
+      "📉 **Sem consumíveis:** cada número também mostra quanto sobra quando o efeito acaba. Na Meta DPS, o crítico vai de +26% para +21%",
+      "📋 **Total do set completo:** veja quanto vem só da comida, da poção e da resina"
     ]
   },
-  "botoes": [["🥋", "Gear", "gear"], ["🔨", "Meta Builds", "builds"], ["🌺", "Bestiary", "bestiary"]]
+  "botoes": [["🧪", "Meta Builds", "builds"]]
 }

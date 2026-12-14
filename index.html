@@ -9,7 +9,7 @@
 <meta name="description" content="Fan-made wiki for LINK START!, the open-world Roblox RPG: bestiary with drops, meta builds, build calculator, farm planner, weapons, armor, food, codes and tips.">
 <meta name="author" content="abad0nz">
 <!-- o publicar.ps1 troca "local" pela marca da versao -->
-<meta name="versao" content="ebbb02f6bb97">
+<meta name="versao" content="834015a0652c">
 <meta name="theme-color" content="#0a1120">
 <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
 <link rel="apple-touch-icon" href="img/icone.png">
@@ -370,7 +370,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset
 .kf div{background:var(--dark);color:#fff;border-radius:12px;padding:10px 14px;min-width:118px}
 .kf b{display:block;font-size:26px;line-height:1.1;color:#a9ceff;white-space:nowrap}
 .kf span{display:block;font-size:13.5px;font-weight:600}
-.kf small{display:block;font-size:12px;opacity:.75}.kf .pk{opacity:1;color:#ffd27a;margin-top:4px;max-width:210px;line-height:1.35}.kf .pk i{font-style:normal}.kf .pk strong{font-size:14px;white-space:nowrap}.msi{list-style:none;margin:6px 0 10px;padding:0;display:grid;gap:5px;font-size:13.5px}.card .msi li{margin:0;padding:0}.card .msi li::before{display:none}.msi i{font-style:normal;color:var(--mut)}
+.kf small{display:block;font-size:12px;opacity:.75}.kf .sc{opacity:1;color:#c6d6f2;margin-top:4px}.kf .sc i{font-style:normal}.kf .sc strong{white-space:nowrap}.kf .kfn{flex:1 1 100%;margin:0;font-size:14px;color:var(--mut)}.kf .kfn span{display:inline;font-size:inherit;font-weight:400}.kf .kfn b{display:inline;font-size:inherit;font-weight:600;color:var(--ink);white-space:normal}.kf .pk{opacity:1;color:#ffd27a;margin-top:4px;max-width:210px;line-height:1.35}.kf .pk i{font-style:normal}.kf .pk strong{font-size:14px;white-space:nowrap}.msi{list-style:none;margin:6px 0 10px;padding:0;display:grid;gap:5px;font-size:13.5px}.card .msi li{margin:0;padding:0}.card .msi li::before{display:none}.msi i{font-style:normal;color:var(--mut)}
 .bdg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:14px;align-items:start}
 @media(max-width:860px){.bdg{grid-template-columns:minmax(0,1fr)}}
 .bdg h3{margin:0 0 4px}
@@ -3254,9 +3254,11 @@ function mpeak(b,st){const l=memall(b).filter(n=>MCO[n]&&MCO[n][0]===st).map(n=>
  const mod=['chefe','pesado','combo','solo','grupo3','enxame'],ss=[...new Set(l.map(x=>x[3]).filter(s=>!mod.includes(s)))],c=(ss.length?ss:['']).map(s=>{const m=mod.filter(k=>!(s==='prim'&&k==='combo')&&l.some(x=>x[3]===k));return{v:sum(x=>x[3]===s||m.includes(x[3])),w:[s||(m.includes('combo')?'combo':''),s!=='esqp'&&m.includes('pesado')||(s==='queb'&&l.some(x=>x[0]==="King's Hammer"))?'pesado':'',m.includes('chefe')?'chefe':'',m.includes('solo')?'solo':'',m.includes('grupo3')?'grupo3':'',m.includes('enxame')?'enxame':''].filter(Boolean)}});
  return c.sort((a,z)=>z.v-a.v)[0]}
 const bnum=(v,p)=>(v<0?'':'+')+String(Math.round(v*100)/100).replace('.',',')+p;
-const kfH=b=>{const t=csum(cmeta(b.k));return b.key.filter(([s])=>!CORD.includes(s)||t.some(x=>x.n===s)).map(([s,l,m])=>{const o=t.find(x=>x.n===s),k=o&&mpeak(b,s);return`<div><b>${o?bnum(o.v,o.p):s}</b><span>${l}</span><small>${m}</small>${k?`<small class="pk"><i>até</i> <strong>${bnum(o.v+k.v,o.p)}</strong> ${k.w.map(x=>`<i>${MSI[x]}</i>`).join(', ')}</small>`:''}</div>`}).join('')};
-const totH=b=>{const t=csum(cmeta(b.k)).filter(o=>o.n!=='Attack'),c=memall(b).filter(n=>MCO[n]),li=s=>`<span data-src="${esc(s)}">${esc(tr(s))}</span>`;
- return`<small class="k">Total do set completo</small><ul class="sl">${t.map(o=>{const s=cfm(o.n,o.v,o.p);return`<li data-src="${esc(s)}">${esc(tr(s))}</li>`}).join('')}</ul><p class="mut">Soma armadura, raça, familiar, atributos, consumíveis e as memórias equipadas que valem sempre. A arma fica de fora porque os status dela são aleatórios.</p>${c.length?`<small class="k">Memórias que somam só na hora certa</small><ul class="msi">${c.map(n=>{const[s,v,w]=MCO[n];return`<li><b data-noi18n>${n}</b> ${li(cfm(s,v,s==='Speed'?'':'%'))} <i>${MSI[w]}</i></li>`}).join('')}</ul><p class="mut">O “até” lá em cima soma a melhor hora possível. É uma estimativa: ninguém confirmou se o jogo soma ou multiplica esses bônus.</p>`:''}`};
+/* os totais contam comida, poção e resina em uso; kfS é a mesma soma sem elas, para avisar a diferença */
+const kfS=b=>csum({...cmeta(b.k),food:'',pot:'',tar:''}),kfV=(l,o)=>{const x=l.find(y=>y.n===o.n&&y.p===o.p);return x?x.v:0},kfN=b=>{const o=cmeta(b.k),l=CCO.filter(([k])=>o[k]);return l.length?`<p class="kfn"><span>Os números já contam estes consumíveis em uso, e só valem enquanto o efeito dura.</span> ${l.map(([k,n])=>`<span>${n}:</span> <b data-noi18n>${o[k]}</b>`).join(' · ')}</p>`:''};
+const kfH=b=>{const t=csum(cmeta(b.k)),sc=kfS(b);return b.key.filter(([s])=>!CORD.includes(s)||t.some(x=>x.n===s)).map(([s,l,m])=>{const o=t.find(x=>x.n===s),k=o&&mpeak(b,s),z=o?kfV(sc,o):0;return`<div><b>${o?bnum(o.v,o.p):s}</b><span>${l}</span><small>${m}</small>${o&&Math.abs(o.v-z)>.001?`<small class="sc"><i>sem consumíveis:</i> <strong>${z?bnum(z,o.p):'0'}</strong></small>`:''}${k?`<small class="pk"><i>até</i> <strong>${bnum(o.v+k.v,o.p)}</strong> ${k.w.map(x=>`<i>${MSI[x]}</i>`).join(', ')}</small>`:''}</div>`}).join('')+(b.key.some(([s])=>{const o=t.find(x=>x.n===s);return o&&Math.abs(o.v-kfV(sc,o))>.001})?kfN(b):'')};
+const totH=b=>{const t=csum(cmeta(b.k)).filter(o=>o.n!=='Attack'),sc=kfS(b),dc=t.map(o=>({...o,v:o.v-kfV(sc,o)})).filter(o=>Math.abs(o.v)>.001),c=memall(b).filter(n=>MCO[n]),li=s=>`<span data-src="${esc(s)}">${esc(tr(s))}</span>`;
+ return`<small class="k">Total do set completo</small><ul class="sl">${t.map(o=>{const s=cfm(o.n,o.v,o.p);return`<li data-src="${esc(s)}">${esc(tr(s))}</li>`}).join('')}</ul><p class="mut">Soma armadura, raça, familiar, atributos, consumíveis e as memórias equipadas que valem sempre. A arma fica de fora porque os status dela são aleatórios.</p>${dc.length?`<small class="k">Quanto vem da comida, da poção e da resina</small><ul class="sl">${dc.map(o=>{const s=cfm(o.n,o.v,o.p);return`<li data-src="${esc(s)}">${esc(tr(s))}</li>`}).join('')}</ul><p class="mut">Já está somado no total. Quando o efeito acaba, você perde essa parte.</p>`:''}${c.length?`<small class="k">Memórias que somam só na hora certa</small><ul class="msi">${c.map(n=>{const[s,v,w]=MCO[n];return`<li><b data-noi18n>${n}</b> ${li(cfm(s,v,s==='Speed'?'':'%'))} <i>${MSI[w]}</i></li>`}).join('')}</ul><p class="mut">O “até” lá em cima soma a melhor hora possível. É uma estimativa: ninguém confirmou se o jogo soma ou multiplica esses bônus.</p>`:''}`};
 const bd={k:'sorte'};
 function renderBd(){
  $('bdk').innerHTML=BUILDS.map(b=>`<button type="button" role="tab" data-k="${b.k}" class="${b.k===bd.k?'on':''}" aria-selected="${b.k===bd.k}">${BIC[b.k]}${b.n}</button>`).join('');
@@ -4193,7 +4195,7 @@ renderMb();renderCt();hsMostra();
 })();
 }
 </script>
-<script src="idiomas.js?v=5ace3acd"></script>
+<script src="idiomas.js?v=d4737fa2"></script>
 <script>
 /* ===== idiomas: o português é o texto original; inglês e espanhol trocam os textos na hora, inclusive o que os scripts desenham depois ===== */
 {
