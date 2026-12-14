@@ -1,6 +1,12 @@
 /* Traduções da wiki. Cada linha: [português (original), inglês, espanhol].
    Linhas com tags (<b>, <kbd>, <a>) trocam o parágrafo inteiro e precisam do HTML igualzinho ao da página. */
 const TXT=[
+[`Use <b>1 comida, 1 poção e 1 resina</b> por vez. Dois do mesmo tipo não valem juntos.`,`Use <b>1 food, 1 potion and 1 resin</b> at a time. Two of the same type don't work together.`,`Usa <b>1 comida, 1 poción y 1 resina</b> a la vez. Dos del mismo tipo no funcionan juntos.`],
+[`Use estes`,`Use these`,`Usa estos`],
+[`Opções para trocar`,`Swap options`,`Opciones para cambiar`],
+[`Cada uma entra no lugar da que é do mesmo tipo: comida por comida, poção por poção.`,`Each one replaces the one of the same type: food for food, potion for potion.`,`Cada una reemplaza a la del mismo tipo: comida por comida, poción por poción.`],
+[`Comida para a criatura`,`Food for the creature`,`Comida para la criatura`],
+[`Cada poção soma 20 de Toxicidade, contando as de cura, e com 100 você fica paralisado: beba no máximo 4. O total do set conta 1 comida, 1 poção e 1 resina. Os cristais não somam Toxicidade.`,`Each potion adds 20 Toxicity, healing ones included, and at 100 you get paralysed: drink 4 at most. The set total counts 1 food, 1 potion and 1 resin. Crystals add no Toxicity.`,`Cada poción suma 20 de Toxicidad, incluidas las de curación, y con 100 quedas paralizado: bebe 4 como máximo. El total del set cuenta 1 comida, 1 poción y 1 resina. Los cristales no suman Toxicidad.`],
 [`Armas e armaduras têm limite de <b>100 por item</b> no Bazaar.`,`Weapons and armor have a limit of <b>100 per item</b> on the Bazaar.`,`Las armas y armaduras tienen un límite de <b>100 por objeto</b> en el Bazaar.`],
 [`Quem era Frontlines na beta ganhou nome personalizado.`,`BETA Frontlines players got custom names.`,`Quienes eran Frontlines en la beta recibieron un nombre personalizado.`],
 [`Algumas memórias permanentes apareciam como normais. Agora aparecem certo.`,`Some permanent memories showed up as normal ones. They now show correctly.`,`Algunas memorias permanentes aparecían como normales. Ahora se ven bien.`],
