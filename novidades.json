@@ -1,27 +1,30 @@
-{"id":"43978591fbff","em":"2026-12-14T19:34:22Z",
+{"id":"a2ac31937fad","em":"2026-12-14T19:50:36Z",
   "en": {
-    "titulo": "Christmas has come to the wiki!",
+    "titulo": "New build: Meta Tank!",
     "itens": [
-      "🎄 **SAO Christmas theme:** the castle is now a giant Christmas tree, with snow, lights and an aurora",
-      "🗡️ **Nicholas the Renegade:** the home page counts the days until the event, on Floor 49, December 24 to 26",
-      "⚙️ **Prefer the normal look?** There's a button at the bottom of the page to turn the theme off"
+      "🛡️ **Meta Tank:** hold the monster and protect your party. Full set: +189.8 HP, +22.75% resist and +0.6% HP regen",
+      "⚔️ **Warrior + greathammer:** you count as 2 players in a Deathblow, and Recoil parries without using SP",
+      "🃏 **Memories that work together:** Iron Will and Taurus Roar trigger at half HP, for +8.75% resist for 8 s",
+      "💬 **Tested it in game?** Tell us what worked, and we'll improve the build"
     ]
   },
   "es": {
-    "titulo": "¡Llegó la Navidad a la wiki!",
+    "titulo": "¡Nueva build: Meta Tank!",
     "itens": [
-      "🎄 **Tema navideño de SAO:** el castillo ahora es un árbol de Navidad gigante, con nieve, luces y aurora",
-      "🗡️ **Nicholas the Renegade:** la página de inicio cuenta los días para el evento, en el Piso 49, del 24 al 26 de diciembre",
-      "⚙️ **¿Prefieres el aspecto normal?** Hay un botón al final de la página para desactivar el tema"
+      "🛡️ **Meta Tank:** aguanta al monstruo y protege a tu grupo. Set completo: +189,8 de HP, +22,75% de resistencia y +0,6% de regeneración de HP",
+      "⚔️ **Warrior + martillón:** cuentas como 2 jugadores en el Deathblow, y Recoil hace parry sin gastar SP",
+      "🃏 **Memorias que combinan:** Iron Will y Taurus Roar se activan a la mitad del HP, con +8,75% de resistencia durante 8 s",
+      "💬 **¿La probaste en el juego?** Cuéntanos qué funcionó y mejoramos la build"
     ]
   },
   "pt": {
-    "titulo": "O Natal chegou na wiki!",
+    "titulo": "Build nova: Meta Tank!",
     "itens": [
-      "🎄 **Tema de Natal do SAO:** o castelo virou uma árvore de Natal gigante, com neve, luzes e aurora",
-      "🗡️ **Nicholas the Renegade:** a tela inicial conta os dias para o evento, no Andar 49, de 24 a 26 de dezembro",
-      "⚙️ **Prefere o visual normal?** Tem um botão no fim da página para desligar o tema"
+      "🛡️ **Meta Tank:** segure o monstro e proteja o seu grupo. Set completo: +189,8 de HP, +22,75% de resistência e +0,6% de regen de HP",
+      "⚔️ **Warrior + martelão:** você conta como 2 jogadores no Deathblow, e a Recoil apara sem gastar SP",
+      "🃏 **Memórias que combinam:** a Iron Will e a Taurus Roar ativam na metade do HP, com +8,75% de resistência por 8 s",
+      "💬 **Testou no jogo?** Conta para a gente o que funcionou, que a build melhora"
     ]
   },
-  "botoes": [["🎄", "Wiki", ""]]
+  "botoes": [["🛡️", "Meta Builds", "builds"]]
 }
