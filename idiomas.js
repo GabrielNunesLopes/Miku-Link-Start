@@ -2,7 +2,7 @@
    Linhas com tags (<b>, <kbd>, <a>) trocam o parágrafo inteiro e precisam do HTML igualzinho ao da página. */
 const TXT=[
 [`Procurando guilda?`,`Looking for a guild?`,`¿Buscas gremio?`],
-[`A Abadon's Path é a guilda do criador desta wiki. Se quiser subir os andares com a gente, chame no Discord.`,`Abadon's Path is the guild of this wiki's creator. If you want to climb the floors with us, say hi on Discord.`,`Abadon's Path es el gremio del creador de esta wiki. Si quieres subir los pisos con nosotros, escribe por Discord.`],
+[`A Abadon's Path é a guilda do criador desta wiki. Se quiser subir os andares com a gente, entre no nosso Discord.`,`Abadon's Path is the guild of this wiki's creator. If you want to climb the floors with us, join our Discord.`,`Abadon's Path es el gremio del creador de esta wiki. Si quieres subir los pisos con nosotros, entra en nuestro Discord.`],
 [`Entrar na guilda`,`Join the guild`,`Unirse al gremio`],
 [`Ainda não tem guilda? Se quiser, entre na <b>Abadon's Path</b>, do criador desta wiki.`,`No guild yet? If you like, join <b>Abadon's Path</b>, run by this wiki's creator.`,`¿Aún sin gremio? Si quieres, únete a <b>Abadon's Path</b>, del creador de esta wiki.`],
 [`O melhor conjunto para cada objetivo no nível 40, o máximo de hoje: armadura, raça, traço, atributos, familiar, memórias e consumíveis.`,`The best set for each goal at level 40, the current cap: armor, race, trait, attributes, familiar, memories and consumables.`,`El mejor conjunto para cada objetivo en el nivel 40, el máximo de hoy: armadura, raza, rasgo, atributos, familiar, memorias y consumibles.`],
