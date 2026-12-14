@@ -1,30 +1,30 @@
-{"id":"ed4ea714f133","em":"2026-12-14T20:38:21Z",
+{"id":"c97c6dc5591c","em":"2026-12-14T21:09:43Z",
   "en": {
-    "titulo": "Meta Builds reworked: trait, crit and shield!",
+    "titulo": "Shields now show their stats!",
     "itens": [
-      "🎴 **New trait:** DPS, Tank and Overall now use Jack of All Trades, which gives 100 points at level 40 instead of 80",
-      "⚔️ **DPS Meta:** with the best known blacksmith weapon (+10% crit chance and +20% crit damage), it reaches +36% chance and +35% crit damage. The page also shows the numbers without it",
-      "🛡️ **Tank Meta:** now with a one-handed sword and shield",
-      "📌 **Shields** only go with a one-handed sword, rapier or dagger"
+      "🛡️ **11 shields with stats:** HP, resist, posture reduction and more, in Gear and in the calculator",
+      "🌳 **Tank Meta:** with the Barkguard (level 26, Treant Sapling 1%), it goes to +212.8 HP and +26.25% resist",
+      "⚔️ **DPS Meta with a sword, rapier or dagger:** the Fangward adds +8% crit damage",
+      "📸 **The numbers come from the community Trello, from before the launch.** Is your shield different? Send abad0nz a screenshot on Discord"
     ]
   },
   "es": {
-    "titulo": "Meta Builds renovadas: ¡rasgo, crítico y escudo!",
+    "titulo": "¡Los escudos ahora muestran sus stats!",
     "itens": [
-      "🎴 **Rasgo nuevo:** DPS, Tank y General ahora usan Jack of All Trades, que da 100 puntos en el nivel 40 en vez de 80",
-      "⚔️ **Meta DPS:** con la mejor arma de herrero que conocemos (+10% de probabilidad y +20% de daño crítico), llega a +36% de probabilidad y +35% de daño crítico. La página también muestra los números sin ella",
-      "🛡️ **Meta Tank:** ahora con espada de una mano y escudo",
-      "📌 **El escudo** solo va con espada de una mano, estoque o daga"
+      "🛡️ **11 escudos con stats:** HP, resistencia, reducción de postura y más, en Equipo y en la calculadora",
+      "🌳 **Meta Tank:** con la Barkguard (nivel 26, Treant Sapling 1%), sube a +212,8 de HP y +26,25% de resistencia",
+      "⚔️ **Meta DPS con espada, estoque o daga:** la Fangward suma +8% de daño crítico",
+      "📸 **Los números vienen del Trello de la comunidad, de antes del lanzamiento.** ¿Tu escudo es diferente? Manda la captura a abad0nz por Discord"
     ]
   },
   "pt": {
-    "titulo": "Meta Builds refeitas: traço, crítico e escudo!",
+    "titulo": "Os escudos agora mostram os status!",
     "itens": [
-      "🎴 **Traço novo:** DPS, Tank e Geral agora usam o Jack of All Trades, que dá 100 pontos no nível 40 em vez de 80",
-      "⚔️ **Meta DPS:** com a melhor arma de ferreiro que conhecemos (+10% de chance e +20% de dano crítico), chega a +36% de chance e +35% de dano crítico. A página também mostra os números sem ela",
-      "🛡️ **Meta Tank:** agora com espada de uma mão e escudo",
-      "📌 **Escudo** só vai com espada de uma mão, rapieira ou adaga"
+      "🛡️ **11 escudos com status:** HP, resistência, redução de postura e mais, em Equipamentos e na calculadora",
+      "🌳 **Meta Tank:** com a Barkguard (nível 26, Treant Sapling 1%), vai para +212,8 de HP e +26,25% de resistência",
+      "⚔️ **Meta DPS com espada, rapieira ou adaga:** a Fangward soma +8% de dano crítico",
+      "📸 **Os números vêm do Trello da comunidade, de antes do lançamento.** O seu escudo é diferente? Mande o print para o abad0nz no Discord"
     ]
   },
-  "botoes": [["⚔️", "Meta Builds", "builds"], ["🛡️", "Gear", "gear"]]
+  "botoes": [["🛡️", "Gear", "gear"], ["⚔️", "Meta Builds", "builds"]]
 }
