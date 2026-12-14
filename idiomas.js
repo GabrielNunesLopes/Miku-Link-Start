@@ -1,6 +1,7 @@
 /* Traduções da wiki. Cada linha: [português (original), inglês, espanhol].
    Linhas com tags (<b>, <kbd>, <a>) trocam o parágrafo inteiro e precisam do HTML igualzinho ao da página. */
 const TXT=[
+[`Wiki atualizada.`,`Wiki updated.`,`Wiki actualizada.`],
 [`Vida do chefe por pessoa`,`Boss HP per player`,`Vida del jefe por persona`],
 [`Até 4 pessoas, o chefe tem a vida normal. Da 5ª em diante, cada pessoa soma <b>+25% de HP</b>.`,`With up to 4 people, the boss has its normal HP. From the 5th on, each person adds <b>+25% HP</b>.`,`Hasta 4 personas, el jefe tiene su vida normal. Desde la 5ª, cada persona suma <b>+25% de HP</b>.`],
 [`pessoas`,`people`,`personas`],

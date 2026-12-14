@@ -8,6 +8,8 @@
 <style>@keyframes wl{to{opacity:1}}.wl body>:is(header,main,footer,nav,.bar){opacity:0;animation:wl .01s 4s forwards}</style>
 <meta name="description" content="Fan-made wiki for LINK START!, the open-world Roblox RPG: bestiary with drops, meta builds, build calculator, farm planner, weapons, armor, food, codes and tips.">
 <meta name="author" content="abad0nz">
+<!-- o publicar.ps1 troca "local" pela marca da versao -->
+<meta name="versao" content="46f1b072cc5d">
 <meta name="theme-color" content="#0a1120">
 <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
 <link rel="apple-touch-icon" href="img/icone.png">
@@ -3771,6 +3773,39 @@ new MutationObserver(()=>{paintToc();paintTitle()}).observe(document.documentEle
   setTimeout(passo,s?(r%1000)+15:6e4)};
  quando();passo();new MutationObserver(quando).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})}
 {const r=rotaDe();go(r,{push:false});urlOk(r)}
+/* atualização sozinha: quando uma versão nova é publicada, a página recarrega e volta para o mesmo lugar.
+   O publicar.ps1 grava a marca da versão na meta "versao" e no versao.json. Não recarrega com janela aberta nem com texto por enviar. */
+{const VER=document.querySelector('meta[name=versao]').content,SS=(k,v)=>{try{if(v===undefined)return JSON.parse(sessionStorage.getItem(k)||'null');if(v===null)sessionStorage.removeItem(k);else sessionStorage.setItem(k,JSON.stringify(v))}catch(_){return null}};
+ const marcos=()=>PG?[...$(PG).querySelectorAll('h2,h3,h4,[data-f]')]:[],nomeDe=e=>e.tagName+(e.textContent||'').trim().slice(0,50);
+ /* volta: páginas, filtros e rolagem de antes */
+ const volta=SS('ls-volta');SS('ls-volta',null);
+ if(volta&&Date.now()-volta.t<6e4){try{
+   if(B[volta.st.floor]&&find(volta.st.id)){Object.assign(st,volta.st);[...$('filt').children].forEach(x=>x.classList.toggle('on',x.dataset.v===st.filt));draw()}
+   if(BUILDS.some(b=>b.k===volta.bd)){bd.k=volta.bd;renderBd()}
+   for(const[id,v]of volta.fl){const b=[...$(id).children].find(x=>(x.dataset.k||x.dataset.v||x.dataset.c)===v);if(b&&!b.classList.contains('on'))b.click()}
+   if(PTS[volta.px.p]){Object.assign(px,volta.px);renderPx()}}catch(_){}
+  let mexeu=false;const para=()=>mexeu=true;for(const n of['wheel','touchstart','keydown','pointerdown'])addEventListener(n,para,{passive:true,once:true});
+  const desce=()=>{if(mexeu)return;let y=volta.y;if(volta.a){const l=marcos(),c=l[volta.a.i],e=c&&nomeDe(c)===volta.a.n?c:l.find(x=>nomeDe(x)===volta.a.n);if(e&&e.getClientRects().length)y=e.getBoundingClientRect().top+scrollY-volta.a.d}scrollTo({top:y,behavior:'instant'})};
+  addEventListener('DOMContentLoaded',()=>{desce();requestAnimationFrame(desce);setTimeout(()=>say('Wiki atualizada.'),500)});addEventListener('load',()=>{desce();setTimeout(desce,400)})}
+ if(LIMPO&&VER!=='local'){
+  let nova='',ult=Date.now(),ocup=false,vez=0;const escr=new Set(),TXC='input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=number]),textarea';
+  for(const n of['pointerdown','pointermove','keydown','wheel','touchstart','touchmove','scroll'])addEventListener(n,()=>{ult=Date.now()},{passive:true,capture:true});
+  addEventListener('input',e=>{ult=Date.now();if(e.isTrusted&&e.target.matches&&e.target.matches(TXC))escr.add(e.target)},true);
+  const livre=()=>{if(document.querySelector('dialog[open]')||[...escr].some(e=>e.isConnected&&e.value))return false;if(document.hidden)return true;
+   const a=document.activeElement,s=getSelection();return(!s||s.isCollapsed)&&Date.now()-ult>(a&&a.matches('input,textarea,select')?3e4:3e3)};
+  const guarda=()=>{let a=null;const l=marcos(),i=l.findIndex(e=>e.getClientRects().length&&e.getBoundingClientRect().top>=90);if(i>=0)a={i,n:nomeDe(l[i]),d:l[i].getBoundingClientRect().top};
+   const on=id=>{const b=$(id).querySelector('.on');return[id,b?b.dataset.k||b.dataset.v||b.dataset.c:'']};
+   SS('ls-volta',{t:Date.now(),y:scrollY,a,st:{floor:st.floor,id:st.id,tab:st.tab,filt:st.filt},bd:bd.k,fl:['eqkind','eqcat','eqfl','alfl','fofl','mefl'].map(on),px:{...px}})};
+  const troca=async()=>{if(!nova||ocup||!livre())return;ocup=true;try{
+    /* só recarrega quando o endereço do site já entrega a versão nova; essa cópia fica guardada e o recarregar sai rápido */
+    const h=await(await fetch('/',{cache:'reload'})).text();
+    if(h.includes(`name="versao" content="${nova}"`)&&livre()){SS('ls-ver',{v:nova,t:Date.now()});guarda();location.reload();return}}catch(_){}
+   ocup=false;vez=Date.now()};
+  const olha=async()=>{try{const r=await fetch('/versao.json?t='+Math.floor(Date.now()/3e4),{cache:'no-store'});if(!r.ok)return;const v=(await r.json()).v,j=SS('ls-ver');
+    nova=typeof v==='string'&&/^[0-9a-f]{12}$/.test(v)&&v!==VER&&!(j&&j.v===v&&Date.now()-j.t<6e5)?v:''}catch(_){}};
+  setTimeout(olha,5e3);setInterval(()=>{if(!document.hidden)olha()},6e4);
+  setInterval(()=>{if(nova&&Date.now()-vez>2e4)troca()},1500);
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)olha().then(()=>{if(nova)troca()})})}}
 /* partículas */
 const cv=$('fx'),cx=cv.getContext('2d');let P=[],vis=true,raf=0;
 const size=()=>{const r=cv.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,1.5);cv.width=r.width*d;cv.height=r.height*d;cx.setTransform(d,0,0,d,0,0)};
@@ -4026,7 +4061,7 @@ renderMb();renderCt();hsMostra();
 })();
 }
 </script>
-<script src="idiomas.js?v=7499cf91"></script>
+<script src="idiomas.js?v=68719ea2"></script>
 <script>
 /* ===== idiomas: o português é o texto original; inglês e espanhol trocam os textos na hora, inclusive o que os scripts desenham depois ===== */
 {
