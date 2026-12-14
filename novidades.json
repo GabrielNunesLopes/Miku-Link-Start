@@ -1,27 +1,30 @@
-{"id":"dfb0b8ba2aaf","em":"2026-12-14T11:46:18Z",
+{"id":"2f056afe8bfe","em":"2026-12-14T12:39:28Z",
   "en": {
-    "titulo": "The wiki now updates itself!",
+    "titulo": "Moonshade set, shops and Floor 3 fish!",
     "itens": [
-      "🔄 **No more F5:** when a new version comes out, the open page refreshes by itself",
-      "📍 **Same spot:** you stay on the same page, with the same filters and build",
-      "📖 **News here:** every wiki update will now be posted in this channel"
+      "💥 **Moonshade set:** 3 crit pieces you can buy from Sereth, in Lyusula. The leggings are now in the DPS Meta",
+      "🛒 **Shop prices:** Faelis in Kales'Oh, and Sereth, Vaelis, Seyla and Druvan in Lyusula",
+      "🎣 **4 new fish:** Mistfin, Silverscale Salmon, Moss Pike and Mistfall Sturgeon",
+      "🙏 **Thanks to LooPer** for the fish and the Kales'Oh shop!"
     ]
   },
   "es": {
-    "titulo": "¡La wiki ahora se actualiza sola!",
+    "titulo": "¡Set Moonshade, tiendas y peces del Piso 3!",
     "itens": [
-      "🔄 **Sin F5:** cuando sale una versión nueva, la página abierta se recarga sola",
-      "📍 **En el mismo lugar:** sigues en la misma página, con los mismos filtros y build",
-      "📖 **Novedades aquí:** cada actualización de la wiki saldrá ahora en este canal"
+      "💥 **Set Moonshade:** 3 piezas de crítico que puedes comprar con Sereth, en Lyusula. Las leggings ya están en la Meta DPS",
+      "🛒 **Precios de tiendas:** Faelis en Kales'Oh, y Sereth, Vaelis, Seyla y Druvan en Lyusula",
+      "🎣 **4 peces nuevos:** Mistfin, Silverscale Salmon, Moss Pike y Mistfall Sturgeon",
+      "🙏 **¡Gracias a LooPer** por los peces y la tienda de Kales'Oh!"
     ]
   },
   "pt": {
-    "titulo": "A wiki agora se atualiza sozinha!",
+    "titulo": "Set Moonshade, lojas e peixes do Andar 3!",
     "itens": [
-      "🔄 **Sem F5:** quando sai uma versão nova, a página aberta recarrega sozinha",
-      "📍 **No mesmo lugar:** você continua na mesma página, com os mesmos filtros e build",
-      "📖 **Novidades aqui:** cada atualização da wiki agora sai neste canal"
+      "💥 **Set Moonshade:** 3 peças de crítico que dá para comprar com a Sereth, em Lyusula. A calça já está na Meta DPS",
+      "🛒 **Preços das lojas:** Faelis em Kales'Oh, e Sereth, Vaelis, Seyla e Druvan em Lyusula",
+      "🎣 **4 peixes novos:** Mistfin, Silverscale Salmon, Moss Pike e Mistfall Sturgeon",
+      "🙏 **Obrigado ao LooPer** pelos peixes e pela loja de Kales'Oh!"
     ]
   },
-  "botoes": [["📖", "Wiki", ""], ["⚔️", "Meta Builds", "builds"], ["🃏", "Memories", "memories"]]
+  "botoes": [["💥", "Meta Builds", "builds"], ["🛡️", "Gear", "gear"], ["🎣", "Fishing", "fishing"], ["🗺️", "Floor 3", "floors"]]
 }
