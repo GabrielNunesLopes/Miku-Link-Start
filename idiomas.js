@@ -1,6 +1,14 @@
 /* Traduções da wiki. Cada linha: [português (original), inglês, espanhol].
    Linhas com tags (<b>, <kbd>, <a>) trocam o parágrafo inteiro e precisam do HTML igualzinho ao da página. */
 const TXT=[
+[`O chefe de Natal chega ao <b>Andar 49</b>, de 24 a 26 de dezembro.`,`The Christmas boss comes to <b>Floor 49</b>, December 24 to 26.`,`El jefe de Navidad llega al <b>Piso 49</b>, del 24 al 26 de diciembre.`],
+[`No anime, ele aparece na véspera de Natal, embaixo de um pinheiro gigante. O nível, os drops e o horário no jogo ainda não foram divulgados.`,`In the anime, he shows up on Christmas Eve under a giant fir tree. His level, drops and time in the game haven't been announced yet.`,`En el anime, aparece en Nochebuena bajo un abeto gigante. Su nivel, sus drops y la hora en el juego aún no se han anunciado.`],
+[`Evento de Natal`,`Christmas event`,`Evento de Navidad`],
+[`dias para o evento`,`days until the event`,`días para el evento`],
+[`dia para o evento`,`day until the event`,`día para el evento`],
+[`Está acontecendo agora!`,`Happening now!`,`¡Está pasando ahora!`],
+[`Desligar o tema de Natal`,`Turn off the Christmas theme`,`Desactivar el tema de Navidad`],
+[`Ligar o tema de Natal`,`Turn on the Christmas theme`,`Activar el tema de Navidad`],
 [`Use <b>1 comida, 1 poção e 1 resina</b> por vez. Dois do mesmo tipo não valem juntos.`,`Use <b>1 food, 1 potion and 1 resin</b> at a time. Two of the same type don't work together.`,`Usa <b>1 comida, 1 poción y 1 resina</b> a la vez. Dos del mismo tipo no funcionan juntos.`],
 [`Use estes`,`Use these`,`Usa estos`],
 [`Opções para trocar`,`Swap options`,`Opciones para cambiar`],

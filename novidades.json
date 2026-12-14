@@ -1,27 +1,27 @@
-{"id":"8644e2cbfaa8","em":"2026-12-14T17:16:19Z",
+{"id":"43978591fbff","em":"2026-12-14T19:34:22Z",
   "en": {
-    "titulo": "Clearer consumables in the Meta Builds!",
+    "titulo": "Christmas has come to the wiki!",
     "itens": [
-      "🍽️ **1 of each:** use 1 food, 1 potion and 1 resin at a time",
-      "✅ **Use these:** each build now shows what to use together, apart from the swap options",
-      "🃏 **Lord's Cleave: Headsman:** its strain is 5"
+      "🎄 **SAO Christmas theme:** the castle is now a giant Christmas tree, with snow, lights and an aurora",
+      "🗡️ **Nicholas the Renegade:** the home page counts the days until the event, on Floor 49, December 24 to 26",
+      "⚙️ **Prefer the normal look?** There's a button at the bottom of the page to turn the theme off"
     ]
   },
   "es": {
-    "titulo": "¡Consumibles más claros en las Meta Builds!",
+    "titulo": "¡Llegó la Navidad a la wiki!",
     "itens": [
-      "🍽️ **1 de cada uno:** usa 1 comida, 1 poción y 1 resina a la vez",
-      "✅ **Usa estos:** cada build ahora muestra qué usar junto, separado de las opciones para cambiar",
-      "🃏 **Lord's Cleave: Headsman:** su strain es 5"
+      "🎄 **Tema navideño de SAO:** el castillo ahora es un árbol de Navidad gigante, con nieve, luces y aurora",
+      "🗡️ **Nicholas the Renegade:** la página de inicio cuenta los días para el evento, en el Piso 49, del 24 al 26 de diciembre",
+      "⚙️ **¿Prefieres el aspecto normal?** Hay un botón al final de la página para desactivar el tema"
     ]
   },
   "pt": {
-    "titulo": "Consumíveis mais claros nas Meta Builds!",
+    "titulo": "O Natal chegou na wiki!",
     "itens": [
-      "🍽️ **1 de cada:** use 1 comida, 1 poção e 1 resina por vez",
-      "✅ **Use estes:** cada build agora mostra o que usar junto, separado das opções para trocar",
-      "🃏 **Lord's Cleave: Headsman:** o strain dela é 5"
+      "🎄 **Tema de Natal do SAO:** o castelo virou uma árvore de Natal gigante, com neve, luzes e aurora",
+      "🗡️ **Nicholas the Renegade:** a tela inicial conta os dias para o evento, no Andar 49, de 24 a 26 de dezembro",
+      "⚙️ **Prefere o visual normal?** Tem um botão no fim da página para desligar o tema"
     ]
   },
-  "botoes": [["🍽️", "Meta Builds", "builds"], ["🃏", "Memories", "memories"]]
+  "botoes": [["🎄", "Wiki", ""]]
 }

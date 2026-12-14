@@ -9,7 +9,7 @@
 <meta name="description" content="Fan-made wiki for LINK START!, the open-world Roblox RPG: bestiary with drops, meta builds, build calculator, farm planner, weapons, armor, food, codes and tips.">
 <meta name="author" content="abad0nz">
 <!-- o publicar.ps1 troca "local" pela marca da versao -->
-<meta name="versao" content="ef53b00e6f35">
+<meta name="versao" content="65b38a856749">
 <meta name="theme-color" content="#0a1120">
 <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
 <link rel="apple-touch-icon" href="img/icone.png">
@@ -661,7 +661,46 @@ main [hidden]{display:none!important}
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body class="home">
-<canvas id="sky" aria-hidden="true"></canvas><div id="dim" aria-hidden="true"></div>
+<style>
+/* ===== tema de Natal =====
+   Liga sozinho até 6 de janeiro de 2027 (window.NATAL, logo abaixo). Quem desligar fica com ls-natal=0.
+   O castelo vira a árvore: neve, pisca-pisca e estrela ficam no livingSky. */
+.natal{--fio:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='26'%3E%3Cpath d='M0 4Q60 18 120 8T240 4' fill='none' stroke='%232c3d63' stroke-width='1.6'/%3E%3Cpath d='M20.2 10h3.6v3h-3.6z' fill='%2326324e'/%3E%3Cellipse cx='22' cy='17' rx='3.2' ry='4.6' fill='%23ff5d6c'/%3E%3Cpath d='M50.2 11h3.6v3h-3.6z' fill='%2326324e'/%3E%3Cellipse cx='52' cy='18' rx='3.2' ry='4.6' fill='%23ffd37a'/%3E%3Cpath d='M82.2 8h3.6v3h-3.6z' fill='%2326324e'/%3E%3Cellipse cx='84' cy='15' rx='3.2' ry='4.6' fill='%2358d68d'/%3E%3Cpath d='M112.2 9h3.6v3h-3.6z' fill='%2326324e'/%3E%3Cellipse cx='114' cy='16' rx='3.2' ry='4.6' fill='%237cc4ff'/%3E%3Cpath d='M144.2 10h3.6v3h-3.6z' fill='%2326324e'/%3E%3Cellipse cx='146' cy='17' rx='3.2' ry='4.6' fill='%23ff5d6c'/%3E%3Cpath d='M174.2 9h3.6v3h-3.6z' fill='%2326324e'/%3E%3Cellipse cx='176' cy='16' rx='3.2' ry='4.6' fill='%23ffd37a'/%3E%3Cpath d='M206.2 9h3.6v3h-3.6z' fill='%2326324e'/%3E%3Cellipse cx='208' cy='16' rx='3.2' ry='4.6' fill='%2358d68d'/%3E%3C/svg%3E");--fio2:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='26'%3E%3Ccircle cx='22' cy='16' r='8' fill='%23ff5d6c' opacity='.35'/%3E%3Cpath d='M20.2 10h3.6v3h-3.6z' fill='%2326324e'/%3E%3Cellipse cx='22' cy='17' rx='3.2' ry='4.6' fill='%23ff5d6c'/%3E%3Ccircle cx='52' cy='17' r='8' fill='%23ffd37a' opacity='.35'/%3E%3Cpath d='M50.2 11h3.6v3h-3.6z' fill='%2326324e'/%3E%3Cellipse cx='52' cy='18' rx='3.2' ry='4.6' fill='%23ffd37a'/%3E%3Ccircle cx='84' cy='14' r='8' fill='%2358d68d' opacity='.35'/%3E%3Cpath d='M82.2 8h3.6v3h-3.6z' fill='%2326324e'/%3E%3Cellipse cx='84' cy='15' rx='3.2' ry='4.6' fill='%2358d68d'/%3E%3Ccircle cx='114' cy='15' r='8' fill='%237cc4ff' opacity='.35'/%3E%3Cpath d='M112.2 9h3.6v3h-3.6z' fill='%2326324e'/%3E%3Cellipse cx='114' cy='16' rx='3.2' ry='4.6' fill='%237cc4ff'/%3E%3Ccircle cx='146' cy='16' r='8' fill='%23ff5d6c' opacity='.35'/%3E%3Cpath d='M144.2 10h3.6v3h-3.6z' fill='%2326324e'/%3E%3Cellipse cx='146' cy='17' rx='3.2' ry='4.6' fill='%23ff5d6c'/%3E%3Ccircle cx='176' cy='15' r='8' fill='%23ffd37a' opacity='.35'/%3E%3Cpath d='M174.2 9h3.6v3h-3.6z' fill='%2326324e'/%3E%3Cellipse cx='176' cy='16' rx='3.2' ry='4.6' fill='%23ffd37a'/%3E%3Ccircle cx='208' cy='15' r='8' fill='%2358d68d' opacity='.35'/%3E%3Cpath d='M206.2 9h3.6v3h-3.6z' fill='%2326324e'/%3E%3Cellipse cx='208' cy='16' rx='3.2' ry='4.6' fill='%2358d68d'/%3E%3C/svg%3E");--gorro:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 50 38'%3E%3Cpath d='M7 28C8 12 18 3 30 4c8 .6 13 7 14 16-4-5-7-6-9-5l5 13z' fill='%23d22f43'/%3E%3Cpath d='M30 4c8 .6 13 7 14 16-4-5-7-6-9-5z' fill='%23a41f31'/%3E%3Crect x='3' y='26' width='41' height='9' rx='4.500' fill='%23fff'/%3E%3Ccircle cx='44' cy='22' r='5' fill='%23fff'/%3E%3C/svg%3E");--monte:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='16'%3E%3Cpath d='M0 5C14 1 26 1 40 4S70 0 88 2s26 4 44 1 34-2 50 1 38-1 58 1V9c-8 0-9 5-16 5s-9-4-18-4-12 3-20 3-12-4-22-4-13 6-22 6-12-5-22-5-14 2-24 2-12-3-20-3-11 5-20 5-12-4-18-5S8 9 0 9z' fill='%23fff'/%3E%3Cpath d='M0 9c8 0 14-1 20 0s9 5 18 5 12-5 20-5 10 3 20 3 14-2 24-2 13 5 22 5 12-6 22-6 14 4 22 4 11-3 20-3 11 4 18 4 8-5 16-5' transform='translate(0 -1)' fill='none' stroke='%23b9cdea' stroke-width='1.4'/%3E%3C/svg%3E");--nr:#c8283c;--ng:#1d7a49;--no:#ffd37a}
+.natal #ing stop:nth-child(1){stop-color:#ff5d6c}.natal #ing stop:nth-child(2){stop-color:#ffd37a}.natal #ing stop:nth-child(3){stop-color:#58d68d}
+.natal .tag,.natal .cta .btn.o{background:var(--nr);border-color:var(--nr);color:#fff}
+.natal .hero h1{background-image:linear-gradient(100deg,#fff 40%,#ffd37a 47%,#ff8d8d 53%,#fff 60%)}
+/* neve caindo atrás do conteúdo, em todas as páginas */
+.neve{display:none}.natal .neve{display:block;position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.neve i{position:absolute;left:0;right:0;top:-420px;bottom:0;background-size:420px 420px;animation:nvc 26s linear infinite;will-change:transform}
+.neve i:nth-child(1){opacity:.5;background-image:radial-gradient(circle,#fff 0 1px,transparent 1.800px),radial-gradient(circle,#fff 0 1.200px,transparent 2px),radial-gradient(circle,#dcebff 0 1px,transparent 1.800px),radial-gradient(circle,#fff 0 .900px,transparent 1.700px),radial-gradient(circle,#fff 0 1.100px,transparent 2px);background-position:31px 60px,190px 210px,300px 24px,110px 340px,372px 300px}
+.neve i:nth-child(2){opacity:.75;animation-duration:15s;animation-name:nvd;background-image:radial-gradient(circle,#fff 0 1.700px,transparent 3px),radial-gradient(circle,#fff 0 1.400px,transparent 2.600px),radial-gradient(circle,#e8f2ff 0 2px,transparent 3.600px);background-position:80px 120px,260px 320px,350px 90px}
+@keyframes nvc{to{transform:translate3d(0,420px,0)}}@keyframes nvd{50%{transform:translate3d(16px,210px,0)}to{transform:translate3d(0,420px,0)}}
+/* pisca-pisca pendurado na barra: só no topo da página, para não cobrir o texto */
+.natal .bar::before,.natal .bar::after{content:"";position:absolute;z-index:-1;left:16px;right:16px;top:calc(100% - 2px);height:26px;pointer-events:none;background:var(--fio) 0 0/240px 26px repeat-x;transition:opacity .35s}
+.natal .bar::after{background-image:var(--fio2);animation:pisca 2.400s ease-in-out infinite}
+.natal.rolou .bar::before,.natal.rolou .bar::after{opacity:0;animation:none}
+@keyframes pisca{50%{opacity:.15}}
+.natal body:not(.home) #crumb{padding-top:16px}
+/* gorro no jogador e no logo */
+.natal .plf::after,.natal .logo i::after{content:"";position:absolute;width:50px;height:38px;left:-11px;top:-17px;background:var(--gorro) center/contain no-repeat;transform:rotate(-16deg);filter:drop-shadow(0 2px 3px rgba(0,0,0,.4));pointer-events:none}
+.natal .logo i{position:relative}.natal .logo i::after{width:32px;height:24px;left:-8px;top:-10px}
+/* neve acumulada em cima dos cartões da tela inicial */
+.nat,.natal .hnow>*{position:relative}
+.natal .nat::before,.natal .hnow>*::before{content:"";position:absolute;z-index:2;left:12px;right:12px;top:-7px;height:16px;border-radius:8px;background:var(--monte) 0 0/240px 16px repeat-x;filter:drop-shadow(0 2px 2px rgba(5,12,32,.35));pointer-events:none}
+/* cartão do evento */
+.nat{display:grid;align-content:center;gap:6px;min-height:236px;margin-bottom:20px;padding:26px 46% 22px 24px;border:1px solid #35548c;border-radius:16px;background:#0c1a3c;color:#f2f6ff;isolation:isolate}
+.nat[hidden]{display:none}.nat .cena{position:absolute;inset:0;z-index:-1;border-radius:15px;overflow:hidden}.nat .cena svg{position:absolute;right:0;bottom:0;height:100%;min-height:236px;width:auto;aspect-ratio:640/250;-webkit-mask-image:linear-gradient(90deg,transparent,#000 46%);mask-image:linear-gradient(90deg,transparent,#000 46%)}
+.nat h2{font-size:clamp(24px,3.200vw,34px);font-weight:700}.nat p{margin:0;max-width:52ch}.nat .nk{justify-self:start;padding:2px 12px;border-radius:99px;background:#c8283c;font-weight:600;font-size:14px}.nat .nfr{color:#c3d1ee;font-size:15px}
+.nat .nd{display:flex;align-items:baseline;gap:8px;margin-top:4px;font-size:17px}.nat .nd b{font-size:34px;line-height:1.1;font-weight:700;color:#ffd37a;font-variant-numeric:tabular-nums}.nat .nd b:empty{display:none}
+.natb{border:0;background:none;padding:6px 0;color:var(--acck);font:inherit;font-size:14px;text-decoration:underline;text-underline-offset:3px;cursor:pointer}.natb:hover{color:#fff}.natb:focus-visible{outline:2px solid var(--acck);outline-offset:3px;border-radius:4px}
+.lz>*{animation:pisca 2.600s ease-in-out infinite}.lz>:nth-child(3n){animation-delay:-.900s}.lz>:nth-child(3n+1){animation-delay:-1.700s}
+@media(max-width:760px){.nat{padding:196px 18px 20px;min-height:0}.nat .cena svg{bottom:auto;top:0;height:216px;min-height:0;-webkit-mask-image:linear-gradient(#000 78%,transparent);mask-image:linear-gradient(#000 78%,transparent)}}
+</style>
+<script>
+/* tema de Natal: de agora até 6 de janeiro; o botão no rodapé desliga e liga */
+(()=>{let q=null;try{q=localStorage.getItem('ls-natal')}catch(_){}window.NATEPOCA=Date.now()<+new Date(2027,0,7);window.NATAL=window.NATEPOCA&&q!=='0';document.documentElement.classList.toggle('natal',window.NATAL)})();
+</script>
+<canvas id="sky" aria-hidden="true"></canvas><div id="dim" aria-hidden="true"></div><div class="neve" aria-hidden="true"><i></i><i></i></div>
 <div id="intro" aria-hidden="true" data-noi18n>
  <canvas></canvas>
  <div class="in0">
@@ -684,7 +723,7 @@ main [hidden]{display:none!important}
  const T={pt:['Conectando','Carregando a wiki','Tudo pronto','Toque para pular'],es:['Conectando','Cargando la wiki','Todo listo','Toca para saltar'],en:['Connecting','Loading the wiki','All set','Tap to skip']}[l]||['Connecting','Loading the wiki','All set','Tap to skip'];
  const q=s=>o.querySelector(s),st=q('.ins span'),pc=q('.ins b'),br=q('.inb i'),rg=q('.pg'),vd=[...o.querySelectorAll('.inv i')];
  q('small').textContent=T[3];q('.inl').innerHTML=[...'LINK START!'].map((c,i)=>`<span style="--i:${i}">${c}</span>`).join('');
- const cv=q('canvas'),g=cv.getContext('2d'),C=['#4c9bff','#7cc0ff','#31d3c0','#8cf05a','#ffd76a','#ff6b5e','#a58bff'];let W,H,k;
+ const cv=q('canvas'),g=cv.getContext('2d'),C=window.NATAL?['#ff5d6c','#ffffff','#58d68d','#ffd37a','#bfe0ff']:['#4c9bff','#7cc0ff','#31d3c0','#8cf05a','#ffd76a','#ff6b5e','#a58bff'];let W,H,k;
  const fit=()=>{k=Math.min(devicePixelRatio||1,1.5);W=cv.width=innerWidth*k;H=cv.height=innerHeight*k};fit();addEventListener('resize',fit);
  const novo=(s,z)=>{const a=Math.random()*6.283,r=.18+Math.random()*.95;s.x=Math.cos(a)*r;s.y=Math.sin(a)*r;s.z=z;s.c=C[Math.random()*C.length|0];s.w=.6+Math.random()*1.500;return s};
  const S=Array.from({length:innerWidth<700?110:190},()=>novo({},.15+Math.random()*1.85));
@@ -741,6 +780,7 @@ main [hidden]{display:none!important}
 <div id="none"><p>Nada encontrado com essa busca.</p><button type="button" class="btn o" data-add="">Adicione você mesmo</button></div>
 
 <div id="home">
+ <div class="nat" id="nat" hidden><div class="cena" aria-hidden="true"></div><span class="nk">Evento de Natal</span><h2 data-noi18n>Nicholas the Renegade</h2><p>O chefe de Natal chega ao <b>Andar 49</b>, de 24 a 26 de dezembro.</p><p class="nfr">No anime, ele aparece na véspera de Natal, embaixo de um pinheiro gigante. O nível, os drops e o horário no jogo ainda não foram divulgados.</p><div class="nd"><b id="natn" data-noi18n></b><span id="natt"></span></div></div>
  <div class="hnow">
   <div class="alert"><span class="pill o">Aviso oficial</span><div><b>O jogo foi lançado em 11 de dezembro, e todo personagem voltou ao nível 1.</b> Ficam os slots comprados, os rerolls de raça, as configurações e a guilda, e cada slot mantém a raça da beta. Chegaram as <a href="#memorias">Memórias</a>, o nível máximo 40 e o código <b>RELEASE</b>. O próximo plano é o evento de Natal do anime, <b>Nicholas the Renegade</b>, no Andar 49, de 24 a 26 de dezembro. <b>Patch 3.1:</b> a bolsa foi para 500 espaços e as armas tier Z ganharam regras novas. <a href="#mecanicas">Veja o que mudou</a>.</div></div>
  <div id="hcod"></div></div>
@@ -1407,7 +1447,7 @@ main [hidden]{display:none!important}
 </section>
 
 <nav id="pn" aria-label="Páginas"></nav>
-<footer><div class="cria"><span class="crn" aria-hidden="true">A</span><div><small>Wiki criada por</small><b data-noi18n>abad0nz</b></div><a class="btn" href="https://discord.com/users/315638619119419394" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.865-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.74 19.74 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.319 13.58.099 18.058a.082.082 0 0 0 .031.056 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.042-.106 13.1 13.1 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .078-.011c3.928 1.794 8.18 1.794 12.061 0a.074.074 0 0 1 .079.01c.12.099.246.198.373.292a.077.077 0 0 1-.007.128 12.3 12.3 0 0 1-1.873.891.077.077 0 0 0-.041.107c.36.698.772 1.363 1.225 1.993a.076.076 0 0 0 .084.029 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.055c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.029zM8.02 15.331c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg><span data-noi18n>Discord</span></a></div><p><a href="https://www.roblox.com/games/126607615038559/Link-Start" target="_blank" rel="noopener">Jogar no Roblox</a></p><p><b>LINK START! Fan Wiki</b> é feita por fãs, sem ligação com os criadores do jogo ou com o Roblox. Imagens das criaturas, raças e familiares: <a href="https://linkstart.fandom.com/wiki/LinkStart_Wiki">LinkStart Wiki (Fandom)</a>, licença CC BY-SA. As outras ilustrações são desta wiki. Informações da beta de dezembro de 2026, de prints do jogo e destas fontes: <a href="https://trello.com/b/RXPuVmHp/link-start-fan-made">Trello Link Start [Fan Made]</a> · <a href="https://linkstart.wiki/">linkstart.wiki</a> · <a href="https://link-start-game.wiki/">link-start-game.wiki</a> · <a href="https://www.treyexgaming.com/roblox-link-start-beginner-guide/">Treyex Gaming</a> · <a href="https://grindnstrat.com/link-start-weapon-tier-list/">Grind n Strat</a> · <a href="https://bloxidex.com/games/link-start/">Bloxidex</a></p></footer>
+<footer><div class="cria"><span class="crn" aria-hidden="true">A</span><div><small>Wiki criada por</small><b data-noi18n>abad0nz</b></div><a class="btn" href="https://discord.com/users/315638619119419394" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.865-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.74 19.74 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.319 13.58.099 18.058a.082.082 0 0 0 .031.056 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.042-.106 13.1 13.1 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .078-.011c3.928 1.794 8.18 1.794 12.061 0a.074.074 0 0 1 .079.01c.12.099.246.198.373.292a.077.077 0 0 1-.007.128 12.3 12.3 0 0 1-1.873.891.077.077 0 0 0-.041.107c.36.698.772 1.363 1.225 1.993a.076.076 0 0 0 .084.029 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.055c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.029zM8.02 15.331c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg><span data-noi18n>Discord</span></a></div><p><a href="https://www.roblox.com/games/126607615038559/Link-Start" target="_blank" rel="noopener">Jogar no Roblox</a></p><p><b>LINK START! Fan Wiki</b> é feita por fãs, sem ligação com os criadores do jogo ou com o Roblox. Imagens das criaturas, raças e familiares: <a href="https://linkstart.fandom.com/wiki/LinkStart_Wiki">LinkStart Wiki (Fandom)</a>, licença CC BY-SA. As outras ilustrações são desta wiki. Informações da beta de dezembro de 2026, de prints do jogo e destas fontes: <a href="https://trello.com/b/RXPuVmHp/link-start-fan-made">Trello Link Start [Fan Made]</a> · <a href="https://linkstart.wiki/">linkstart.wiki</a> · <a href="https://link-start-game.wiki/">link-start-game.wiki</a> · <a href="https://www.treyexgaming.com/roblox-link-start-beginner-guide/">Treyex Gaming</a> · <a href="https://grindnstrat.com/link-start-weapon-tier-list/">Grind n Strat</a> · <a href="https://bloxidex.com/games/link-start/">Bloxidex</a></p><button type="button" class="natb" id="natb" hidden></button></footer>
 </main>
 
 <dialog id="pk" aria-labelledby="pkt" tabindex="-1">
@@ -3222,18 +3262,21 @@ $('bdk').addEventListener('click',e=>{const x=e.target.closest('button[data-k]')
    Fundo fixo do site: castelo flutuante num mar de nuvens, desenhado na placa de vídeo.
    As cores passam devagar por quatro climas (CLIMA), sempre puxando para o azul.
    Sem WebGL, volta o desenho antigo do topo. */
-const CLIMA=[ /* alto do céu, meio, horizonte, nuvem na luz, nuvem na sombra */
+const CLIMA=window.NATAL?[['#040b26','#173d8c','#93bdf0','#f6faff','#33548f'],['#05152c','#125a6e','#a5e6d8','#f0fff9','#2b5b7b'],['#100c33','#43348c','#efb6c8','#fff3f1','#524a8c'],['#060d2c','#24489c','#ffdcae','#fff7e8','#41558f']]:[ /* alto do céu, meio, horizonte, nuvem na luz, nuvem na sombra */
  ['#050f30','#1f55cf','#9ccfff','#f1f8ff','#23468f'],
  ['#0b0d42','#3347cf','#c7a4f2','#f7e6ff','#3a3a94'],
  ['#03193c','#0f74bd','#86e6f5','#e8fdff','#175a8c'],
  ['#081046','#2f5edb','#ffc4b0','#fff0e6','#3c459c']];
 function castleTex(){
- const S=1024,mk=()=>{const c=document.createElement('canvas');c.width=c.height=S;return c.getContext('2d')},g=mk(),w=mk();
+ const S=1024,NT=window.NATAL,mk=()=>{const c=document.createElement('canvas');c.width=c.height=S;return c.getContext('2d')},g=mk(),w=mk(),nv=NT&&mk();
  let sd=77;const r=()=>(sd=sd*16807%2147483647)/2147483647,X=512,gr=v=>{const k=Math.max(0,Math.min(255,Math.round(v*255)));return`rgb(${k},${k},${k})`};
  /* luz vem da esquerda */
  const side=(x,hw,k=1)=>{const a=g.createLinearGradient(x-hw,0,x+hw,0);a.addColorStop(0,gr(.72*k));a.addColorStop(.16,gr(.98*k));a.addColorStop(.42,gr(.6*k));a.addColorStop(.75,gr(.24*k));a.addColorStop(1,gr(.14*k));return a};
  const band=(y0,y1,r0,r1,k)=>{const e0=r0*.13,e1=r1*.13;g.beginPath();g.moveTo(X-r0,y0);g.lineTo(X-r1,y1);g.ellipse(X,y1,r1,e1,0,Math.PI,0,true);g.lineTo(X+r0,y0);g.ellipse(X,y0,r0,e0,0,0,Math.PI,true);g.closePath();g.fillStyle=side(X,Math.max(r0,r1),k);g.fill()};
  const arc=(y,R,v,lw)=>{g.beginPath();g.ellipse(X,y,R,R*.13,0,Math.PI,0,true);g.strokeStyle=v;g.lineWidth=lw;g.stroke()};
+ /* Natal: faixa de neve na frente de um andar e cordão de luzes */
+ const neve=(y,R,h)=>{if(!NT)return;const n=Math.max(14,Math.round(R/4));nv.beginPath();for(let i=0;i<=n;i++){const u=-1+2*i/n,c=Math.sqrt(1-u*u)*R*.13;nv.lineTo(X+u*R,y+c-2)}for(let i=n;i>=0;i--){const u=-1+2*i/n,c=Math.sqrt(1-u*u)*R*.13;nv.lineTo(X+u*R,y+c+h*(.35+r()*.75))}nv.closePath();nv.fillStyle='#fff';nv.fill()};
+ const luzes=(y,R,h)=>{if(!NT)return;const n=Math.round(R/7);for(let i=0;i<n;i++){const u=-.96+1.92*(i+.5)/n,c=Math.sqrt(1-u*u)*R*.13,lx=X+u*R,ly=y+c+h*Math.abs(Math.sin(i*.9)),a=w.createRadialGradient(lx,ly,0,lx,ly,5.5);a.addColorStop(0,'#fff');a.addColorStop(.45,'#fff');a.addColorStop(1,'rgba(255,255,255,0)');w.fillStyle=a;w.fillRect(lx-6,ly-6,12,12)}};
  /* pedra de baixo */
  for(let k=0;k<3;k++)for(let i=0;i<30;i++){const u=(i+r()*.8)/30*2-1,hw=232-k*34,x=X+u*hw,len=(1-Math.abs(u)**1.5)*(150+k*42)*(.5+r()*.75)+24,b=13+r()*15,tw=(r()-.5)*18,lt=(u<0?.5-.2*u:.36-.28*u)*(.55+r()*.5)-k*.03;
   g.beginPath();g.moveTo(x-b,622);g.quadraticCurveTo(x-b*.6,622+len*.5,x+tw,622+len);g.quadraticCurveTo(x+b*.7,622+len*.45,x+b,622);g.fillStyle=gr(lt);g.fill();
@@ -3244,31 +3287,45 @@ function castleTex(){
  for(const d of [-1,1]){const k=d<0?1:.62;
   for(const[o,h]of [[318,74],[402,92],[448,104],[470,70]])spike(X+d*o,590,h*.82,5,k*.8);
   g.beginPath();g.moveTo(X+d*215,590);g.lineTo(X+d*492,588);g.lineTo(X+d*500,596);g.lineTo(X+d*470,604);g.lineTo(X+d*215,618);g.closePath();g.fillStyle=gr(.42*k);g.fill();
-  g.beginPath();g.moveTo(X+d*215,590);g.lineTo(X+d*492,588);g.lineTo(X+d*500,594);g.lineTo(X+d*215,600);g.closePath();g.fillStyle=gr(.9*k);g.fill();
+  g.beginPath();g.moveTo(X+d*215,590);g.lineTo(X+d*492,588);g.lineTo(X+d*500,594);g.lineTo(X+d*215,600);g.closePath();g.fillStyle=gr(.9*k);g.fill();if(NT){nv.fillStyle='#fff';nv.beginPath();nv.moveTo(X+d*215,588);nv.lineTo(X+d*496,587);for(let q=0;q<=24;q++)nv.lineTo(X+d*(496-q*11.7),594+r()*5);nv.closePath();nv.fill()}
   for(const[o,h]of [[292,66],[352,96],[428,124],[484,92]])spike(X+d*o,600,h,7,k)}
  /* saia */
  band(584,622,268,236,.62);
  for(let i=0;i<46;i++){const u=-1+i/45*2,a=Math.asin(u);g.beginPath();g.moveTo(X+u*266,586+Math.cos(a)*34);g.lineTo(X+u*235,622+Math.cos(a)*30);g.strokeStyle=gr(u<0?.2:.07);g.lineWidth=1.6;g.stroke()}
  band(548,584,200,268,1.02);for(let i=0;i<40;i++){const u=-1+i/39*2,c=Math.cos(Math.asin(u));g.beginPath();g.moveTo(X+u*200,549+c*26);g.lineTo(X+u*267,584+c*34);g.strokeStyle=gr(u<-.1?.5:.12);g.lineWidth=1.4;g.stroke()}
- arc(585,268,gr(.95),2);
+ arc(585,268,gr(.95),2);neve(550,203,24);neve(585,268,12);luzes(600,258,6);
  /* torre em camadas, de baixo para cima */
  const N=36,yb=560,yt=104,R=t=>16+178*Math.pow(t,.83);
  for(let i=N-1;i>=0;i--){const t0=i/N,t1=(i+1)/N,y0=yt+(yb-yt)*t0,y1=yt+(yb-yt)*t1,j=(r()-.5)*9*(.4+t1),big=i%6===5,R1=R(t1)+j+(big?9:0),R0=R1-(big?10:3)-r()*3,k=.72+r()*.36;
   band(y0,y1+1,R0,R1,k);
   const n=Math.round(R1/3.4);for(let q=0;q<n;q++){const u=-.97+1.94*(q+r()*.7)/n,c=Math.cos(Math.asin(u))*R1*.13;g.fillStyle=`rgba(0,0,0,${(.1+r()*.3).toFixed(2)})`;g.fillRect(X+u*R1,y0+c+2,1+r()*2.2,(y1-y0)*(.4+r()*.5))}
-  arc(y1,R1,`rgba(0,0,0,.62)`,2.4);arc(y0+1.5,R0,`rgba(255,255,255,${(.12+r()*.22).toFixed(2)})`,1.3);
+  arc(y1,R1,`rgba(0,0,0,.62)`,2.4);arc(y0+1.5,R0,`rgba(255,255,255,${(.12+r()*.22).toFixed(2)})`,1.3);neve(y0+1,R0,big?9:5.5);if(i>1&&i%4===1)luzes(y0+6,R1,5);
   if(i>2&&i%2===0){const m=Math.round(R1/8);for(let q=0;q<m;q++)if(r()>.42){const u=-.9+1.8*(q+r()*.6)/m,c=Math.cos(Math.asin(u))*R1*.13;w.fillStyle='#fff';w.fillRect(X+u*R1,y0+c+(y1-y0)*.34,2.4,4.6)}}
   if(big)for(let q=0;q<7;q++){const u=-.86+q*.287,c=Math.cos(Math.asin(u))*R1*.13,h=10+r()*12;spike(X+u*R1,y0+c+3,h,2.6,u<0?.9:.5)}}
  /* topo */
  band(84,106,9,16,1);spike(X,88,64,6,1);spike(X-13,104,28,3,.9);spike(X+13,104,28,3,.6);
  /* ilhas pequenas */
- for(const[x,y,s]of [[866,232,1],[150,404,.72]]){g.fillStyle=gr(.62);g.beginPath();g.ellipse(x,y,56*s,8*s,0,0,7);g.fill();
+ for(const[x,y,s]of [[866,232,1],[150,404,.72]]){g.fillStyle=gr(.62);g.beginPath();g.ellipse(x,y,56*s,8*s,0,0,7);g.fill();if(NT){nv.fillStyle='#fff';nv.beginPath();nv.ellipse(x,y-1,54*s,7*s,0,0,7);nv.fill()}
   for(let i=0;i<9;i++){const u=-.86+i*.215,l=(1-u*u)*(42+r()*26)*s;g.beginPath();g.moveTo(x+u*54*s-9*s,y+2);g.lineTo(x+u*40*s,y+l);g.lineTo(x+u*54*s+9*s,y+2);g.fillStyle=gr((u<0?.5:.24)*(.7+r()*.5));g.fill()}
   spike(x-6*s,y,30*s,5*s,.95);spike(x+10*s,y,19*s,4*s,.8);w.fillStyle='#fff';w.fillRect(x-7*s,y-12*s,2,4)}
- const a=g.getImageData(0,0,S,S),b=w.getImageData(0,0,S,S).data,o=a.data;for(let i=0;i<o.length;i+=4){o[i+1]=o[i+3]?b[i+3]:0;o[i+2]=0}return a}
+ const a=g.getImageData(0,0,S,S),b=w.getImageData(0,0,S,S).data,n=NT&&nv.getImageData(0,0,S,S).data,o=a.data;for(let i=0;i<o.length;i+=4){o[i+1]=o[i+3]?b[i+3]:0;o[i+2]=NT&&o[i+3]?n[i+3]:0}return a}
+function pinheiro(){
+ let sd=1224;const r=()=>(sd=sd*16807%2147483647)/2147483647,f=v=>v.toFixed(1),K=['#ff5d6c','#ffd37a','#58d68d','#8fd0ff'],cx=470;let s='',l='';
+ const arv=(x,y,h,c)=>{let o='';for(let k=0;k<4;k++){const t=y-h+h*.2*k,b=t+h*.38,w=h*(.1+.065*k);o=`<path d="M${f(x)} ${f(t)}L${f(x+w)} ${f(b)}H${f(x-w)}Z"/>`+o}return`<g fill="${c}">${o}</g>`};
+ for(let i=0;i<17;i++)s+=arv(i*42-12+r()*18,214,62+r()*46,'#1a3567');
+ for(let i=0;i<12;i++)s+=arv(i*60-20+r()*26,226,58+r()*40,'#12264e');
+ let a='';for(let k=7;k>=0;k--){const t=26+k*21,b=t+42,w=17+k*12.5,n=4+k,e=[];
+  for(let i=0;i<=n*2;i++){const u=1-i/n;e.push([cx+u*w,b+(i%2?-5:5)-Math.abs(u)*4+r()*3])}
+  a+=`<path d="M${cx} ${t}L${e.map(p=>f(p[0])+' '+f(p[1])).join('L')}Z" fill="url(#ntv)"/><path d="M${cx} ${t}L${f(cx+w)} ${f(e[0][1])}L${f(cx+w*.2)} ${f(b)}Z" fill="#06181c" opacity=".38"/>`;
+  for(let i=0;i<=n*2;i+=2){const[x,y]=e[i];a+=`<path d="M${f(x-8)} ${f(y-1)}Q${f(x)} ${f(y-9)} ${f(x+8)} ${f(y-1)}Q${f(x)} ${f(y+6)} ${f(x-8)} ${f(y-1)}Z" fill="${x>cx+w*.3?'#b7cbea':'#f3f8ff'}"/>`}
+  const m=3+k;for(let i=0;i<m;i++){const u=-.78+1.56*(i+.5)/m,x=cx+u*w,y=b-13+(1-u*u)*5,c=K[(i+k)%4];l+=`<g><circle cx="${f(x)}" cy="${f(y)}" r="6" fill="${c}" opacity=".32"/><circle cx="${f(x)}" cy="${f(y)}" r="2.300" fill="${c}"/></g>`}}
+ let nv='';for(let i=0;i<70;i++)nv+=`<circle cx="${f(r()*640)}" cy="${f(r()*230)}" r="${f(.6+r()*1.5)}" opacity="${f(.3+r()*.6)}"/>`;
+ /* quem espera: espadachim de casaco preto, de costas, na neve */
+ const eu=`<g transform="translate(352 176)"><ellipse cx="3" cy="55" rx="17" ry="3.500" fill="#7f9cc9" opacity=".6"/><path d="M-3 30L-4 54H1L2.500 36L5 54H10L8 30Z" fill="#070b16"/><path d="M-6 12Q2 7 10 12L14 47Q2 52-10 47Z" fill="#0b1120"/><path d="M2 13V48" stroke="#25345a" stroke-width="1"/><path d="M-6 12L-11 31L-8 32L-3 18ZM10 12L15 31L12 32L7 18Z" fill="#0b1120"/><path d="M-5 1Q-5-8 2-8T9 1Q9 8 2 9T-5 1Z" fill="#0a0d18"/><path d="M-6 3L-7-3L-3-8L1-10L6-9L10-3L10 4L7 2L4 6L1 3L-2 6Z" fill="#05070f"/><path d="M-7 4L11 34" stroke="#3b4d78" stroke-width="2.600" stroke-linecap="round"/><path d="M-11-2L-7 4M-10 5L-4 1.500" stroke="#c9d6ee" stroke-width="1.700" stroke-linecap="round"/></g>`;
+ return`<svg viewBox="0 0 640 250" preserveAspectRatio="xMaxYMax slice"><defs><linearGradient id="ntc" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#081230"/><stop offset=".6" stop-color="#1d3f7e"/><stop offset="1" stop-color="#5f86c4"/></linearGradient><linearGradient id="ntv" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#2a7a5a"/><stop offset="1" stop-color="#0f3d36"/></linearGradient><radialGradient id="ntl"><stop stop-color="#ffdf9a" stop-opacity=".75"/><stop offset="1" stop-color="#ffdf9a" stop-opacity="0"/></radialGradient></defs><rect width="640" height="250" fill="url(#ntc)"/><circle cx="580" cy="46" r="17" fill="#f3f7ff"/><circle cx="580" cy="46" r="34" fill="#cfe0ff" opacity=".16"/>${s}<circle cx="${cx}" cy="130" r="130" fill="url(#ntl)" opacity=".4"/><path d="M0 218Q160 200 320 214T640 208V250H0Z" fill="#dfeaff"/><path d="M0 234Q200 218 400 232T640 226V250H0Z" fill="#fff"/><rect x="${cx-8}" y="206" width="16" height="22" fill="#3a2a22"/><ellipse cx="${cx}" cy="229" rx="64" ry="6" fill="#9db8e2" opacity=".6"/>${a}<g class="lz">${l}</g><circle cx="${cx}" cy="24" r="26" fill="url(#ntl)"/><path d="M${cx} 8l4.500 10.500 11.500 1-8.700 7.500 2.600 11.200-9.900-5.900-9.900 5.900 2.600-11.200-8.700-7.500 11.500-1z" fill="#ffd95e"/>${eu}<g fill="#fff">${nv}</g></svg>`}
 function livingSky(){
  const cv=$('sky'),gl=cv.getContext('webgl',{alpha:false,antialias:false,powerPreference:'low-power'});if(!gl)return false;
- const VS='attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}',FS=`precision highp float;
+ const VS='attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}',FS=(window.NATAL?'#define NATAL\n':'')+`precision highp float;
 uniform vec2 R,K;uniform float T,C;uniform vec3 P[20];uniform sampler2D N,A;
 float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return texture2D(N,(i+f+.5)/256.).r;}
 float fb(vec2 p){float a=.5,s=0.;for(int i=0;i<5;i++){s+=a*n(p);p=mat2(1.6,1.2,-1.2,1.6)*p+7.3;a*=.5;}return s;}
@@ -3293,6 +3350,11 @@ void main(){
  /* estrela cadente */
  float sk=floor(T/8.),sf=fract(T/8.)*6.;vec2 s0=vec2(.25+.7*fract(sk*.618)*R.x/R.y,.05+.16*fract(sk*.37)),dr=normalize(vec2(-1.,.42));vec2 sv=vec2(X,v)-s0-dr*sf*.55;float al=dot(sv,-dr),pe=length(sv+dr*al);
  if(sf<1.&&al>0.)c+=vec3(1.)*exp(-pe*900.)*smoothstep(.16,0.,al)*sin(sf*3.14)*dk;
+#ifdef NATAL
+ /* aurora */
+ if(v<.44){float aw=fl(vec2(X*1.5+T*.015,T*.035)),av=fl(vec2((X+aw*.9)*5.5,T*.06)),ay=v-.17-.09*sin(X*2.3+T*.06)-aw*.10;
+ c+=mix(vec3(.10,.80,.52),vec3(.42,.30,.95),smoothstep(.02,-.14,ay))*smoothstep(.22,.72,av)*smoothstep(.07,-.01,ay)*smoothstep(-.26,-.02,ay)*.46;}
+#endif
  /* véus altos */
  float ve=fb(vec2(X*1.6+T*.008,v*6.5+2.));c=mix(c,mix(hor,lit,.4),smoothstep(.46,.82,ve)*.5*smoothstep(.62,.2,up)*smoothstep(-.1,.1,up));
  /* mar de nuvens em cinco camadas, com o castelo no meio */
@@ -3304,8 +3366,20 @@ void main(){
   c=mix(c,k,a);
   if(i==1){vec2 m=(px-K)/C+.5;if(m.x>0.&&m.x<1.&&m.y>0.&&m.y<1.){vec4 t=texture2D(A,m);if(t.a>.004){vec2 g=t.rg/t.a;
    float gl=pow(g.r,1.35);vec3 b=mix(top*.42+sha*.06,mix(lit,hor,.5)*vec3(1.,.95,.92),gl);b=mix(b,hor,.05+.30*smoothstep(.58,.84,m.y));b+=mid*.16*smoothstep(.62,1.,abs(m.x-.5)*2.+.35)*(1.-g.r);
-   b+=vec3(1.,.70,.32)*g.g*(.85+.3*sin(T*1.7+m.x*90.+m.y*60.));c=mix(c,b,t.a);}}}
+#ifdef NATAL
+   b=mix(b,mix(mix(top,sha,.8)+mid*.14,lit*.98,.12+.88*smoothstep(.74,.30,m.x)),t.b/t.a*.94);
+   float id=texture2D(N,(floor(m*vec2(82.,64.))+.5)/256.).g;vec3 fc=id<.34?vec3(1.,.76,.34):id<.56?vec3(1.,.22,.27):id<.78?vec3(.24,.92,.48):vec3(.45,.78,1.);
+   b=mix(b,fc*1.15,clamp(g.g*1.2,0.,1.)*(.72+.28*sin(T*2.2+id*50.)));
+#else
+   b+=vec3(1.,.70,.32)*g.g*(.85+.3*sin(T*1.7+m.x*90.+m.y*60.));
+#endif
+   c=mix(c,b,t.a);}}}
  }
+#ifdef NATAL
+ /* estrela no topo do castelo */
+ vec2 e=(px-K)/C+vec2(0.,.478);float el=length(e);
+ if(el<.5)c+=vec3(1.,.80,.40)*(exp(-el*42.)*1.1+exp(-el*13.)*.20+(exp(-abs(e.x)*420.-abs(e.y)*26.)+exp(-abs(e.y)*420.-abs(e.x)*34.))*.95)*(.88+.12*sin(T*2.6));
+#endif
  c*=mix(.80,1.,smoothstep(0.,.16,v));c+=(texture2D(N,px/256.).b-.5)/170.;
  gl_FragColor=vec4(c,1.);}`;
  const sh=(t,s)=>{const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))console.warn(gl.getShaderInfoLog(o));return o};
@@ -3322,7 +3396,7 @@ void main(){
  const paint=now=>{const w=cv.clientWidth,h=cv.clientHeight;if(!w||!h)return;const k=Math.min(1.25,devicePixelRatio||1)*q*Math.min(1,1320/w),W=Math.round(w*k),H=Math.round(h*k);if(cv.width!==W||cv.height!==H){cv.width=W;cv.height=H;gl.viewport(0,0,W,H)}
   const t=(now-t0)/1e3,nar=w<=1040,c=nar?Math.min(.74*h,.5*w+.26*h):Math.min(.80*h,.56*w);
   gl.uniform2f(uR,W,H);gl.uniform1f(uT,t);gl.uniform1f(uC,c*k);
-  gl.uniform2f(uK,(w<=600?.5:nar?.69:.715)*W,((w<=600?.095*h:nar?.055*h:.035*h)+c*.5+Math.sin(t*.5)*5-Math.min(scrollY,h)*.10)*k);gl.drawArrays(gl.TRIANGLES,0,3)};
+  gl.uniform2f(uK,(w<=600?.5:nar?.69:.715)*W,(Math.max(window.NATAL?88:0,w<=600?.095*h:nar?.055*h:.035*h)+c*.5+Math.sin(t*.5)*5-Math.min(scrollY,h)*.10)*k);gl.drawArrays(gl.TRIANGLES,0,3)};
  const loop=now=>{id=requestAnimationFrame(loop);
   /* se a placa não acompanha, baixa a resolução */
   if(prev&&now-prev<200){slow=slow*.95+(now-prev)*.05;if(slow>27&&q>.45){q*=.82;slow=16}}prev=now;
@@ -3788,6 +3862,11 @@ document.addEventListener('click',e=>{if(!e.target.closest('#tabs,#menub'))close
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){const g=document.querySelector('#tabs .g.open .gb')||($('tabs').classList.contains('open')&&$('menub'));closeNav();if(g)g.focus()}});
 /* ao trocar de idioma, refaz o que copia texto já traduzido */
 new MutationObserver(()=>{paintToc();paintTitle()}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+/* Natal: cartão do evento, botão do tema e pisca-pisca da barra */
+{const fase=d=>{const n=Math.round((new Date(2026,11,24)-new Date(d.getFullYear(),d.getMonth(),d.getDate()))/864e5);return n>0?[n,n===1?`dia para o evento`:`dias para o evento`]:n>-3?['',`Está acontecendo agora!`]:null},f=fase(new Date()),h=document.documentElement;
+ if(f){$('natn').textContent=f[0];$('natt').textContent=f[1];$('nat').hidden=false;$('nat').querySelector('.cena').innerHTML=pinheiro()}
+ if(window.NATEPOCA){const b=$('natb');b.textContent=window.NATAL?`Desligar o tema de Natal`:`Ligar o tema de Natal`;b.hidden=false;b.addEventListener('click',()=>{try{localStorage.setItem('ls-natal',window.NATAL?'0':'1')}catch(_){}location.reload()})}
+ if(window.NATAL){const r=()=>h.classList.toggle('rolou',scrollY>40);addEventListener('scroll',r,{passive:true});r()}}
 /* contador do lançamento: 11/12/2026 às 17h de Brasília (20:00 UTC); some sozinho 1 dia depois */
 {const FIM=Date.UTC(2026,11,11,20),p2=n=>String(n).padStart(2,'0');
  const quando=()=>{const l=document.documentElement.lang,nv=navigator.language||'',o={weekday:'long',day:'numeric',month:'long',hour:'numeric',minute:'2-digit',timeZoneName:'short'};
@@ -3836,14 +3915,16 @@ const cv=$('fx'),cx=cv.getContext('2d');let P=[],vis=true,raf=0;
 const size=()=>{const r=cv.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,1.5);cv.width=r.width*d;cv.height=r.height*d;cx.setTransform(d,0,0,d,0,0)};
 /* brilho desenhado uma vez só em sprites; cada quadro só copia a imagem (bem mais leve que shadowBlur) */
 const SPR=['110,180,255','220,232,255'].map(c=>{const o=document.createElement('canvas'),g=o.getContext('2d');o.width=o.height=48;g.translate(24,24);g.shadowColor=`rgba(${c},.9)`;g.shadowBlur=10;g.fillStyle=`rgb(${c})`;g.beginPath();g.moveTo(0,-10);g.lineTo(6,0);g.lineTo(0,10);g.lineTo(-6,0);g.fill();return o});
-const mk=(w,hh,y)=>({x:Math.random()*w,y:y??hh+10,s:2+Math.random()*5,v:.25+Math.random()*.7,a:Math.random()*6.28,va:(Math.random()-.5)*.04,o:.3+Math.random()*.6,c:Math.random()>.6?0:1});
+if(window.NATAL){const[a,b]=SPR.map(o=>{const g=o.getContext('2d');g.setTransform(1,0,0,1,0,0);g.shadowBlur=0;g.clearRect(0,0,48,48);g.translate(24,24);return g}),d=a.createRadialGradient(0,0,0,0,0,15);d.addColorStop(0,'#fff');d.addColorStop(.35,'rgba(255,255,255,.85)');d.addColorStop(1,'rgba(255,255,255,0)');a.fillStyle=d;a.fillRect(-24,-24,48,48);
+ b.strokeStyle='#fff';b.lineWidth=2.2;b.lineCap='round';for(let i=0;i<6;i++){b.rotate(Math.PI/3);b.beginPath();b.moveTo(0,0);b.lineTo(0,-19);b.moveTo(-5,-16);b.lineTo(0,-11);b.lineTo(5,-16);b.stroke()}}
+const mk=(w,hh,y)=>({x:Math.random()*w,y:y??(window.NATAL?-10:hh+10),s:2+Math.random()*5,v:.25+Math.random()*.7,a:Math.random()*6.28,va:(Math.random()-.5)*.04,o:.3+Math.random()*.6,c:Math.random()>.6?0:1});
 const tick=()=>{const w=cv.clientWidth,hh=cv.clientHeight,d=cv.width/(w||1);cx.setTransform(d,0,0,d,0,0);cx.clearRect(0,0,w,hh);
- for(const p of P){p.y-=p.v;p.x+=Math.sin(p.y/40)*.3;p.a+=p.va;if(p.y<-10)Object.assign(p,mk(w,hh));
+ for(const p of P){p.y-=window.NATAL?-1.5*p.v:p.v;p.x+=Math.sin(p.y/40)*.3;p.a+=p.va;if(p.y<-10||p.y>hh+10)Object.assign(p,mk(w,hh));
   const k=p.s/10,c=Math.cos(p.a)*d*k,n=Math.sin(p.a)*d*k;cx.globalAlpha=p.o;cx.setTransform(c,n,-n,c,p.x*d,p.y*d);cx.drawImage(SPR[p.c],-24,-24)}
  cx.setTransform(d,0,0,d,0,0);cx.globalAlpha=1;
  raf=vis&&!document.hidden?requestAnimationFrame(tick):0};
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&vis&&!raf&&!reduce)raf=requestAnimationFrame(tick)});
-if(!reduce){size();const w=cv.clientWidth,hh=cv.clientHeight;for(let i=0;i<44;i++)P.push(mk(w,hh,Math.random()*hh));
+if(!reduce){size();const w=cv.clientWidth,hh=cv.clientHeight;for(let i=0;i<(window.NATAL?80:44);i++)P.push(mk(w,hh,Math.random()*hh));
  const ro=new ResizeObserver(size);ro.observe(cv);
  const io=new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(vis&&!raf)raf=requestAnimationFrame(tick)});io.observe(cv);
  raf=requestAnimationFrame(tick)}
@@ -4086,7 +4167,7 @@ renderMb();renderCt();hsMostra();
 })();
 }
 </script>
-<script src="idiomas.js?v=7b665319"></script>
+<script src="idiomas.js?v=e124d76e"></script>
 <script>
 /* ===== idiomas: o português é o texto original; inglês e espanhol trocam os textos na hora, inclusive o que os scripts desenham depois ===== */
 {
