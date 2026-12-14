@@ -1,27 +1,30 @@
-{"id":"dcac58d73dc9","em":"2026-12-14T20:16:40Z",
+{"id":"ed4ea714f133","em":"2026-12-14T20:38:21Z",
   "en": {
-    "titulo": "Meta Builds: numbers with and without potions!",
+    "titulo": "Meta Builds reworked: trait, crit and shield!",
     "itens": [
-      "🧪 **With consumables:** the build numbers count 1 food, 1 potion and 1 resin in use, and the page now says so",
-      "📉 **Without consumables:** each number also shows how much you keep when the effect ends. In the DPS Meta, crit chance goes from +26% to +21%",
-      "📋 **Full set total:** see how much comes from food, potion and resin alone"
+      "🎴 **New trait:** DPS, Tank and Overall now use Jack of All Trades, which gives 100 points at level 40 instead of 80",
+      "⚔️ **DPS Meta:** with the best known blacksmith weapon (+10% crit chance and +20% crit damage), it reaches +36% chance and +35% crit damage. The page also shows the numbers without it",
+      "🛡️ **Tank Meta:** now with a one-handed sword and shield",
+      "📌 **Shields** only go with a one-handed sword, rapier or dagger"
     ]
   },
   "es": {
-    "titulo": "Meta Builds: ¡números con y sin pociones!",
+    "titulo": "Meta Builds renovadas: ¡rasgo, crítico y escudo!",
     "itens": [
-      "🧪 **Con consumibles:** los números de las builds cuentan 1 comida, 1 poción y 1 resina en uso, y ahora la página lo avisa",
-      "📉 **Sin consumibles:** cada número también muestra cuánto te queda cuando termina el efecto. En la Meta DPS, el crítico pasa de +26% a +21%",
-      "📋 **Total del set completo:** mira cuánto viene solo de la comida, la poción y la resina"
+      "🎴 **Rasgo nuevo:** DPS, Tank y General ahora usan Jack of All Trades, que da 100 puntos en el nivel 40 en vez de 80",
+      "⚔️ **Meta DPS:** con la mejor arma de herrero que conocemos (+10% de probabilidad y +20% de daño crítico), llega a +36% de probabilidad y +35% de daño crítico. La página también muestra los números sin ella",
+      "🛡️ **Meta Tank:** ahora con espada de una mano y escudo",
+      "📌 **El escudo** solo va con espada de una mano, estoque o daga"
     ]
   },
   "pt": {
-    "titulo": "Meta Builds: números com e sem poção!",
+    "titulo": "Meta Builds refeitas: traço, crítico e escudo!",
     "itens": [
-      "🧪 **Com consumíveis:** os números das builds contam 1 comida, 1 poção e 1 resina em uso, e agora a página avisa isso",
-      "📉 **Sem consumíveis:** cada número também mostra quanto sobra quando o efeito acaba. Na Meta DPS, o crítico vai de +26% para +21%",
-      "📋 **Total do set completo:** veja quanto vem só da comida, da poção e da resina"
+      "🎴 **Traço novo:** DPS, Tank e Geral agora usam o Jack of All Trades, que dá 100 pontos no nível 40 em vez de 80",
+      "⚔️ **Meta DPS:** com a melhor arma de ferreiro que conhecemos (+10% de chance e +20% de dano crítico), chega a +36% de chance e +35% de dano crítico. A página também mostra os números sem ela",
+      "🛡️ **Meta Tank:** agora com espada de uma mão e escudo",
+      "📌 **Escudo** só vai com espada de uma mão, rapieira ou adaga"
     ]
   },
-  "botoes": [["🧪", "Meta Builds", "builds"]]
+  "botoes": [["⚔️", "Meta Builds", "builds"], ["🛡️", "Gear", "gear"]]
 }
