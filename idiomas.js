@@ -1,6 +1,19 @@
 /* Traduções da wiki. Cada linha: [português (original), inglês, espanhol].
    Linhas com tags (<b>, <kbd>, <a>) trocam o parágrafo inteiro e precisam do HTML igualzinho ao da página. */
 const TXT=[
+[`Armas e armaduras têm limite de <b>100 por item</b> no Bazaar.`,`Weapons and armor have a limit of <b>100 per item</b> on the Bazaar.`,`Las armas y armaduras tienen un límite de <b>100 por objeto</b> en el Bazaar.`],
+[`Quem era Frontlines na beta ganhou nome personalizado.`,`BETA Frontlines players got custom names.`,`Quienes eran Frontlines en la beta recibieron un nombre personalizado.`],
+[`Algumas memórias permanentes apareciam como normais. Agora aparecem certo.`,`Some permanent memories showed up as normal ones. They now show correctly.`,`Algunas memorias permanentes aparecían como normales. Ahora se ven bien.`],
+[`A área do ninho das aranhas foi consertada.`,`The spider nest area was fixed.`,`Se arregló la zona del nido de arañas.`],
+[`O banco não fica mais preso na tela quando você abre por Memories.`,`The bank no longer gets stuck on screen when opened from Memories.`,`El banco ya no se queda atascado en la pantalla al abrirlo desde Memories.`],
+[`Os cristais de status em cima da cabeça não ficam mais pretos no Andar 1.`,`Overhead status crystals no longer show black on Floor 1.`,`Los cristales de estado sobre la cabeza ya no se ven negros en el Piso 1.`],
+[`Corrigido o erro que expulsava alguns jogadores ao entrar.`,`Fixed the error that kicked some players when joining.`,`Se corrigió el error que expulsaba a algunos jugadores al entrar.`],
+[`Menus novos`,`New menus`,`Menús nuevos`],
+[`Cada efeito de status tem a sua própria barra.`,`Each status effect has its own bar.`,`Cada efecto de estado tiene su propia barra.`],
+[`O menu de memórias ficou mais claro e ganhou um tutorial para quem está começando.`,`The memories menu is clearer and now has an intro for new players.`,`El menú de memorias es más claro y ahora tiene una introducción para quienes empiezan.`],
+[`As memórias aparecem melhor no Bazaar.`,`Memories are displayed better on the Bazaar.`,`Las memorias se ven mejor en el Bazaar.`],
+[`A tela de slots de personagem mudou.`,`The character slots screen changed.`,`Cambió la pantalla de slots de personaje.`],
+[`A carta de memória cai com um efeito visual novo.`,`Memory cards drop with a new visual effect.`,`Las cartas de memoria caen con un efecto visual nuevo.`],
 [`Lojas de Lyusula`,`Lyusula shops`,`Tiendas de Lyusula`],
 [`Os vendedores da cidade dos elfos negros, com os preços em Col. O set <b>Moonshade</b>, da Sereth, é de nível 18 e dá dano crítico.`,`The sellers of the dark elf town, with prices in Col. The <b>Moonshade</b> set, from Sereth, is level 18 and gives crit damage.`,`Los vendedores de la ciudad de los elfos oscuros, con los precios en Col. El set <b>Moonshade</b>, de Sereth, es de nivel 18 y da daño crítico.`],
 [`Ainda não sabemos se quem escolheu o lado de Kales'Oh consegue comprar aqui.`,`We don't know yet if players who chose the Kales'Oh side can buy here.`,`Aún no sabemos si quien eligió el lado de Kales'Oh puede comprar aquí.`],

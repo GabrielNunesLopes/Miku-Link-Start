@@ -1,30 +1,30 @@
-{"id":"2f056afe8bfe","em":"2026-12-14T12:39:28Z",
+{"id":"40c9c7bfa974","em":"2026-12-14T14:02:48Z",
   "en": {
-    "titulo": "Moonshade set, shops and Floor 3 fish!",
+    "titulo": "Patch 3.1 is complete on the wiki!",
     "itens": [
-      "💥 **Moonshade set:** 3 crit pieces you can buy from Sereth, in Lyusula. The leggings are now in the DPS Meta",
-      "🛒 **Shop prices:** Faelis in Kales'Oh, and Sereth, Vaelis, Seyla and Druvan in Lyusula",
-      "🎣 **4 new fish:** Mistfin, Silverscale Salmon, Moss Pike and Mistfall Sturgeon",
-      "🙏 **Thanks to LooPer** for the fish and the Kales'Oh shop!"
+      "🏪 **Bazaar:** weapons and armor have a limit of 100 per item",
+      "🖥️ **New menus:** one bar for each status effect and a clearer memories menu",
+      "🔧 **Fixes:** spider nest area, bank stuck on screen and the error when joining",
+      "📜 **Everything in one place:** open Mechanics and look for Patch 3.1"
     ]
   },
   "es": {
-    "titulo": "¡Set Moonshade, tiendas y peces del Piso 3!",
+    "titulo": "¡El Parche 3.1 está completo en la wiki!",
     "itens": [
-      "💥 **Set Moonshade:** 3 piezas de crítico que puedes comprar con Sereth, en Lyusula. Las leggings ya están en la Meta DPS",
-      "🛒 **Precios de tiendas:** Faelis en Kales'Oh, y Sereth, Vaelis, Seyla y Druvan en Lyusula",
-      "🎣 **4 peces nuevos:** Mistfin, Silverscale Salmon, Moss Pike y Mistfall Sturgeon",
-      "🙏 **¡Gracias a LooPer** por los peces y la tienda de Kales'Oh!"
+      "🏪 **Bazaar:** las armas y armaduras tienen un límite de 100 por objeto",
+      "🖥️ **Menús nuevos:** una barra para cada efecto de estado y un menú de memorias más claro",
+      "🔧 **Correcciones:** zona del nido de arañas, banco atascado en la pantalla y el error al entrar",
+      "📜 **Todo en un solo lugar:** abre Mecánicas y busca Patch 3.1"
     ]
   },
   "pt": {
-    "titulo": "Set Moonshade, lojas e peixes do Andar 3!",
+    "titulo": "Patch 3.1 completo na wiki!",
     "itens": [
-      "💥 **Set Moonshade:** 3 peças de crítico que dá para comprar com a Sereth, em Lyusula. A calça já está na Meta DPS",
-      "🛒 **Preços das lojas:** Faelis em Kales'Oh, e Sereth, Vaelis, Seyla e Druvan em Lyusula",
-      "🎣 **4 peixes novos:** Mistfin, Silverscale Salmon, Moss Pike e Mistfall Sturgeon",
-      "🙏 **Obrigado ao LooPer** pelos peixes e pela loja de Kales'Oh!"
+      "🏪 **Bazaar:** armas e armaduras têm limite de 100 por item",
+      "🖥️ **Menus novos:** uma barra para cada efeito de status e menu de memórias mais claro",
+      "🔧 **Correções:** ninho das aranhas, banco preso na tela e o erro ao entrar no jogo",
+      "📜 **Tudo num lugar só:** abra Mecânicas e procure Patch 3.1"
     ]
   },
-  "botoes": [["💥", "Meta Builds", "builds"], ["🛡️", "Gear", "gear"], ["🎣", "Fishing", "fishing"], ["🗺️", "Floor 3", "floors"]]
+  "botoes": [["📜", "Patch 3.1", "mechanics"]]
 }
