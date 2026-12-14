@@ -1,30 +1,33 @@
-{"id":"a2ac31937fad","em":"2026-12-14T19:50:36Z",
+{"id":"d516d1c9ae8a","em":"2026-12-14T20:02:24Z",
   "en": {
-    "titulo": "New build: Meta Tank!",
+    "titulo": "Better Meta Builds and a new accessory!",
     "itens": [
-      "🛡️ **Meta Tank:** hold the monster and protect your party. Full set: +189.8 HP, +22.75% resist and +0.6% HP regen",
-      "⚔️ **Warrior + greathammer:** you count as 2 players in a Deathblow, and Recoil parries without using SP",
-      "🃏 **Memories that work together:** Iron Will and Taurus Roar trigger at half HP, for +8.75% resist for 8 s",
-      "💬 **Tested it in game?** Tell us what worked, and we'll improve the build"
+      "📿 **Ancient Charm:** level 25 accessory with +12 HP, -3% skill cooldown and +3% crit chance. It's now in the DPS Meta, which reaches +26% crit chance",
+      "🔨 **King's Hammer:** with a greatsword or greathammer, it's now in the Luck Meta too, and the weapon tab shows which Character memories to use",
+      "🔄 **Switched weapons?** The build now always opens the best set for that weapon",
+      "⚒️ **Forging tip:** ask someone with the Blacksmith trait. Their weapons have a better chance of coming out Tier B, A or S",
+      "❓ **Know where to get the Ancient Charm?** Tell us!"
     ]
   },
   "es": {
-    "titulo": "¡Nueva build: Meta Tank!",
+    "titulo": "¡Meta Builds mejoradas y un accesorio nuevo!",
     "itens": [
-      "🛡️ **Meta Tank:** aguanta al monstruo y protege a tu grupo. Set completo: +189,8 de HP, +22,75% de resistencia y +0,6% de regeneración de HP",
-      "⚔️ **Warrior + martillón:** cuentas como 2 jugadores en el Deathblow, y Recoil hace parry sin gastar SP",
-      "🃏 **Memorias que combinan:** Iron Will y Taurus Roar se activan a la mitad del HP, con +8,75% de resistencia durante 8 s",
-      "💬 **¿La probaste en el juego?** Cuéntanos qué funcionó y mejoramos la build"
+      "📿 **Ancient Charm:** accesorio de nivel 25 con +12 de HP, -3% de recarga de skill y +3% de probabilidad de crítico. Ya está en la Meta DPS, que llega a +26% de crítico",
+      "🔨 **King's Hammer:** con mandoble o martillón, ahora también está en la Meta Suerte, y la pestaña del arma muestra qué memorias de Character usar",
+      "🔄 **¿Cambiaste de arma?** La build ahora siempre abre la mejor combinación para esa arma",
+      "⚒️ **Consejo de forja:** pídesela a alguien con el rasgo Blacksmith. Sus armas tienen más probabilidad de salir Tier B, A o S",
+      "❓ **¿Sabes dónde conseguir el Ancient Charm?** ¡Cuéntanos!"
     ]
   },
   "pt": {
-    "titulo": "Build nova: Meta Tank!",
+    "titulo": "Meta Builds melhores e um acessório novo!",
     "itens": [
-      "🛡️ **Meta Tank:** segure o monstro e proteja o seu grupo. Set completo: +189,8 de HP, +22,75% de resistência e +0,6% de regen de HP",
-      "⚔️ **Warrior + martelão:** você conta como 2 jogadores no Deathblow, e a Recoil apara sem gastar SP",
-      "🃏 **Memórias que combinam:** a Iron Will e a Taurus Roar ativam na metade do HP, com +8,75% de resistência por 8 s",
-      "💬 **Testou no jogo?** Conta para a gente o que funcionou, que a build melhora"
+      "📿 **Ancient Charm:** acessório de nível 25 com +12 de HP, -3% de recarga de skill e +3% de chance de crítico. Já está na Meta DPS, que chega a +26% de crítico",
+      "🔨 **King's Hammer:** com espadão ou martelão, agora também está na Meta Sorte, e a aba da arma mostra quais memórias de Character usar",
+      "🔄 **Trocou de arma?** A build agora sempre abre a melhor combinação para ela",
+      "⚒️ **Dica de forja:** peça a quem tem o traço Blacksmith. As armas dele têm mais chance de sair Tier B, A ou S",
+      "❓ **Sabe onde conseguir o Ancient Charm?** Conta para a gente!"
     ]
   },
-  "botoes": [["🛡️", "Meta Builds", "builds"]]
+  "botoes": [["🔨", "Meta Builds", "builds"], ["📿", "Gear", "gear"]]
 }
