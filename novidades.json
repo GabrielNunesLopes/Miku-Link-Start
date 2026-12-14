@@ -1,0 +1,27 @@
+{"id":"dfb0b8ba2aaf","em":"2026-12-14T11:46:18Z",
+  "en": {
+    "titulo": "The wiki now updates itself!",
+    "itens": [
+      "🔄 **No more F5:** when a new version comes out, the open page refreshes by itself",
+      "📍 **Same spot:** you stay on the same page, with the same filters and build",
+      "📖 **News here:** every wiki update will now be posted in this channel"
+    ]
+  },
+  "es": {
+    "titulo": "¡La wiki ahora se actualiza sola!",
+    "itens": [
+      "🔄 **Sin F5:** cuando sale una versión nueva, la página abierta se recarga sola",
+      "📍 **En el mismo lugar:** sigues en la misma página, con los mismos filtros y build",
+      "📖 **Novedades aquí:** cada actualización de la wiki saldrá ahora en este canal"
+    ]
+  },
+  "pt": {
+    "titulo": "A wiki agora se atualiza sozinha!",
+    "itens": [
+      "🔄 **Sem F5:** quando sai uma versão nova, a página aberta recarrega sozinha",
+      "📍 **No mesmo lugar:** você continua na mesma página, com os mesmos filtros e build",
+      "📖 **Novidades aqui:** cada atualização da wiki agora sai neste canal"
+    ]
+  },
+  "botoes": [["📖", "Wiki", ""], ["⚔️", "Meta Builds", "builds"], ["🃏", "Memories", "memories"]]
+}
