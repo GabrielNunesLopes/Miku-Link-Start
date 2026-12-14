@@ -1,33 +1,30 @@
-{"id":"d516d1c9ae8a","em":"2026-12-14T20:02:24Z",
+{"id":"b840b5387a99","em":"2026-12-14T20:11:43Z",
   "en": {
-    "titulo": "Better Meta Builds and a new accessory!",
+    "titulo": "New gear, and we want your help!",
     "itens": [
-      "📿 **Ancient Charm:** level 25 accessory with +12 HP, -3% skill cooldown and +3% crit chance. It's now in the DPS Meta, which reaches +26% crit chance",
-      "🔨 **King's Hammer:** with a greatsword or greathammer, it's now in the Luck Meta too, and the weapon tab shows which Character memories to use",
-      "🔄 **Switched weapons?** The build now always opens the best set for that weapon",
-      "⚒️ **Forging tip:** ask someone with the Blacksmith trait. Their weapons have a better chance of coming out Tier B, A or S",
-      "❓ **Know where to get the Ancient Charm?** Tell us!"
+      "🥋 **Nightrune Underarmor:** level 26, with +3% crit chance, +14 HP and +4% resist. It's now in the DPS Meta",
+      "🗡️ **Duskbrand:** the full recipe and where to make it",
+      "🌺 **Flowering Nepent:** now has its own page in the Bestiary",
+      "💬 **There's no definitive meta in the game:** I don't have every item yet, so something may be missing. Got one that's not on the wiki? Message abad0nz on Discord with a screenshot, and you get credit"
     ]
   },
   "es": {
-    "titulo": "¡Meta Builds mejoradas y un accesorio nuevo!",
+    "titulo": "¡Equipo nuevo, y queremos tu ayuda!",
     "itens": [
-      "📿 **Ancient Charm:** accesorio de nivel 25 con +12 de HP, -3% de recarga de skill y +3% de probabilidad de crítico. Ya está en la Meta DPS, que llega a +26% de crítico",
-      "🔨 **King's Hammer:** con mandoble o martillón, ahora también está en la Meta Suerte, y la pestaña del arma muestra qué memorias de Character usar",
-      "🔄 **¿Cambiaste de arma?** La build ahora siempre abre la mejor combinación para esa arma",
-      "⚒️ **Consejo de forja:** pídesela a alguien con el rasgo Blacksmith. Sus armas tienen más probabilidad de salir Tier B, A o S",
-      "❓ **¿Sabes dónde conseguir el Ancient Charm?** ¡Cuéntanos!"
+      "🥋 **Nightrune Underarmor:** nivel 26, con +3% de probabilidad de crítico, +14 de HP y +4% de resistencia. Ya está en la Meta DPS",
+      "🗡️ **Duskbrand:** la receta completa y dónde hacerla",
+      "🌺 **Flowering Nepent:** ahora tiene su propia página en el Bestiario",
+      "💬 **No existe una meta definitiva en el juego:** todavía no tengo todos los objetos, así que puede faltar algo. ¿Tienes uno que no está en la wiki? Escríbele a abad0nz por Discord con la captura, y te damos crédito"
     ]
   },
   "pt": {
-    "titulo": "Meta Builds melhores e um acessório novo!",
+    "titulo": "Equipamento novo, e queremos a sua ajuda!",
     "itens": [
-      "📿 **Ancient Charm:** acessório de nível 25 com +12 de HP, -3% de recarga de skill e +3% de chance de crítico. Já está na Meta DPS, que chega a +26% de crítico",
-      "🔨 **King's Hammer:** com espadão ou martelão, agora também está na Meta Sorte, e a aba da arma mostra quais memórias de Character usar",
-      "🔄 **Trocou de arma?** A build agora sempre abre a melhor combinação para ela",
-      "⚒️ **Dica de forja:** peça a quem tem o traço Blacksmith. As armas dele têm mais chance de sair Tier B, A ou S",
-      "❓ **Sabe onde conseguir o Ancient Charm?** Conta para a gente!"
+      "🥋 **Nightrune Underarmor:** nível 26, com +3% de chance de crítico, +14 de HP e +4% de resistência. Já está na Meta DPS",
+      "🗡️ **Duskbrand:** a receita completa e onde fazer",
+      "🌺 **Flowering Nepent:** agora tem página própria no Bestiário",
+      "💬 **Não existe uma meta certa no jogo:** eu ainda não tenho todos os itens, então pode faltar alguma coisa. Tem algum que não está na wiki? Chame o abad0nz no Discord com o print, e você ganha crédito"
     ]
   },
-  "botoes": [["🔨", "Meta Builds", "builds"], ["📿", "Gear", "gear"]]
+  "botoes": [["🥋", "Gear", "gear"], ["🔨", "Meta Builds", "builds"], ["🌺", "Bestiary", "bestiary"]]
 }
