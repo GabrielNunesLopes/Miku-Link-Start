@@ -1,56 +1,62 @@
-{"id":"98387bf4a8d2","em":"2026-12-15T06:14:37Z",
+{"id":"1451763f6ef5","em":"2026-12-15T11:54:55Z",
   "en": {
-    "titulo": "Patch 3.2 is on the wiki!",
+    "titulo": "Innate Prowess memories are on the wiki!",
     "itens": [
-      "📜 **Active Memories come from quests now:** 12 quests (blue ! over the NPC), rank I only. Bandages, Spare Flask, Decoy, Taunt and more are marked",
-      "🩹 **Bandages now heals 15% of max HP** over 2 s (it was 5.3%). It is in every Meta Build, DPS included",
-      "🛡️ **Counter Guard:** hold guard for 1 s to parry any hit",
-      "🧭 **Who teaches them:** Hazel (Bandages, level 8), Garrick (Counter Guard, 9), Aldric (Taunt, 10), Saska (Leap Clear, 14), Ilse (Spare Flask, 15) and Bertram (Whetstone Rest, 17)",
-      "🧪 **Spare Flask now repeats your potion at 50% strength** (it was 18%)",
-      "🗡️ **Katana M1 buff:** 13/13/13/19. The DPS Meta already uses the katana",
-      "💎 **Z weapons:** one extra stat doubled, and an S copy that can go in the bank",
-      "🛡️ **Parry level is back**, Thornbacks can't be interrupted by M1, and M opens the map (the menu is Tab)",
-      "📸 Do you know the 12 quests or Air Dash's effect? Send abad0nz a screenshot on Discord"
+      "⚔️ **7 innate Prowess memories**, shown with their rank I values",
+      "🎯 **Prowess 5:** Fighter's Instinct, +0.65% crit chance",
+      "🗡️ **Prowess 10:** Clean Strikes, +1.15% damage",
+      "💥 **Prowess 15:** Finishing Edge, +2.45% crit damage",
+      "🔨 **Prowess 20:** Heavy Blows, +3.15% posture damage",
+      "⚡ **Prowess 30:** Pressing On, +4.2% SP from light attack hits",
+      "🛡️ **Prowess 35:** Breaking Point, +3.6% damage to foes with broken posture",
+      "🔁 **Prowess 40:** Keep Cutting, each crit gives +0.45% crit chance for 3 s, up to 3 times",
+      "🐍 **New dagger memory:** Rapid Bite: The Hunt (Tier A). Shadow Stitch costs no SP within 2 s of Rapid Bite",
+      "📈 **Meta Builds updated:** Clean Strikes or Breaking Point in DPS, Luck and General, and The Hunt in every dagger build",
+      "📸 Got a Prowess memory from 45 up? Send abad0nz a screenshot on Discord"
     ]
   },
   "es": {
-    "titulo": "¡El Parche 3.2 ya está en la wiki!",
+    "titulo": "¡Las memorias innatas de Prowess ya están en la wiki!",
     "itens": [
-      "📜 **Las memorias activas ahora vienen de misiones:** 12 misiones (! azul sobre el NPC), solo rango I. Bandages, Spare Flask, Decoy, Taunt y más están marcadas",
-      "🩹 **Bandages ahora cura el 15% del HP máx.** en 2 s (antes era 5,3%). Está en todas las Meta Builds, DPS incluida",
-      "🛡️ **Counter Guard:** mantén la guardia 1 s para desviar cualquier golpe",
-      "🧭 **Quién las enseña:** Hazel (Bandages, nivel 8), Garrick (Counter Guard, 9), Aldric (Taunt, 10), Saska (Leap Clear, 14), Ilse (Spare Flask, 15) y Bertram (Whetstone Rest, 17)",
-      "🧪 **La Spare Flask ahora repite la poción con el 50% de fuerza** (antes 18%)",
-      "🗡️ **Mejora del M1 de la katana:** 13/13/13/19. La Meta DPS ya usa la katana",
-      "💎 **Armas Z:** un stat extra duplicado, y una copia S que se puede guardar en el banco",
-      "🛡️ **Volvió el nivel de parry**, el M1 ya no interrumpe al Thornback, y la M abre el mapa (el menú es Tab)",
-      "📸 ¿Conoces las 12 misiones o el efecto de Air Dash? Manda la captura a abad0nz por Discord"
+      "⚔️ **7 memorias innatas de Prowess**, con los valores del rango I",
+      "🎯 **Prowess 5:** Fighter's Instinct, +0,65% de probabilidad de crítico",
+      "🗡️ **Prowess 10:** Clean Strikes, +1,15% de daño",
+      "💥 **Prowess 15:** Finishing Edge, +2,45% de daño crítico",
+      "🔨 **Prowess 20:** Heavy Blows, +3,15% de daño de postura",
+      "⚡ **Prowess 30:** Pressing On, +4,2% de SP con los golpes ligeros",
+      "🛡️ **Prowess 35:** Breaking Point, +3,6% de daño a enemigos con la postura rota",
+      "🔁 **Prowess 40:** Keep Cutting, cada crítico da +0,45% de probabilidad de crítico por 3 s, hasta 3 veces",
+      "🐍 **Nueva memoria de daga:** Rapid Bite: The Hunt (Tier A). Shadow Stitch no gasta SP hasta 2 s después de Rapid Bite",
+      "📈 **Meta Builds actualizadas:** Clean Strikes o Breaking Point en DPS, Suerte y General, y The Hunt en todas las builds de daga",
+      "📸 ¿Tienes una memoria de Prowess del 45 en adelante? Manda la captura a abad0nz por Discord"
     ]
   },
   "pt": {
-    "titulo": "O Patch 3.2 já está na wiki!",
+    "titulo": "As memórias inatas de Prowess já estão na wiki!",
     "itens": [
-      "📜 **Memórias ativas agora vêm de missões:** 12 missões (! azul em cima do NPC), só no rank I. Bandages, Spare Flask, Decoy, Taunt e outras estão marcadas",
-      "🩹 **A Bandages agora cura 15% do HP máx.** em 2 s (antes era 5,3%). Está em todas as Meta Builds, até na DPS",
-      "🛡️ **Counter Guard:** segure a guarda por 1 s para aparar qualquer golpe",
-      "🧭 **Quem ensina:** Hazel (Bandages, nível 8), Garrick (Counter Guard, 9), Aldric (Taunt, 10), Saska (Leap Clear, 14), Ilse (Spare Flask, 15) e Bertram (Whetstone Rest, 17)",
-      "🧪 **A Spare Flask agora repete a poção com 50% da força** (antes 18%)",
-      "🗡️ **M1 da katana mais forte:** 13/13/13/19. A Meta DPS já usa a katana",
-      "💎 **Armas Z:** um status extra em dobro, e uma cópia S que dá para guardar no banco",
-      "🛡️ **O nível de parry voltou**, o M1 não interrompe mais o Thornback, e o M abre o mapa (o menu é no Tab)",
-      "📸 Sabe quais são as 12 missões ou o efeito da Air Dash? Mande o print para o abad0nz no Discord"
+      "⚔️ **7 memórias inatas de Prowess**, com os valores do rank I",
+      "🎯 **Prowess 5:** Fighter's Instinct, +0,65% de chance de crítico",
+      "🗡️ **Prowess 10:** Clean Strikes, +1,15% de dano",
+      "💥 **Prowess 15:** Finishing Edge, +2,45% de dano crítico",
+      "🔨 **Prowess 20:** Heavy Blows, +3,15% de dano de postura",
+      "⚡ **Prowess 30:** Pressing On, +4,2% de SP com os ataques leves",
+      "🛡️ **Prowess 35:** Breaking Point, +3,6% de dano em quem está com a postura quebrada",
+      "🔁 **Prowess 40:** Keep Cutting, cada crítico dá +0,45% de chance de crítico por 3 s, até 3 vezes",
+      "🐍 **Memória nova de adaga:** Rapid Bite: The Hunt (Tier A). A Shadow Stitch não gasta SP até 2 s depois da Rapid Bite",
+      "📈 **Meta Builds atualizadas:** Clean Strikes ou Breaking Point na DPS, na Sorte e na Geral, e The Hunt em todas as builds de adaga",
+      "📸 Tem uma memória de Prowess do 45 para cima? Mande o print para o abad0nz no Discord"
     ]
   },
   "botoes": [
     [
-      "📜",
-      "Mechanics",
-      "mechanics"
-    ],
-    [
       "💠",
       "Memories",
       "memories"
+    ],
+    [
+      "⚔️",
+      "Meta Builds",
+      "builds"
     ]
   ]
 }
