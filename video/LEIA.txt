@@ -1,0 +1,3 @@
+Coloque aqui o video de abertura com o nome abertura.mp4 (formato MP4, H.264).
+Se o arquivo existir, ele toca no lugar da animacao LINK START, uma vez por visita.
+Clique ou qualquer tecla pula. Sem o arquivo, a animacao normal continua.
