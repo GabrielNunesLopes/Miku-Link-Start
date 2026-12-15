@@ -698,7 +698,7 @@ main [hidden]{display:none!important}
 @media(max-width:760px){.nat{padding:196px 18px 20px;min-height:0}.nat .cena svg{bottom:auto;top:0;height:216px;min-height:0;-webkit-mask-image:linear-gradient(#000 78%,transparent);mask-image:linear-gradient(#000 78%,transparent)}}
 
 /* fundo com a arte de Aincrad (no lugar do céu desenhado) */
-#foto{display:none;position:fixed;inset:0;height:100lvh;z-index:-1;pointer-events:none;background:linear-gradient(180deg,#062c80,#1652b4 40%,#4e8fd8 72%,#a8cbeb)}
+#foto{display:none;position:absolute;top:0;left:0;right:0;height:min(100lvh,1100px);overflow:hidden;-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent);z-index:-1;pointer-events:none;background:linear-gradient(180deg,#062c80,#1652b4 40%,#4e8fd8 72%,#a8cbeb)}
 #foto::after{content:"";position:absolute;inset:0;left:auto;width:min(100%,calc(100lvh*.748 + 120px));background:url(img/aincrad.webp) 50% 0/cover no-repeat;-webkit-mask-image:linear-gradient(90deg,transparent,#000 28%);mask-image:linear-gradient(90deg,transparent,#000 28%)}
 .ceu #foto{display:block}
 @media(max-width:1040px){#foto::after{left:0;width:auto;-webkit-mask-image:none;mask-image:none;background:linear-gradient(180deg,rgba(14,16,19,.7),rgba(14,16,19,.25) 60%),url(img/aincrad.webp) 60% 30%/cover no-repeat}}
