@@ -5,7 +5,6 @@ const TXT=[
 [`Andar 1`,`Floor 1`,`Piso 1`],
 [`Andar 2`,`Floor 2`,`Piso 2`],
 [`Andar 3`,`Floor 3`,`Piso 3`],
-[`jogando`,`playing`,`jugando`],
 [`na wiki`,`on the wiki`,`en la wiki`],
 [`Começa na sexta, <b>18 de dezembro, às 20h</b>, e vai até segunda, <b>28 de dezembro, às 3h</b> (horário de Brasília).`,`Starts Friday, <b>December 18 at 8 PM</b>, and runs until Monday, <b>December 28 at 3 AM</b> (Brasília time).`,`Empieza el viernes <b>18 de diciembre a las 20:00</b> y termina el lunes <b>28 de diciembre a las 3:00</b> (hora de Brasilia).`],
 [`No seu horário:`,`In your time zone:`,`En tu horario:`],

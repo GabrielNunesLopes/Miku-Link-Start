@@ -2,7 +2,7 @@
 
 Fan-made wiki for the Roblox RPG **LINK START!**: bestiary with drops, meta builds, build calculator, farm planner, weapons, armor, alchemy, food, fishing and codes. Available in English, Portuguese and Spanish.
 
-Created by **glzyzy** ([Discord](https://discord.com/users/315638619119419394)).
+Created by **glzyzy** ([Discord](https://discord.gg/WX8FktBaAZ)).
 
 Not affiliated with the game's creators or with Roblox.
 
