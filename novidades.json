@@ -1,30 +1,56 @@
-{"id":"c97c6dc5591c","em":"2026-12-14T21:09:43Z",
+{"id":"98387bf4a8d2","em":"2026-12-15T06:14:37Z",
   "en": {
-    "titulo": "Shields now show their stats!",
+    "titulo": "Patch 3.2 is on the wiki!",
     "itens": [
-      "🛡️ **11 shields with stats:** HP, resist, posture reduction and more, in Gear and in the calculator",
-      "🌳 **Tank Meta:** with the Barkguard (level 26, Treant Sapling 1%), it goes to +212.8 HP and +26.25% resist",
-      "⚔️ **DPS Meta with a sword, rapier or dagger:** the Fangward adds +8% crit damage",
-      "📸 **The numbers come from the community Trello, from before the launch.** Is your shield different? Send abad0nz a screenshot on Discord"
+      "📜 **Active Memories come from quests now:** 12 quests (blue ! over the NPC), rank I only. Bandages, Spare Flask, Decoy, Taunt and more are marked",
+      "🩹 **Bandages now heals 15% of max HP** over 2 s (it was 5.3%). It is in every Meta Build, DPS included",
+      "🛡️ **Counter Guard:** hold guard for 1 s to parry any hit",
+      "🧭 **Who teaches them:** Hazel (Bandages, level 8), Garrick (Counter Guard, 9), Aldric (Taunt, 10), Saska (Leap Clear, 14), Ilse (Spare Flask, 15) and Bertram (Whetstone Rest, 17)",
+      "🧪 **Spare Flask now repeats your potion at 50% strength** (it was 18%)",
+      "🗡️ **Katana M1 buff:** 13/13/13/19. The DPS Meta already uses the katana",
+      "💎 **Z weapons:** one extra stat doubled, and an S copy that can go in the bank",
+      "🛡️ **Parry level is back**, Thornbacks can't be interrupted by M1, and M opens the map (the menu is Tab)",
+      "📸 Do you know the 12 quests or Air Dash's effect? Send abad0nz a screenshot on Discord"
     ]
   },
   "es": {
-    "titulo": "¡Los escudos ahora muestran sus stats!",
+    "titulo": "¡El Parche 3.2 ya está en la wiki!",
     "itens": [
-      "🛡️ **11 escudos con stats:** HP, resistencia, reducción de postura y más, en Equipo y en la calculadora",
-      "🌳 **Meta Tank:** con la Barkguard (nivel 26, Treant Sapling 1%), sube a +212,8 de HP y +26,25% de resistencia",
-      "⚔️ **Meta DPS con espada, estoque o daga:** la Fangward suma +8% de daño crítico",
-      "📸 **Los números vienen del Trello de la comunidad, de antes del lanzamiento.** ¿Tu escudo es diferente? Manda la captura a abad0nz por Discord"
+      "📜 **Las memorias activas ahora vienen de misiones:** 12 misiones (! azul sobre el NPC), solo rango I. Bandages, Spare Flask, Decoy, Taunt y más están marcadas",
+      "🩹 **Bandages ahora cura el 15% del HP máx.** en 2 s (antes era 5,3%). Está en todas las Meta Builds, DPS incluida",
+      "🛡️ **Counter Guard:** mantén la guardia 1 s para desviar cualquier golpe",
+      "🧭 **Quién las enseña:** Hazel (Bandages, nivel 8), Garrick (Counter Guard, 9), Aldric (Taunt, 10), Saska (Leap Clear, 14), Ilse (Spare Flask, 15) y Bertram (Whetstone Rest, 17)",
+      "🧪 **La Spare Flask ahora repite la poción con el 50% de fuerza** (antes 18%)",
+      "🗡️ **Mejora del M1 de la katana:** 13/13/13/19. La Meta DPS ya usa la katana",
+      "💎 **Armas Z:** un stat extra duplicado, y una copia S que se puede guardar en el banco",
+      "🛡️ **Volvió el nivel de parry**, el M1 ya no interrumpe al Thornback, y la M abre el mapa (el menú es Tab)",
+      "📸 ¿Conoces las 12 misiones o el efecto de Air Dash? Manda la captura a abad0nz por Discord"
     ]
   },
   "pt": {
-    "titulo": "Os escudos agora mostram os status!",
+    "titulo": "O Patch 3.2 já está na wiki!",
     "itens": [
-      "🛡️ **11 escudos com status:** HP, resistência, redução de postura e mais, em Equipamentos e na calculadora",
-      "🌳 **Meta Tank:** com a Barkguard (nível 26, Treant Sapling 1%), vai para +212,8 de HP e +26,25% de resistência",
-      "⚔️ **Meta DPS com espada, rapieira ou adaga:** a Fangward soma +8% de dano crítico",
-      "📸 **Os números vêm do Trello da comunidade, de antes do lançamento.** O seu escudo é diferente? Mande o print para o abad0nz no Discord"
+      "📜 **Memórias ativas agora vêm de missões:** 12 missões (! azul em cima do NPC), só no rank I. Bandages, Spare Flask, Decoy, Taunt e outras estão marcadas",
+      "🩹 **A Bandages agora cura 15% do HP máx.** em 2 s (antes era 5,3%). Está em todas as Meta Builds, até na DPS",
+      "🛡️ **Counter Guard:** segure a guarda por 1 s para aparar qualquer golpe",
+      "🧭 **Quem ensina:** Hazel (Bandages, nível 8), Garrick (Counter Guard, 9), Aldric (Taunt, 10), Saska (Leap Clear, 14), Ilse (Spare Flask, 15) e Bertram (Whetstone Rest, 17)",
+      "🧪 **A Spare Flask agora repete a poção com 50% da força** (antes 18%)",
+      "🗡️ **M1 da katana mais forte:** 13/13/13/19. A Meta DPS já usa a katana",
+      "💎 **Armas Z:** um status extra em dobro, e uma cópia S que dá para guardar no banco",
+      "🛡️ **O nível de parry voltou**, o M1 não interrompe mais o Thornback, e o M abre o mapa (o menu é no Tab)",
+      "📸 Sabe quais são as 12 missões ou o efeito da Air Dash? Mande o print para o abad0nz no Discord"
     ]
   },
-  "botoes": [["🛡️", "Gear", "gear"], ["⚔️", "Meta Builds", "builds"]]
+  "botoes": [
+    [
+      "📜",
+      "Mechanics",
+      "mechanics"
+    ],
+    [
+      "💠",
+      "Memories",
+      "memories"
+    ]
+  ]
 }
