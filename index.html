@@ -699,10 +699,10 @@ main [hidden]{display:none!important}
 
 /* fundo com a arte de Aincrad (no lugar do céu desenhado) */
 #foto{display:none;position:fixed;inset:0;height:100lvh;z-index:-1;pointer-events:none;background:linear-gradient(180deg,#062c80,#1652b4 40%,#4e8fd8 72%,#a8cbeb)}
-#foto::after{content:"";position:absolute;inset:0;background:url(img/aincrad.webp) right 4vw top 0/auto 135% no-repeat;-webkit-mask-image:linear-gradient(90deg,transparent 30%,#000 52%);mask-image:linear-gradient(90deg,transparent 30%,#000 52%)}
+#foto::after{content:"";position:absolute;inset:0;left:auto;width:min(100%,calc(100lvh*.748 + 120px));background:url(img/aincrad.webp) 50% 0/cover no-repeat;-webkit-mask-image:linear-gradient(90deg,transparent,#000 28%);mask-image:linear-gradient(90deg,transparent,#000 28%)}
 .ceu #foto{display:block}
-@media(max-width:1040px){#foto::after{background-position:70% 0;background-size:auto 120%;-webkit-mask-image:none;mask-image:none}}
-@media(max-width:600px){#foto::after{background-position:50% 0;background-size:cover}}
+@media(max-width:1040px){#foto::after{left:0;width:auto;-webkit-mask-image:none;mask-image:none;background:linear-gradient(180deg,rgba(14,16,19,.7),rgba(14,16,19,.25) 60%),url(img/aincrad.webp) 60% 30%/cover no-repeat}}
+
 .hero .glow{display:none}
 .hero h1,.natal .hero h1{background:none;color:#fff;-webkit-text-fill-color:#fff;animation:none;text-shadow:0 2px 18px rgba(13,15,19,0.55)}
 
