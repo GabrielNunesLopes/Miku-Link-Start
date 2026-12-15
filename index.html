@@ -657,7 +657,7 @@ main [hidden]{display:none!important}
 @media(max-width:1000px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.hnow{grid-template-columns:minmax(0,1fr)}}
 @media(min-width:601px) and (max-width:1040px){.ceu .title{max-width:430px}}@media(max-width:1040px){.wa{display:none}.hero{padding-bottom:26px}}@media(max-width:860px){.sec>.wh{min-height:0}.sec>.wh .sub{max-width:none}#crumb .hm,#crumb .sep,#crumb .cg{display:none}.sib{margin:0}}
 @media(max-width:600px){.ban .art{aspect-ratio:1.7}.ban .art .pill{left:auto;right:12px;bottom:12px;font-size:15px}.tiles{gap:10px}.tile{min-height:196px;padding:12px 13px}.tile b{font-size:18px}.tile small{font-size:13px}.ta{right:8px;height:96px}.ta img{height:96px;max-width:118px}.ta img.pic{width:88px;height:88px}.tile .ti{left:10px;top:10px;width:34px;height:34px}.wide .ta{height:170px}.wide .ta img{height:150px;max-width:150px}.wide .ta img:nth-child(1){display:none}.wide .ta img:nth-child(3){height:132px}.tile.wide small{max-width:15ch}.wide .ta img:nth-child(2){height:136px}.title .facts{display:none}.hero .wrap{display:flex;flex-direction:column}.hud{order:2;padding-top:20px}.player{width:100%;max-width:340px}.ceu .title{margin-top:clamp(200px,33vh,300px)}.ceu .hero::before{background:linear-gradient(transparent 38%,rgba(15,17,21,0.6) 62%);-webkit-mask-image:linear-gradient(#000 82%,transparent);mask-image:linear-gradient(#000 82%,transparent)}.hero{padding-bottom:30px;min-height:540px}.mm a:last-child:nth-child(odd){grid-column:1/-1}.tile.wide b{font-size:24px}.kv.two{grid-template-columns:1fr auto}.hnow .alert{flex-direction:column}#pn a{padding:12px;gap:10px}#pn .ti{display:none}.sec>.wh .ic{grid-row:1;width:42px;height:42px}.sec>.wh h2{align-self:center}.sec>.wh .sub{grid-column:1/-1}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}#intro{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}:not(#intro,#intro *,.neve i),:not(#intro,#intro *)::before,:not(#intro,#intro *)::after{animation:none!important;transition:none!important}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -708,7 +708,7 @@ main [hidden]{display:none!important}
 
 /* sem enfeites desenhados: gorro, pisca-pisca, neve, cartão do jogador */
 .natal .bar::before,.natal .bar::after,.natal .plf::after,.natal .logo i::after,.natal .nat::before,.natal .hnow>*::before{display:none!important}
-.natal .neve,.hud{display:none!important}
+.hud{display:none!important}
 .h3s::before,.hg h2::before{display:none}
 #crumb .sep{width:1px;height:12px;transform:none;background:currentColor;opacity:.35}
 .card li::before,.dia::before,.wk div::before,.row::before{transform:none;border-radius:50%;width:6px;height:6px}
@@ -844,14 +844,14 @@ a{color:var(--acck)}
 <script>
 /* abertura: roda antes do resto da página, uma vez por visita, e espera a página carregar (no máximo 5 segundos) */
 (()=>{const o=document.getElementById('intro');let v=false,l=null;try{v=sessionStorage.getItem('ls-intro')==='1';sessionStorage.setItem('ls-intro','1');l=localStorage.getItem('ls-idioma')}catch(_){}
- if(v||matchMedia('(prefers-reduced-motion:reduce)').matches){o.remove();return}
+ if(v){o.remove();return}
  const T={pt:['Conectando','Carregando a wiki','Tudo pronto','Toque para pular'],es:['Conectando','Cargando la wiki','Todo listo','Toca para saltar'],en:['Connecting','Loading the wiki','All set','Tap to skip']}[l]||['Connecting','Loading the wiki','All set','Tap to skip'];
  const q=s=>o.querySelector(s),st=q('.ins span'),pc=q('.ins b'),br=q('.inb i'),rg=q('.pg'),vd=[...o.querySelectorAll('.inv i')];
  q('small').textContent=T[3];q('.inl').innerHTML=[...'LINK START!'].map((c,i)=>`<span style="--i:${i}">${c}</span>`).join('');
  const cv=q('canvas'),g=cv.getContext('2d'),C=window.NATAL?['#ff5d6c','#ffffff','#58d68d','#ffd37a','#bfe0ff']:['#4c9bff','#7cc0ff','#31d3c0','#8cf05a','#ffd76a','#ff6b5e','#a58bff'];let W,H,k;
- const fit=()=>{k=Math.min(devicePixelRatio||1,1.5);W=cv.width=innerWidth*k;H=cv.height=innerHeight*k};fit();addEventListener('resize',fit);
+ const fit=()=>{k=Math.min(devicePixelRatio||1,2);W=cv.width=innerWidth*k;H=cv.height=innerHeight*k};fit();addEventListener('resize',fit);
  const novo=(s,z)=>{const a=Math.random()*6.283,r=.18+Math.random()*.95;s.x=Math.cos(a)*r;s.y=Math.sin(a)*r;s.z=z;s.c=C[Math.random()*C.length|0];s.w=.6+Math.random()*1.500;return s};
- const S=Array.from({length:innerWidth<700?110:190},()=>novo({},.15+Math.random()*1.85));
+ const S=Array.from({length:innerWidth<700?130:280},()=>novo({},.15+Math.random()*1.85));
  let t0=performance.now(),last=t0,p=0,ok=document.readyState==='complete',fim=0;addEventListener('load',()=>ok=true);
  const sair=()=>{if(fim)return;fim=performance.now();o.classList.add('fim');setTimeout(()=>{o.remove();removeEventListener('resize',fit);removeEventListener('keydown',sair)},900)};
  o.addEventListener('click',sair);addEventListener('keydown',sair);
