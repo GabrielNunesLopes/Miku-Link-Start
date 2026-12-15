@@ -1,50 +1,35 @@
-{"id":"1451763f6ef5","em":"2026-12-15T11:54:55Z",
+{"id":"4ce7ae4d6988","em":"2026-12-15T19:28:04Z",
   "en": {
-    "titulo": "Innate Prowess memories are on the wiki!",
+    "titulo": "Data shop prices and Queen's Venom are on the wiki!",
     "itens": [
-      "⚔️ **7 innate Prowess memories**, shown with their rank I values",
-      "🎯 **Prowess 5:** Fighter's Instinct, +0.65% crit chance",
-      "🗡️ **Prowess 10:** Clean Strikes, +1.15% damage",
-      "💥 **Prowess 15:** Finishing Edge, +2.45% crit damage",
-      "🔨 **Prowess 20:** Heavy Blows, +3.15% posture damage",
-      "⚡ **Prowess 30:** Pressing On, +4.2% SP from light attack hits",
-      "🛡️ **Prowess 35:** Breaking Point, +3.6% damage to foes with broken posture",
-      "🔁 **Prowess 40:** Keep Cutting, each crit gives +0.45% crit chance for 3 s, up to 3 times",
-      "🐍 **New dagger memory:** Rapid Bite: The Hunt (Tier A). Shadow Stitch costs no SP within 2 s of Rapid Bite",
-      "📈 **Meta Builds updated:** Clean Strikes or Breaking Point in DPS, Luck and General, and The Hunt in every dagger build",
-      "📸 Got a Prowess memory from 45 up? Send abad0nz a screenshot on Discord"
+      "💠 **Data shop:** what each upgrade does and costs, on the Memories page. Buying everything takes 1,995 Data",
+      "⚔️ **Where to start:** Monster Damage (up to +10%) and Monster Guard (up to 10% less damage taken), 50 Data per purchase",
+      "🧪 **Queen's Venom:** +2% damage and +5% penetration for 5 min. 1 Regina's Foreleg + 2 Poison Sac make 4. Thanks to **NK** for the info!",
+      "🛡️ **DPS Meta is less fragile:** Hallowed Legguards replace the Moonshade Leggings. +41 HP and +2.25% resist for about 2% less damage (our estimate)",
+      "🌳 **Nerius's Skewer:** 60 damage, works with any weapon",
+      "📸 Know how to get Nerius's Skewer, or have the Rotwalker Greaves? Send abad0nz a screenshot on Discord"
     ]
   },
   "es": {
-    "titulo": "¡Las memorias innatas de Prowess ya están en la wiki!",
+    "titulo": "¡Los precios de la tienda de Data y la Queen's Venom ya están en la wiki!",
     "itens": [
-      "⚔️ **7 memorias innatas de Prowess**, con los valores del rango I",
-      "🎯 **Prowess 5:** Fighter's Instinct, +0,65% de probabilidad de crítico",
-      "🗡️ **Prowess 10:** Clean Strikes, +1,15% de daño",
-      "💥 **Prowess 15:** Finishing Edge, +2,45% de daño crítico",
-      "🔨 **Prowess 20:** Heavy Blows, +3,15% de daño de postura",
-      "⚡ **Prowess 30:** Pressing On, +4,2% de SP con los golpes ligeros",
-      "🛡️ **Prowess 35:** Breaking Point, +3,6% de daño a enemigos con la postura rota",
-      "🔁 **Prowess 40:** Keep Cutting, cada crítico da +0,45% de probabilidad de crítico por 3 s, hasta 3 veces",
-      "🐍 **Nueva memoria de daga:** Rapid Bite: The Hunt (Tier A). Shadow Stitch no gasta SP hasta 2 s después de Rapid Bite",
-      "📈 **Meta Builds actualizadas:** Clean Strikes o Breaking Point en DPS, Suerte y General, y The Hunt en todas las builds de daga",
-      "📸 ¿Tienes una memoria de Prowess del 45 en adelante? Manda la captura a abad0nz por Discord"
+      "💠 **Tienda de Data:** qué hace y cuánto cuesta cada mejora, en la página Memorias. Comprarlo todo cuesta 1.995 Data",
+      "⚔️ **Por dónde empezar:** Monster Damage (hasta +10%) y Monster Guard (hasta 10% menos de daño recibido), 50 Data por compra",
+      "🧪 **Queen's Venom:** +2% de daño y +5% de penetración durante 5 min. 1 Regina's Foreleg + 2 Poison Sac hacen 4. ¡Gracias a **NK** por la información!",
+      "🛡️ **La Meta DPS es menos frágil:** el Hallowed Legguards reemplaza al Moonshade Leggings. +41 de HP y +2,25% de resistencia por cerca de 2% menos de daño (estimación nuestra)",
+      "🌳 **Nerius's Skewer:** 60 de daño, sirve con cualquier arma",
+      "📸 ¿Sabes cómo conseguir la Nerius's Skewer o tienes las Rotwalker Greaves? Manda la captura a abad0nz por Discord"
     ]
   },
   "pt": {
-    "titulo": "As memórias inatas de Prowess já estão na wiki!",
+    "titulo": "Os preços da loja de Data e a Queen's Venom já estão na wiki!",
     "itens": [
-      "⚔️ **7 memórias inatas de Prowess**, com os valores do rank I",
-      "🎯 **Prowess 5:** Fighter's Instinct, +0,65% de chance de crítico",
-      "🗡️ **Prowess 10:** Clean Strikes, +1,15% de dano",
-      "💥 **Prowess 15:** Finishing Edge, +2,45% de dano crítico",
-      "🔨 **Prowess 20:** Heavy Blows, +3,15% de dano de postura",
-      "⚡ **Prowess 30:** Pressing On, +4,2% de SP com os ataques leves",
-      "🛡️ **Prowess 35:** Breaking Point, +3,6% de dano em quem está com a postura quebrada",
-      "🔁 **Prowess 40:** Keep Cutting, cada crítico dá +0,45% de chance de crítico por 3 s, até 3 vezes",
-      "🐍 **Memória nova de adaga:** Rapid Bite: The Hunt (Tier A). A Shadow Stitch não gasta SP até 2 s depois da Rapid Bite",
-      "📈 **Meta Builds atualizadas:** Clean Strikes ou Breaking Point na DPS, na Sorte e na Geral, e The Hunt em todas as builds de adaga",
-      "📸 Tem uma memória de Prowess do 45 para cima? Mande o print para o abad0nz no Discord"
+      "💠 **Loja de Data:** o que cada melhoria faz e quanto custa, na página Memórias. Comprar tudo custa 1.995 Data",
+      "⚔️ **Por onde começar:** Monster Damage (até +10%) e Monster Guard (até 10% menos dano recebido), 50 Data por compra",
+      "🧪 **Queen's Venom:** +2% de dano e +5% de penetração por 5 min. 1 Regina's Foreleg + 2 Poison Sac fazem 4. Obrigado ao **NK** pela informação!",
+      "🛡️ **Meta DPS menos frágil:** a Hallowed Legguards entrou no lugar da Moonshade Leggings. +41 de HP e +2,25% de resistência por uns 2% a menos de dano (estimativa nossa)",
+      "🌳 **Nerius's Skewer:** 60 de dano, serve em qualquer arma",
+      "📸 Sabe como conseguir a Nerius's Skewer ou tem a Rotwalker Greaves? Mande o print para o abad0nz no Discord"
     ]
   },
   "botoes": [
@@ -57,6 +42,11 @@
       "⚔️",
       "Meta Builds",
       "builds"
+    ],
+    [
+      "🧪",
+      "Alchemy",
+      "alchemy"
     ]
   ]
 }
