@@ -1,3 +1,0 @@
-Videos de abertura (video/abertura.mp4) e som (video/abertura.m4a) colocados pelo dono do site.
-O video toca uma vez por visita no lugar da animacao LINK START; clique ou tecla pula.
-Sem o abertura.mp4, a animacao normal continua. Sem o abertura.m4a, usa o som do proprio video.
