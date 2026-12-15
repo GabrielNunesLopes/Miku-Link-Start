@@ -1,6 +1,10 @@
 /* Traduções da wiki. Cada linha: [português (original), inglês, espanhol].
    Linhas com tags (<b>, <kbd>, <a>) trocam o parágrafo inteiro e precisam do HTML igualzinho ao da página. */
 const TXT=[
+[`Ver todos`,`See all`,`Ver todos`],
+[`Andar 1`,`Floor 1`,`Piso 1`],
+[`Andar 2`,`Floor 2`,`Piso 2`],
+[`Andar 3`,`Floor 3`,`Piso 3`],
 [`jogando`,`playing`,`jugando`],
 [`na wiki`,`on the wiki`,`en la wiki`],
 [`Começa na sexta, <b>18 de dezembro, às 20h</b>, e vai até segunda, <b>28 de dezembro, às 3h</b> (horário de Brasília).`,`Starts Friday, <b>December 18 at 8 PM</b>, and runs until Monday, <b>December 28 at 3 AM</b> (Brasília time).`,`Empieza el viernes <b>18 de diciembre a las 20:00</b> y termina el lunes <b>28 de diciembre a las 3:00</b> (hora de Brasilia).`],
@@ -423,6 +427,7 @@ const TXT=[
 [`Beira do lago do Andar 3, com um vilarejo na névoa`,`Floor 3 lakeside, with a village in the mist`,`Orilla del lago del Piso 3, con una aldea en la niebla`],
 [`Entrar na guilda`,`Join the guild`,`Unirse al gremio`],
 [`Guilda do criador da wiki`,`The wiki creator's guild`,`Gremio del creador de la wiki`],
+[`Procurando guilda?`,`Looking for a guild?`,`¿Buscas gremio?`],
 [`Raids, parties e andares · PT / EN / ES`,`Raids, parties and floors · PT / EN / ES`,`Raids, parties y pisos · PT / EN / ES`],
 [`Logo da guilda Miku Maphia`,`Miku Maphia guild logo`,`Logo del gremio Miku Maphia`],
 [`Ainda não tem guilda? Se quiser, entre na <b>Miku Maphia</b>, do criador desta wiki.`,`No guild yet? If you like, join <b>Miku Maphia</b>, run by this wiki's creator.`,`¿Aún sin gremio? Si quieres, únete a <b>Miku Maphia</b>, del creador de esta wiki.`],
@@ -1688,14 +1693,14 @@ const TXT=[
  [`<b>Town of Beginnings</b> fica ao sul e o labirinto fica ao norte. <b>Medai</b> e <b>Horunka</b> ficam do lado oeste, e o lago fica a leste.`,`<b>Town of Beginnings</b> is in the south and the labyrinth is in the north. <b>Medai</b> and <b>Horunka</b> are on the west side, and the lake is in the east.`,`<b>Town of Beginnings</b> está al sur y el laberinto está al norte. <b>Medai</b> y <b>Horunka</b> están en el lado oeste, y el lago está al este.`],
  [`Labirinto do Andar 1`,`Floor 1 labyrinth`,`Laberinto del Piso 1`],
  [`Labirinto do Andar 1 com o caminho da entrada até o chefe`,`Floor 1 labyrinth with the route from the entrance to the boss`,`Laberinto del Piso 1 con el camino de la entrada al jefe`],
- [`Siga a linha verde da entrada, no lado sul, até a passagem no topo. Ela leva ao chefe, <b>Illfang the Kobold Lord</b>.`,`Follow the green line from the entrance, on the south side, to the passage at the top. It leads to the boss, <b>Illfang the Kobold Lord</b>.`,`Sigue la línea verde desde la entrada, en el lado sur, hasta el paso de arriba. Lleva al jefe, <b>Illfang the Kobold Lord</b>.`],
+ [`Siga a linha dourada da entrada, no lado sul, até a passagem no topo. Ela leva ao chefe, <b>Illfang the Kobold Lord</b>.`,`Follow the gold line from the entrance, on the south side, to the passage at the top. It leads to the boss, <b>Illfang the Kobold Lord</b>.`,`Sigue la línea dorada desde la entrada, en el lado sur, hasta el paso de arriba. Lleva al jefe, <b>Illfang the Kobold Lord</b>.`],
  [`Mapas`,`Maps`,`Mapas`],
  [`Mapa do Andar 2`,`Floor 2 map`,`Mapa del Piso 2`],
  [`Mapa do Andar 2 com o nome de cada lugar`,`Floor 2 map with the name of each place`,`Mapa del Piso 2 con el nombre de cada lugar`],
  [`O labirinto fica ao norte. <b>Urbus</b> fica ao sul, <b>Marome</b> a oeste e <b>Taran</b> logo acima do centro.`,`The labyrinth is in the north. <b>Urbus</b> is in the south, <b>Marome</b> in the west and <b>Taran</b> just above the center.`,`El laberinto está al norte. <b>Urbus</b> está al sur, <b>Marome</b> al oeste y <b>Taran</b> justo encima del centro.`],
  [`Labirinto do Andar 2`,`Floor 2 labyrinth`,`Laberinto del Piso 2`],
  [`Labirinto do Andar 2 com o caminho da entrada até o chefe`,`Floor 2 labyrinth with the route from the entrance to the boss`,`Laberinto del Piso 2 con el camino de la entrada al jefe`],
- [`Siga a linha verde da entrada até a sala do chefe, <b>Asterius the Taurus King</b>. A entrada fica no lado sul, virada para o resto do andar.`,`Follow the green line from the entrance to the boss room, <b>Asterius the Taurus King</b>. The entrance is on the south side, facing the rest of the floor.`,`Sigue la línea verde desde la entrada hasta la sala del jefe, <b>Asterius the Taurus King</b>. La entrada está en el lado sur, hacia el resto del piso.`],
+ [`Siga a linha dourada da entrada até a sala do chefe, <b>Asterius the Taurus King</b>. A entrada fica no lado sul, virada para o resto do andar.`,`Follow the gold line from the entrance to the boss room, <b>Asterius the Taurus King</b>. The entrance is on the south side, facing the rest of the floor.`,`Sigue la línea dorada desde la entrada hasta la sala del jefe, <b>Asterius the Taurus King</b>. La entrada está en el lado sur, hacia el resto del piso.`],
  [`Entrada do labirinto`,`Labyrinth entrance`,`Entrada del laberinto`],
  [`Caminho certo`,`Correct route`,`Camino correcto`],
  [`Chegada no chefe`,`Boss room door`,`Llegada al jefe`],
@@ -2323,7 +2328,7 @@ const TXT=[
 [`Na cidade há Ferreiro e Alfaiataria.`,`Town has a Blacksmith and a Tailor.`,`En la ciudad hay Herrero y Sastrería.`],
 
 /* bestiário */
-[`Criaturas por andar e zona. Os losangos mostram quanto a wiki já sabe de cada uma (nível, descrição, habitat e drops).`,`Creatures by floor and zone. The diamonds show how much the wiki knows about each one (level, description, habitat and drops).`,`Criaturas por piso y zona. Los rombos muestran cuánto sabe la wiki de cada una (nivel, descripción, hábitat y botín).`],
+[`Criaturas por andar e zona. Os pontos mostram quanto a wiki já sabe de cada uma (nível, descrição, habitat e drops).`,`Creatures by floor and zone. The dots show how much the wiki knows about each one (level, description, habitat and drops).`,`Criaturas por piso y zona. Los puntos muestran cuánto sabe la wiki de cada una (nivel, descripción, hábitat y botín).`],
 [`Ainda sem dados`,`No data yet`,`Aún sin datos`],
 [`Todos`,`All`,`Todos`],
 [`Chefes`,`Bosses`,`Jefes`],
