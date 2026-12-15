@@ -766,8 +766,8 @@ a{color:var(--acck)}
 .tabs>a:hover,.gb:hover{background:var(--s2)}
 .tabs>a.on,.g.has .gb{background:none;color:var(--acck);box-shadow:inset 0 -2px 0 var(--acc);border-radius:0}
 /* Aincrad flutuando: a arte sobe e desce devagar */
-@media(prefers-reduced-motion:no-preference){#foto::after{inset:-24px 0 -24px;animation:flutua 9s ease-in-out infinite alternate}}
-@keyframes flutua{from{transform:translateY(-12px)}to{transform:translateY(12px)}}
+#foto::after{top:-40px;bottom:-40px;animation:flutua 7s ease-in-out infinite alternate!important;will-change:transform}
+@keyframes flutua{from{transform:translateY(-26px) rotate(-.4deg)}to{transform:translateY(26px) rotate(.4deg)}}
 .hdir .hg h2::after{display:none}
 /* banner da guilda: preto, só o rosto da Miku */
 .gld{grid-template-columns:200px 1fr auto;background:#000;border-color:#1c1c1c}
