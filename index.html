@@ -787,6 +787,9 @@ a{color:var(--acck)}
 .nat{position:relative;overflow:hidden;min-height:290px;grid-template-columns:minmax(0,1fr);align-content:center;background:linear-gradient(90deg,var(--card) 40%,rgba(24,27,33,.6) 52%,rgba(24,27,33,0) 66%),url(img/natal-sao.webp) right 0 top 18%/60% auto no-repeat,var(--card)}
 .nat>.ntx,.nat>.nsd{max-width:560px}
 .nat .nsd{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}
+/* saco de presentes (foto real, CC0) no canto do card */
+.nat .npr{position:absolute;right:16px;bottom:0;z-index:1;width:auto;height:146px;filter:drop-shadow(0 8px 12px rgba(0,0,0,.6));pointer-events:none}
+@media(max-width:760px){.nat .npr{right:10px;bottom:auto;top:112px;height:96px}}
 @media(max-width:1000px){.nat{background:linear-gradient(90deg,var(--card) 45%,rgba(24,27,33,.7) 62%,rgba(24,27,33,.2)),url(img/natal-sao.webp) right 0 top 18%/auto 120% no-repeat,var(--card)}}
 @media(max-width:760px){.nat{min-height:0;padding:200px 18px 20px;background:linear-gradient(180deg,rgba(24,27,33,0) 120px,var(--card) 210px),url(img/natal-sao.webp) 62% 0/auto 240px no-repeat,var(--card)}}
 /* Aincrad fixo no fundo do site inteiro, imagem horizontal em 1920 */
@@ -844,7 +847,7 @@ a{color:var(--acck)}
 <div id="none"><p>Nada encontrado com essa busca.</p><button type="button" class="btn o" data-add="">Adicione você mesmo</button></div>
 
 <div id="home">
- <div class="nat" id="nat" hidden><div class="ntx"><span class="nk">Evento de Natal</span><h2 data-noi18n>Nicholas the Renegade: The First Christmas</h2><p>Começa na sexta, <b>18 de dezembro, às 20h</b>, e vai até segunda, <b>28 de dezembro, às 3h</b> (horário de Brasília).</p><p class="nfr">No seu horário: <b id="natl" data-noi18n></b></p></div><div class="nsd"><div class="nd"><b id="natn" data-noi18n></b><span id="natt"></span></div><a class="btn" href="https://www.roblox.com/events/3708110008926470813" target="_blank" rel="noopener">Ver o evento no Roblox</a></div></div>
+ <div class="nat" id="nat" hidden><img class="npr" src="img/presentes.webp" alt="" width="238" height="260" loading="lazy" decoding="async"><div class="ntx"><span class="nk">Evento de Natal</span><h2 data-noi18n>Nicholas the Renegade: The First Christmas</h2><p>Começa na sexta, <b>18 de dezembro, às 20h</b>, e vai até segunda, <b>28 de dezembro, às 3h</b> (horário de Brasília).</p><p class="nfr">No seu horário: <b id="natl" data-noi18n></b></p></div><div class="nsd"><div class="nd"><b id="natn" data-noi18n></b><span id="natt"></span></div><a class="btn" href="https://www.roblox.com/events/3708110008926470813" target="_blank" rel="noopener">Ver o evento no Roblox</a></div></div>
  <div class="hnow">
   <div class="alert"><span class="pill o">Aviso oficial</span><div><b>O jogo foi lançado em 11 de dezembro, e todo personagem voltou ao nível 1.</b> Ficam os slots comprados, os rerolls de raça, as configurações e a guilda, e cada slot mantém a raça da beta. Chegaram as <a href="#memorias">Memórias</a>, o nível máximo 40 e o código <b>RELEASE</b>. O próximo plano é o evento de Natal do anime, <b>Nicholas the Renegade</b>, de 18 a 28 de dezembro. <b>Patch 3.1:</b> a bolsa foi para 500 espaços e as armas tier Z ganharam regras novas. <a href="#mecanicas">Veja o que mudou</a>.</div></div>
  <div id="hcod"></div></div>

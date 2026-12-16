@@ -8,8 +8,8 @@ Not affiliated with the game's creators or with Roblox.
 
 ## Sources
 
-Game screenshots, the [LinkStart Wiki on Fandom](https://linkstart.fandom.com/wiki/LinkStart_Wiki) (creature, race and familiar images, CC BY-SA) and the [Link Start fan-made Trello](https://trello.com/b/RXPuVmHp/link-start-fan-made).
+Game screenshots, the [LinkStart Wiki on Fandom](https://linkstart.fandom.com/wiki/LinkStart_Wiki) (creature, race and familiar images, CC BY-SA), a CC0 gift photo from Wikimedia Commons and the [Link Start fan-made Trello](https://trello.com/b/RXPuVmHp/link-start-fan-made).
 
 ## How it works
 
-A static site with no build step: open `index.html` through any web server. Accounts and community submissions are optional and use Supabase (`conta.js` holds only the public key).
+A static site with no build step: open `index.html` through any web server. No database or login. Can be hosted on GitHub Pages or Vercel (`vercel.json` adds security headers).
