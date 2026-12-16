@@ -24,7 +24,7 @@ body.christmas-active #christmas-snow-canvas {
 /* --------------------------------------------------------------------------
    1. GUIRLANDA NO TOPO (barra de navegação)
    -------------------------------------------------------------------------- */
-body.christmas-active .bar::after {
+body.christmas-active > .bar::after {
   content: "";
   display: block !important;
   position: absolute;
@@ -71,6 +71,14 @@ body.christmas-active .xmas-santa-hat-target::before {
   pointer-events: none;
   z-index: 60;
   transform: rotate(-12deg);
+}
+
+/* o logo fica a 10px do topo da tela: gorro menor e mais baixo para não ser cortado */
+body.christmas-active .logo i.xmas-santa-hat-target::before {
+  top: -8px;
+  left: -8px;
+  width: 28px;
+  height: 28px;
 }
 
 /* --------------------------------------------------------------------------
@@ -128,12 +136,12 @@ body.christmas-active .xmas-snow-btn::before {
   content: "";
   position: absolute;
   top: -7px;
-  /* botões em pílula: a neve fica só na parte reta de cima */
-  left: 14px;
-  width: calc(100% - 28px);
+  /* os botões têm canto de 6px: a neve cobre a largura toda e segue esse canto */
+  left: -1px;
+  width: calc(100% + 2px);
   height: 14px;
   background: url('img/natal/gelo.webp') 0 0 / auto 100% repeat-x;
-  border-radius: 8px 8px 0 0;
+  border-radius: 6px 6px 0 0;
   pointer-events: none;
   z-index: 15;
 }
@@ -174,6 +182,13 @@ body.christmas-active .xmas-event-banner::after {
   right: -14px;
   background-image: url('img/natal/canto-dir.webp');
   background-position: 100% 0;
+}
+
+/* no PC o texto começa no topo do card: espaço para a etiqueta sair de baixo do galho */
+@media (min-width: 761px) {
+  body.christmas-active .xmas-event-banner {
+    padding-top: 40px;
+  }
 }
 
 @media (max-width: 700px) {
