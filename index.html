@@ -816,17 +816,31 @@ a{color:var(--acck)}
 .natal .logo::before{content:"";position:absolute;left:-9px;top:-17px;z-index:2;width:38px;aspect-ratio:320/229;background:url(img/natal/gorro.webp) 0 0/contain no-repeat;transform:rotate(-14deg);pointer-events:none}
 .natal .cria{position:relative}
 .natal .cria::before{content:"";position:absolute;left:8px;top:-12px;z-index:2;width:44px;aspect-ratio:320/229;background:url(img/natal/gorro.webp) 0 0/contain no-repeat;transform:rotate(-14deg);pointer-events:none}
-/* festões fatiados: pontas curvas presas nos cantos do card, miolo repetido */
-.natal .nat{overflow:visible;margin-top:52px}
-.natal .nat::after{content:"";position:absolute;left:-8px;right:-8px;top:-30px;height:84px;box-sizing:border-box;border-style:solid;border-width:0 55px;border-image:url(img/natal/festao-laco.webp) 0 130 fill/0 55px round stretch;pointer-events:none;z-index:2}
-.natal .nat .ntx{position:relative}
-.natal .nat .ntx::after{content:"";position:absolute;left:-46px;bottom:-40px;width:64px;aspect-ratio:291/300;background:url(img/natal/presente.webp) 0 0/contain no-repeat;transform:rotate(-8deg);pointer-events:none}
-.natal .hnow{margin-top:44px}
-.natal .hnow>*{padding-top:34px}
-.natal .hnow>*,.natal .gld{position:relative;overflow:visible}
-.natal .gld{margin-top:44px}.natal .gld .gph{border-radius:inherit}
-.natal .hnow>*::after,.natal .gld::before{content:"";position:absolute;left:-7px;right:-7px;top:-26px;height:56px;box-sizing:border-box;border-style:solid;border-width:0 61px;border-image:url(img/natal/festao-azev.webp) 0 150 fill/0 61px round stretch;pointer-events:none;z-index:2}
+/* neve com pingentes no topo dos cards e botões (só a neve se repete; nada esticado) */
+.natal .nat,.natal .hnow>*,.natal .gld,.natal .cta .btn,.natal .facts div,.natal .tag{position:relative;overflow:visible}
+.natal .nat::after,.natal .hnow>*::after,.natal .gld::before,.natal .cta .btn::after,.natal .facts div::after,.natal .tag::after{content:"";position:absolute;left:0;right:0;top:-8px;height:24px;z-index:2;pointer-events:none;background:url(img/natal/gelo.webp) 0 0/auto 24px repeat-x;border-radius:inherit;border-bottom-left-radius:0;border-bottom-right-radius:0}
+.natal .cta .btn::after,.natal .facts div::after,.natal .tag::after{top:-6px;height:16px;background-size:auto 16px}
+.natal .cta .btn::after,.natal .tag::after{left:12px;right:12px;border-radius:10px 10px 0 0}
+/* azevinho em alguns cantos, como na referência */
+.natal .cta .btn.jg::before,.natal .tag::before,.natal .facts div:last-child::before{content:"";position:absolute;right:-12px;top:-14px;z-index:3;width:30px;aspect-ratio:1;background:url(img/natal/azevinho-p.webp) 50%/contain no-repeat;pointer-events:none}
+.natal .facts div:first-child::before{content:"";position:absolute;left:-12px;bottom:-12px;z-index:3;width:26px;aspect-ratio:1;background:url(img/natal/azevinho-p.webp) 50%/contain no-repeat;transform:scaleX(-1);pointer-events:none}
+/* cartão do evento: galhos com bolas nos cantos, festão com laço no meio, azevinho embaixo */
+.ncv{display:none}
+.natal .nat{margin-top:46px}
+.natal .ncv{display:block;position:absolute;z-index:3;pointer-events:none;background:0 0/contain no-repeat}
+.natal .ncv.e{left:-16px;top:-16px;width:118px;aspect-ratio:640/652;background-image:url(img/natal/canto-esq.webp)}
+.natal .ncv.d{right:-16px;top:-16px;width:118px;aspect-ratio:640/654;background-image:url(img/natal/canto-dir.webp)}
+.natal .ncv.m{left:50%;top:-26px;width:300px;aspect-ratio:900/199;transform:translateX(-50%);background-image:url(img/natal/festao-laco.webp)}
+.natal .ncv.be,.natal .ncv.bd{bottom:-14px;width:40px;aspect-ratio:1;background-image:url(img/natal/azevinho.webp)}
+.natal .ncv.be{left:-12px}.natal .ncv.bd{right:-12px;transform:scaleX(-1)}
+/* aviso e códigos */
+.natal .hnow{margin-top:34px}
+/* guilda: festão de azevinho no tamanho natural e biscoito */
+.natal .gld{margin-top:40px}
+.natal .gld .gph{border-radius:inherit}
+.natal .gld .gtx::before{content:"";position:absolute;left:50%;top:-28px;width:min(420px,70%);aspect-ratio:900/137;transform:translateX(-50%);background:url(img/natal/festao-azev.webp) 50% 0/contain no-repeat;pointer-events:none;z-index:3}
 .natal .gld::after{content:"";position:absolute;right:-14px;bottom:-22px;width:58px;aspect-ratio:176/220;background:url(img/natal/biscoito.webp) 0 0/contain no-repeat;transform:rotate(12deg);pointer-events:none;z-index:2}
+@media(max-width:700px){.natal .ncv.e,.natal .ncv.d{width:76px}.natal .ncv.m{width:190px;top:-18px}.natal .gld .gtx::before{width:80%}}
 /* andares: gelo no topo de cada cartão e guirlanda sob o título */
 .natal .hfa::before{content:"";position:absolute;left:0;right:0;top:-4px;height:42px;z-index:1;background:url(img/natal/gelo.webp) 0 0/auto 42px repeat-x;pointer-events:none}
 .natal .hhd{padding-bottom:26px;background:url(img/natal/guirlanda-neve.webp) 0 100%/auto 26px repeat-x}
@@ -886,7 +900,7 @@ a{color:var(--acck)}
 <div id="none"><p>Nada encontrado com essa busca.</p><button type="button" class="btn o" data-add="">Adicione você mesmo</button></div>
 
 <div id="home">
- <div class="nat" id="nat" hidden><div class="ntx"><span class="nk">Evento de Natal</span><h2 data-noi18n>Nicholas the Renegade: The First Christmas</h2><p>Começa na sexta, <b>18 de dezembro, às 20h</b>, e vai até segunda, <b>28 de dezembro, às 3h</b> (horário de Brasília).</p><p class="nfr">No seu horário: <b id="natl" data-noi18n></b></p></div><div class="nsd"><div class="nd"><b id="natn" data-noi18n></b><span id="natt"></span></div><a class="btn" href="https://www.roblox.com/events/3708110008926470813" target="_blank" rel="noopener">Ver o evento no Roblox</a></div></div>
+ <div class="nat" id="nat" hidden><i class="ncv e" aria-hidden="true"></i><i class="ncv d" aria-hidden="true"></i><i class="ncv m" aria-hidden="true"></i><i class="ncv be" aria-hidden="true"></i><i class="ncv bd" aria-hidden="true"></i><div class="ntx"><span class="nk">Evento de Natal</span><h2 data-noi18n>Nicholas the Renegade: The First Christmas</h2><p>Começa na sexta, <b>18 de dezembro, às 20h</b>, e vai até segunda, <b>28 de dezembro, às 3h</b> (horário de Brasília).</p><p class="nfr">No seu horário: <b id="natl" data-noi18n></b></p></div><div class="nsd"><div class="nd"><b id="natn" data-noi18n></b><span id="natt"></span></div><a class="btn" href="https://www.roblox.com/events/3708110008926470813" target="_blank" rel="noopener">Ver o evento no Roblox</a></div></div>
  <div class="hnow">
   <div class="alert"><span class="pill o">Aviso oficial</span><div><b>O jogo foi lançado em 11 de dezembro, e todo personagem voltou ao nível 1.</b> Ficam os slots comprados, os rerolls de raça, as configurações e a guilda, e cada slot mantém a raça da beta. Chegaram as <a href="#memorias">Memórias</a>, o nível máximo 40 e o código <b>RELEASE</b>. O próximo plano é o evento de Natal do anime, <b>Nicholas the Renegade</b>, de 18 a 28 de dezembro. <b>Patch 3.1:</b> a bolsa foi para 500 espaços e as armas tier Z ganharam regras novas. <a href="#mecanicas">Veja o que mudou</a>.</div></div>
  <div id="hcod"></div></div>
