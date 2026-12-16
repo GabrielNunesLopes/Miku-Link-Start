@@ -787,12 +787,6 @@ a{color:var(--acck)}
 .nat{position:relative;overflow:hidden;min-height:290px;grid-template-columns:minmax(0,1fr);align-content:center;background:linear-gradient(90deg,var(--card) 40%,rgba(24,27,33,.6) 52%,rgba(24,27,33,0) 66%),url(img/natal-sao.webp) right 0 top 18%/60% auto no-repeat,var(--card)}
 .nat>.ntx,.nat>.nsd{max-width:560px}
 .nat .nsd{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}
-/* varal de luzes (render 3D) preso embaixo da barra, só no Natal */
-.varal{display:none}
-.natal .varal{display:block;position:absolute;left:0;right:0;top:calc(100% - 6px);height:42px;pointer-events:none;background:url(img/luzes.webp) 0 0/240px 42px repeat-x;filter:drop-shadow(0 2px 3px rgba(0,0,0,.45))}
-.varal i{position:absolute;inset:0;background:radial-gradient(circle at 30px 29px,rgba(255,170,60,.9),rgba(255,170,60,0) 15px),radial-gradient(circle at 150px 29px,rgba(60,220,110,.85),rgba(60,220,110,0) 15px) 0 0/240px 42px repeat-x;mix-blend-mode:screen;animation:brilho 2.6s ease-in-out infinite}
-.varal i+i{background:radial-gradient(circle at 90px 29px,rgba(255,50,60,.9),rgba(255,50,60,0) 15px),radial-gradient(circle at 210px 29px,rgba(70,150,255,.9),rgba(70,150,255,0) 15px) 0 0/240px 42px repeat-x;animation-delay:-1.3s}
-@keyframes brilho{0%,100%{opacity:.15}50%{opacity:1}}
 @media(max-width:1000px){.nat{background:linear-gradient(90deg,var(--card) 45%,rgba(24,27,33,.7) 62%,rgba(24,27,33,.2)),url(img/natal-sao.webp) right 0 top 18%/auto 120% no-repeat,var(--card)}}
 @media(max-width:760px){.nat{min-height:0;padding:200px 18px 20px;background:linear-gradient(180deg,rgba(24,27,33,0) 120px,var(--card) 210px),url(img/natal-sao.webp) 62% 0/auto 240px no-repeat,var(--card)}}
 /* Aincrad fixo no fundo do site inteiro, imagem horizontal em 1920 */
