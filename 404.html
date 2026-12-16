@@ -1,16 +1,22 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Page not found · LINK START! Fan Wiki</title>
+<title>Página não encontrada · Miku Maphia</title>
 <style>body{margin:0;min-height:100vh;display:grid;place-content:center;justify-items:center;gap:14px;padding:20px;text-align:center;background:#0e1013;color:#e8eefa;font:17px/1.5 system-ui,sans-serif}h1{margin:0;font-size:28px}p{margin:0}a{display:inline-block;padding:11px 22px;border-radius:6px;background:#c8372d;color:#fff;font-weight:700;text-decoration:none}</style>
 </head>
 <body>
-<h1>Page not found</h1>
-<p>This page does not exist. The wiki is one click away.</p>
-<a id="h" href="/">Open the wiki</a>
-<script>if(location.pathname.split('/')[1].toLowerCase()==='miku-link-start')document.getElementById('h').href='/Miku-Link-Start/';</script>
+<h1>Página não encontrada</h1>
+<p>Essa página não existe.</p>
+<a id="h" href="/">Voltar ao início</a>
+<script>
+// No GitHub Pages o site fica em /Miku-Link-Start/; links quebrados da wiki voltam para a wiki
+var p=location.pathname.split('/'),b=p[1]&&p[1].toLowerCase()==='miku-link-start'?'/Miku-Link-Start/':'/';
+var w=(p[b==='/'?1:2]||'').toLowerCase()==='wiki';
+document.getElementById('h').href=b+(w?'wiki/':'');
+if(w)document.getElementById('h').textContent='Abrir a wiki';
+</script>
 </body>
 </html>

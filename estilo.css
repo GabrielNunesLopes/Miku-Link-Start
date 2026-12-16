@@ -1,0 +1,94 @@
+/* Site da guilda: este arquivo é de vocês, mudem à vontade.
+   A wiki fica toda dentro da pasta wiki/ e tem o próprio estilo. */
+:root {
+  --fundo: #0e1013;
+  --cartao: #181b21;
+  --linha: #2a2f38;
+  --texto: #e8eefa;
+  --suave: #a9b3c4;
+  --cor: #c8372d;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--fundo);
+  color: var(--texto);
+  font: 17px/1.6 system-ui, sans-serif;
+}
+
+a { color: inherit; }
+
+.topo {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 20px;
+  background: rgba(14, 16, 19, .92);
+  border-bottom: 1px solid var(--linha);
+}
+
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.marca img { border-radius: 8px; }
+
+nav { display: flex; gap: 18px; align-items: center; }
+nav a { text-decoration: none; color: var(--suave); }
+nav a:hover { color: var(--texto); }
+nav .wiki {
+  color: var(--texto);
+  padding: 6px 14px;
+  border: 1px solid var(--linha);
+  border-radius: 6px;
+}
+
+main { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+
+.hero { text-align: center; padding: 64px 0 40px; }
+.hero .logo { border-radius: 24px; }
+.hero h1 { font-size: clamp(36px, 7vw, 60px); margin: 16px 0 8px; }
+.hero p { color: var(--suave); margin: 0 0 24px; }
+
+.botoes { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+
+.btn {
+  display: inline-block;
+  padding: 12px 22px;
+  border-radius: 6px;
+  background: var(--cor);
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.btn.sec { background: var(--cartao); border: 1px solid var(--linha); }
+
+.bloco {
+  margin: 0 0 20px;
+  padding: 24px;
+  background: var(--cartao);
+  border: 1px solid var(--linha);
+  border-radius: 12px;
+}
+
+.bloco h2 { margin: 0 0 8px; }
+.bloco p { margin: 0; color: var(--suave); }
+
+footer { text-align: center; padding: 40px 20px; color: var(--suave); }
+footer p { margin: 4px 0; }
+footer .nota { font-size: 14px; }
+
+@media (max-width: 560px) {
+  nav a:not(.wiki) { display: none; }
+}
