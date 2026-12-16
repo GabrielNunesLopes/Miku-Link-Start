@@ -98,14 +98,14 @@ body.christmas-active .xmas-snow-card::before {
   display: block !important;
   position: absolute;
   top: -12px;
-  left: -2px;
+  /* a neve começa e termina dentro da curva do canto, sem corte reto sobrando para fora */
+  left: 2px;
   right: auto;
-  width: calc(100% + 4px);
+  width: calc(100% - 4px);
   height: 24px;
   background: url('img/natal/gelo.webp') 0 0 / auto 100% repeat-x;
-  border-radius: inherit;
-  border-bottom-left-radius: 0;
-  border-bottom-right-radius: 0;
+  /* pontas arredondadas, como um monte de neve assentado no canto */
+  border-radius: 12px 12px 8px 8px;
   pointer-events: none;
   z-index: 20;
   filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.35));
@@ -120,6 +120,7 @@ body.christmas-active .hfa.xmas-snow-card::before {
   top: -2px;
   left: 0;
   width: 100%;
+  border-radius: 0;
   z-index: 2;
 }
 
@@ -136,12 +137,12 @@ body.christmas-active .xmas-snow-btn::before {
   content: "";
   position: absolute;
   top: -7px;
-  /* os botões têm canto de 6px: a neve cobre a largura toda e segue esse canto */
-  left: -1px;
-  width: calc(100% + 2px);
+  /* os botões têm canto de 6px: a neve fica na parte reta e some suave perto do canto */
+  left: 1px;
+  width: calc(100% - 2px);
   height: 14px;
   background: url('img/natal/gelo.webp') 0 0 / auto 100% repeat-x;
-  border-radius: 6px 6px 0 0;
+  border-radius: 7px 7px 4px 4px;
   pointer-events: none;
   z-index: 15;
 }
