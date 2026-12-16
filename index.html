@@ -816,41 +816,16 @@ a{color:var(--acck)}
 .natal .logo::before{content:"";position:absolute;left:-9px;top:-17px;z-index:2;width:38px;aspect-ratio:320/229;background:url(img/natal/gorro.webp) 0 0/contain no-repeat;transform:rotate(-14deg);pointer-events:none}
 .natal .cria{position:relative}
 .natal .cria::before{content:"";position:absolute;left:8px;top:-12px;z-index:2;width:44px;aspect-ratio:320/229;background:url(img/natal/gorro.webp) 0 0/contain no-repeat;transform:rotate(-14deg);pointer-events:none}
-/* neve com pingentes no topo dos cards e botões (só a neve se repete; nada esticado) */
-.natal .nat,.natal .hnow>*,.natal .gld,.natal .cta .btn,.natal .facts div,.natal .tag{position:relative;overflow:visible}
-.natal .nat::after,.natal .hnow>*::after,.natal .gld::before,.natal .cta .btn::after,.natal .facts div::after,.natal .tag::after{content:"";position:absolute;left:0;right:0;top:-8px;height:24px;z-index:2;pointer-events:none;background:url(img/natal/gelo.webp) 0 0/auto 24px repeat-x;border-radius:inherit;border-bottom-left-radius:0;border-bottom-right-radius:0}
-.natal .cta .btn::after,.natal .facts div::after,.natal .tag::after{top:-6px;height:16px;background-size:auto 16px}
-.natal .cta .btn::after,.natal .tag::after{left:12px;right:12px;border-radius:10px 10px 0 0}
-/* azevinho em alguns cantos, como na referência */
-.natal .cta .btn.jg::before,.natal .tag::before,.natal .facts div:last-child::before{content:"";position:absolute;right:-12px;top:-14px;z-index:3;width:30px;aspect-ratio:1;background:url(img/natal/azevinho-p.webp) 50%/contain no-repeat;pointer-events:none}
-.natal .facts div:first-child::before{content:"";position:absolute;left:-12px;bottom:-12px;z-index:3;width:26px;aspect-ratio:1;background:url(img/natal/azevinho-p.webp) 50%/contain no-repeat;transform:scaleX(-1);pointer-events:none}
-/* cartão do evento: galhos com bolas nos cantos, festão com laço no meio, azevinho embaixo */
-.ncv{display:none}
-.natal .nat{margin-top:46px}
-.natal .ncv{display:block;position:absolute;z-index:3;pointer-events:none;background:0 0/contain no-repeat}
-.natal .ncv.e{left:-16px;top:-16px;width:118px;aspect-ratio:640/652;background-image:url(img/natal/canto-esq.webp)}
-.natal .ncv.d{right:-16px;top:-16px;width:118px;aspect-ratio:640/654;background-image:url(img/natal/canto-dir.webp)}
-.natal .ncv.m{left:50%;top:-26px;width:300px;aspect-ratio:900/199;transform:translateX(-50%);background-image:url(img/natal/festao-laco.webp)}
-.natal .ncv.be,.natal .ncv.bd{bottom:-14px;width:40px;aspect-ratio:1;background-image:url(img/natal/azevinho.webp)}
-.natal .ncv.be{left:-12px}.natal .ncv.bd{right:-12px;transform:scaleX(-1)}
-/* aviso e códigos */
-.natal .hnow{margin-top:34px}
-/* guilda: festão de azevinho no tamanho natural e biscoito */
-.natal .gld{margin-top:40px}
+/* neve desenhada sob medida por script: acompanha o canto arredondado de cada card, sem imagem colada */
+.nsn{display:none}
+.natal .nsn{display:block;position:absolute;z-index:2;pointer-events:none;overflow:visible;filter:drop-shadow(0 2px 1.5px rgba(0,0,0,.4))}
+.natal :is(.nat,.hnow>*,.gld,.cta .btn,.facts div,.tag){position:relative}
+.natal .nat,.natal .hnow>*,.natal .gld{overflow:visible}
+.natal .nat{margin-top:26px}
+.natal .nat .ntx{padding-top:30px}
+.natal .hnow{margin-top:22px}
+.natal .gld{margin-top:26px}
 .natal .gld .gph{border-radius:inherit}
-.natal .gld .gtx::before{content:"";position:absolute;left:50%;top:-28px;width:min(420px,70%);aspect-ratio:900/137;transform:translateX(-50%);background:url(img/natal/festao-azev.webp) 50% 0/contain no-repeat;pointer-events:none;z-index:3}
-.natal .gld::after{content:"";position:absolute;right:-14px;bottom:-22px;width:58px;aspect-ratio:176/220;background:url(img/natal/biscoito.webp) 0 0/contain no-repeat;transform:rotate(12deg);pointer-events:none;z-index:2}
-@media(max-width:700px){.natal .ncv.e,.natal .ncv.d{width:76px}.natal .ncv.m{width:190px;top:-18px}.natal .gld .gtx::before{width:80%}}
-/* andares: gelo no topo de cada cartão e guirlanda sob o título */
-.natal .hfa::before{content:"";position:absolute;left:0;right:0;top:-4px;height:42px;z-index:1;background:url(img/natal/gelo.webp) 0 0/auto 42px repeat-x;pointer-events:none}
-.natal .hhd{padding-bottom:26px;background:url(img/natal/guirlanda-neve.webp) 0 100%/auto 26px repeat-x}
-/* grupos (Mundo, Itens...): azevinho no título, guirlanda embaixo e um enfeite solto em cada */
-.natal .hdir .hg{position:relative}
-.natal .hdir .hg h2{border-bottom:0;padding-bottom:24px;background:url(img/natal/guirlanda-sinos.webp) 0 100%/auto 24px repeat-x}
-.natal .hdir .hg h2::before{display:block;content:"";width:30px;height:30px;transform:none;background:url(img/natal/azevinho.webp) 50%/contain no-repeat}
-/* rodapé */
-.natal footer{position:relative;padding-top:40px;background:url(img/natal/guirlanda-neve.webp) 50% 0/auto 34px repeat-x}
-@media(max-width:700px){.natal .nlan{display:none}.natal .nluz{height:44px;background-size:auto 44px}.natal .nat .ntx::after{display:none}.natal .gld::after{right:-4px;width:44px}}
 </style>
 <script>
 /* tema de Natal: de agora até 6 de janeiro; o botão no rodapé desliga e liga */
@@ -900,7 +875,7 @@ a{color:var(--acck)}
 <div id="none"><p>Nada encontrado com essa busca.</p><button type="button" class="btn o" data-add="">Adicione você mesmo</button></div>
 
 <div id="home">
- <div class="nat" id="nat" hidden><i class="ncv e" aria-hidden="true"></i><i class="ncv d" aria-hidden="true"></i><i class="ncv m" aria-hidden="true"></i><i class="ncv be" aria-hidden="true"></i><i class="ncv bd" aria-hidden="true"></i><div class="ntx"><span class="nk">Evento de Natal</span><h2 data-noi18n>Nicholas the Renegade: The First Christmas</h2><p>Começa na sexta, <b>18 de dezembro, às 20h</b>, e vai até segunda, <b>28 de dezembro, às 3h</b> (horário de Brasília).</p><p class="nfr">No seu horário: <b id="natl" data-noi18n></b></p></div><div class="nsd"><div class="nd"><b id="natn" data-noi18n></b><span id="natt"></span></div><a class="btn" href="https://www.roblox.com/events/3708110008926470813" target="_blank" rel="noopener">Ver o evento no Roblox</a></div></div>
+ <div class="nat" id="nat" hidden><div class="ntx"><span class="nk">Evento de Natal</span><h2 data-noi18n>Nicholas the Renegade: The First Christmas</h2><p>Começa na sexta, <b>18 de dezembro, às 20h</b>, e vai até segunda, <b>28 de dezembro, às 3h</b> (horário de Brasília).</p><p class="nfr">No seu horário: <b id="natl" data-noi18n></b></p></div><div class="nsd"><div class="nd"><b id="natn" data-noi18n></b><span id="natt"></span></div><a class="btn" href="https://www.roblox.com/events/3708110008926470813" target="_blank" rel="noopener">Ver o evento no Roblox</a></div></div>
  <div class="hnow">
   <div class="alert"><span class="pill o">Aviso oficial</span><div><b>O jogo foi lançado em 11 de dezembro, e todo personagem voltou ao nível 1.</b> Ficam os slots comprados, os rerolls de raça, as configurações e a guilda, e cada slot mantém a raça da beta. Chegaram as <a href="#memorias">Memórias</a>, o nível máximo 40 e o código <b>RELEASE</b>. O próximo plano é o evento de Natal do anime, <b>Nicholas the Renegade</b>, de 18 a 28 de dezembro. <b>Patch 3.1:</b> a bolsa foi para 500 espaços e as armas tier Z ganharam regras novas. <a href="#mecanicas">Veja o que mudou</a>.</div></div>
  <div id="hcod"></div></div>
@@ -4358,6 +4333,84 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&box.classList.conta
 let l0=null;try{l0=localStorage.getItem('ls-idioma')}catch(_){}
 setLang(l0||'en');document.documentElement.classList.remove('wl');
 }
+</script>
+<script>
+/* Natal: neve e guirlanda desenhadas no tamanho exato de cada card (refaz quando o card muda de largura) */
+(()=>{
+const NS='http://www.w3.org/2000/svg',ALVO='.nat,.hnow>*,.gld,.cta .btn,.facts div,.tag,.hfa';
+let seq=0;
+const f=n=>Math.round(n*10)/10;
+function aleat(s){return()=>(s=(s*16807)%2147483647)/2147483647}
+function desenha(el){
+ const W=el.offsetWidth,H=el.offsetHeight;if(!W||!H||el._nw===W)return;el._nw=W;
+ const cs=getComputedStyle(el),corta=cs.overflow==='hidden';
+ const pq=H<60,mini=H<34,ev=el.classList.contains('nat');
+ const R=Math.min(parseFloat(cs.borderTopLeftRadius)||0,H/2,W/2);
+ const th=R?(mini?2:pq?3:6):0,mo=mini?2:pq?3:6,d=mini?3:pq?4:7,gota=mini?2:pq?5:10;
+ const ox=corta?0:th,T=th+mo,x0=ox,x1=ox+W,y0=T,r=aleat(el._ns||(el._ns=(++seq)*7919+13));
+ const sag=ev?Math.min(24,W/30):0,alt=T+d+gota+(ev?sag+34:18);
+ let s=el.querySelector(':scope>svg.nsn');
+ if(!s){s=document.createElementNS(NS,'svg');s.setAttribute('class','nsn');s.setAttribute('aria-hidden','true');el.appendChild(s)}
+ s.setAttribute('width',W+2*ox);s.setAttribute('height',alt);s.setAttribute('viewBox',`0 0 ${W+2*ox} ${alt}`);
+ s.style.left=-ox+'px';s.style.top=(corta?0:-T)+'px';
+ const id='n'+el._ns,dr=Math.min(R,mini?4:pq?7:16),a=R?Math.acos(Math.max(0,1-dr/R)):0;
+ const Ro=R+th,Ri=Math.max(R-d,0);
+ const pc=(cx,rr,ang,lado)=>[f(cx+lado*rr*Math.sin(ang)),f(y0+R-rr*Math.cos(ang))];
+ // contorno de cima: desce pelo canto esquerdo, montinhos irregulares, sobe pelo canto direito
+ let p;
+ if(R){const[a1,b1]=pc(x0+R,Ro,a,-1);p=`M${a1} ${b1}A${f(Ro)} ${f(Ro)} 0 0 1 ${f(x0+R)} ${f(y0-th)}`}
+ else p=`M${x0} ${y0+d}L${x0} ${y0}`;
+ let x=x0+R;const fim=x1-R,passo=mini?[8,14]:pq?[12,22]:[22,46];
+ while(x<fim){const nx=Math.min(fim,x+passo[0]+r()*(passo[1]-passo[0])),ny=y0-th-r()*mo*.35;
+  p+=`Q${f((x+nx)/2)} ${f(y0-th-mo*(.55+r()*.45))} ${f(nx)} ${f(nx>=fim?y0-th:ny)}`;x=nx}
+ if(R){const[a2,b2]=pc(x1-R,Ro,a,1),[a3,b3]=pc(x1-R,Ri,a,1);
+  p+=`A${f(Ro)} ${f(Ro)} 0 0 1 ${a2} ${b2}Q${f((a2+a3)/2+1)} ${f(b2+3)} ${a3} ${b3}`;
+  p+=Ri?`A${f(Ri)} ${f(Ri)} 0 0 0 ${f(x1-R)} ${f(y0+d)}`:`L${f(x1-R)} ${f(y0+d)}`}
+ else p+=`L${x1} ${y0+d}`;
+ // borda de baixo com gotas de neve derretendo
+ const pin=[];x=x1-R;const ini=x0+R;
+ while(x>ini+4){const w=mini?4+r()*4:pq?6+r()*8:9+r()*16;if(x-w<ini)break;
+  if(r()<.55){const L=gota*(.35+r()*.65),bx=x-w;p+=`C${f(x)} ${f(y0+d+L*1.35)} ${f(bx)} ${f(y0+d+L*1.35)} ${f(bx)} ${f(y0+d)}`;
+   if(!mini&&r()<(pq?.35:.42))pin.push([bx+w*.5,y0+d+L*.9,2+r()*(pq?2:3),(pq?4:8)+r()*(pq?4:12)])}
+  else p+=`Q${f(x-w/2)} ${f(y0+d+1.5)} ${f(x-w)} ${f(y0+d)}`;x-=w}
+ if(R){const[a4,b4]=pc(x0+R,Ri,a,-1),[a5,b5]=pc(x0+R,Ro,a,-1);
+  p+=`L${f(x0+R)} ${f(y0+d)}`+(Ri?`A${f(Ri)} ${f(Ri)} 0 0 0 ${a4} ${b4}`:`L${a4} ${b4}`)+`Q${f((a4+a5)/2-1)} ${f(b4+3)} ${a5} ${b5}Z`}
+ else p+=`L${x0} ${y0+d}Z`;
+ let g='';
+ if(ev)g=guirlanda(x0+R*.6,x1-R*.6,y0+d-2,sag,r);
+ // pingentes de gelo
+ let pg='';for(const[cx,cy,w,L]of pin)pg+=`M${f(cx-w)} ${f(cy-1)}Q${f(cx-w*.3)} ${f(cy+L*.5)} ${f(cx)} ${f(cy+L)}Q${f(cx+w*.3)} ${f(cy+L*.5)} ${f(cx+w)} ${f(cy-1)}Z`;
+ // brilho na crista da neve
+  s.innerHTML=`<defs><linearGradient id="${id}a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#f3f8ff"/><stop offset="1" stop-color="#c3d6ee"/></linearGradient><linearGradient id="${id}b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9f5ff"/><stop offset="1" stop-color="#9ccaf5" stop-opacity=".15"/></linearGradient></defs>${g}<path d="${pg}" fill="url(#${id}b)"/><path d="${p}" fill="url(#${id}a)"/>${ev?laços:''}`;
+ laços='';
+}
+let laços='';
+// guirlanda de pinheiro em festões, com luzes e laços nos pontos de amarração
+function guirlanda(xa,xb,y,sag,r){
+ const n=Math.max(2,Math.round((xb-xa)/280)),cores=['#123d22','#1a4f2b','#22603a','#2d7444','#3c8a52'],ram=cores.map(()=>''),luz=['#ff4f5e','#ffd257','#4fe08a','#62c4ff'];
+ let neve='',lz='',bolas='';laços='';let k=0;
+ for(let i=0;i<n;i++){
+  const ax=xa+(xb-xa)*i/n,bx=xa+(xb-xa)*(i+1)/n,cx=(ax+bx)/2,cy=y+sag*2;
+  const pt=t=>[(1-t)*(1-t)*ax+2*(1-t)*t*cx+t*t*bx,(1-t)*(1-t)*y+2*(1-t)*t*cy+t*t*y];
+  const L=Math.hypot(bx-ax,sag*2)*1.05,N=Math.ceil(L/2.2);
+  for(let j=0;j<=N;j++){const t=j/N,[px,py]=pt(t),[qx,qy]=pt(Math.min(1,t+.01)),ang=Math.atan2(qy-py,qx-px);
+   for(let m=0;m<4;m++){const lado=r()<.5?-1:1,aa=ang+lado*(.45+r()*1.15),l=7+r()*8,sx=px+(r()-.5)*3,sy=py+(r()-.5)*3;
+    ram[(r()*cores.length)|0]+=`M${f(sx)} ${f(sy)}l${f(Math.cos(aa)*l)} ${f(Math.sin(aa)*l)}`}
+   if(j%4===0&&r()<.75){const nx=-Math.sin(ang),ny=Math.cos(ang);neve+=`<ellipse cx="${f(px-nx*5+(r()-.5)*3)}" cy="${f(py-ny*5)}" rx="${f(2+r()*2.6)}" ry="${f(1.3+r()*1.2)}" transform="rotate(${f(ang*57.3)} ${f(px-nx*5)} ${f(py-ny*5)})"/>`}
+   if(j%15===7){const c=luz[k++%4],lx=px+(r()-.5)*4,ly=py+5;lz+=`<circle cx="${f(lx)}" cy="${f(ly+3)}" r="9" fill="${c}" opacity=".28"/><rect x="${f(lx-1.8)}" y="${f(ly-2.5)}" width="3.6" height="3" rx=".8" fill="#2b2f3a"/><ellipse cx="${f(lx)}" cy="${f(ly+3)}" rx="3" ry="4.3" fill="${c}"/><ellipse cx="${f(lx-1)}" cy="${f(ly+1.6)}" rx=".9" ry="1.5" fill="#fff" opacity=".7"/>`}}
+  const[mx,my]=pt(.5),bc=i%2?'#e9b43a':'#c9283a',bh=i%2?'#fff2c2':'#ff8a95';
+  bolas+=`<path d="M${f(mx)} ${f(my+4)}v7" stroke="#c9a64a" stroke-width="1"/><rect x="${f(mx-2.2)}" y="${f(my+10)}" width="4.4" height="3" rx="1" fill="#d7b35a"/><circle cx="${f(mx)}" cy="${f(my+19)}" r="7" fill="${bc}"/><circle cx="${f(mx-2.4)}" cy="${f(my+16.4)}" r="2.2" fill="${bh}" opacity=".75"/>`;
+ }
+ for(let i=0;i<=n;i++){const bx=xa+(xb-xa)*i/n;laços+=laco(bx,y+2,i===0||i===n?.85:1)}
+ return`<g fill="none" stroke-linecap="round" stroke-width="1.9">${ram.map((d,i)=>`<path d="${d}" stroke="${cores[i]}"/>`).join('')}</g><g fill="#f4f9ff" opacity=".92">${neve}</g>${bolas}${lz}`;
+}
+function laco(x,y,e){return`<g transform="translate(${f(x)} ${f(y)}) scale(${e})"><path d="M-1 1L-8 17l4-2 2 4 3-17zM1 1l7 16-4-2-2 4-3-17z" fill="#a8172a"/><path d="M0 0C-6-9-17-8-15-1s9 4 15 1zM0 0c6-9 17-8 15-1s-9 4-15 1z" fill="#d42639" stroke="#8c1222" stroke-width="1"/><path d="M-3-2c-3-2-7-3-9-1M3-2c3-2 7-3 9-1" stroke="#ff7d8b" stroke-width="1.2" fill="none" stroke-linecap="round"/><ellipse cx="0" cy="0" rx="3.4" ry="3" fill="#b81c2f" stroke="#8c1222" stroke-width=".8"/></g>`}
+const ro=new ResizeObserver(es=>{for(const e of es)desenha(e.target)});
+function varre(){if(!document.documentElement.classList.contains('natal'))return;for(const el of document.querySelectorAll(ALVO))if(!el._nobs){el._nobs=1;ro.observe(el);desenha(el)}}
+let pend=0;const agenda=()=>{if(!pend){pend=1;requestAnimationFrame(()=>{pend=0;varre()})}};
+new MutationObserver(agenda).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['hidden','class']});
+agenda();
+})();
 </script>
 </body>
 </html>
