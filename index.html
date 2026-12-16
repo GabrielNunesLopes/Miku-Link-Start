@@ -636,6 +636,7 @@ main [hidden]{display:none!important}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}:not(.neve i,.nluz,.nlan,.nbri),*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+<link rel="stylesheet" href="christmas-theme.css">
 </head>
 <body class="home">
 <style>
@@ -663,7 +664,6 @@ main [hidden]{display:none!important}
 .natal .logo i{position:relative}.natal .logo i::after{width:32px;height:24px;left:-8px;top:-10px}
 /* neve acumulada em cima dos cartões da tela inicial */
 .nat,.natal .hnow>*{position:relative}
-.natal .nat::before,.natal .hnow>*::before{content:"";position:absolute;z-index:2;left:12px;right:12px;top:-7px;height:16px;border-radius:8px;background:var(--monte) 0 0/240px 16px repeat-x;filter:drop-shadow(0 2px 2px rgba(15,17,21,0.35));pointer-events:none}
 /* cartão do evento */
 .nat{display:grid;align-content:center;gap:6px;min-height:236px;margin-bottom:20px;padding:26px 46% 22px 24px;border:1px solid #35548c;border-radius:16px;background:#1d1f23;color:#f2f6ff;isolation:isolate}
 .nat[hidden]{display:none}.nat .cena{position:absolute;inset:0;z-index:-1;border-radius:15px;overflow:hidden}.nat .cena svg{position:absolute;right:0;bottom:0;height:100%;min-height:236px;width:auto;aspect-ratio:640/250;-webkit-mask-image:linear-gradient(90deg,transparent,#000 46%);mask-image:linear-gradient(90deg,transparent,#000 46%)}
@@ -796,36 +796,9 @@ a{color:var(--acck)}
 @media(max-width:1040px){#foto::after{left:-6%;right:-6%;background:url(img/aincrad-ceu.webp) 50% 42%/cover no-repeat}#foto::before{background:rgba(14,16,19,.55)}}
 /* topo da home do tamanho do conteúdo, sem buraco antes do evento */
 .ceu .hero,.hero{min-height:0;padding-bottom:36px}
-/* ===== Natal com as artes do glzyzy (img/natal) ===== */
-.nluz,.ncan,.nlan,.nbri{display:none}
+/* Natal: aqui só o fundo de Aincrad com neve; enfeites em christmas-theme.css */
 .natal #foto::after{background-image:url(img/natal/aincrad-neve.webp)}
-/* pisca-pisca pendurado na barra do topo */
-.natal .nluz{display:block;position:absolute;left:8px;right:8px;top:calc(100% - 14px);height:62px;z-index:-1;pointer-events:none;background:url(img/natal/luzes.webp) 0 0/auto 62px repeat-x;animation:npisca 1.6s steps(2,jump-none) infinite alternate}
-@keyframes npisca{from{filter:brightness(.82) saturate(.85)}to{filter:brightness(1.22) saturate(1.25) drop-shadow(0 0 6px rgba(255,214,120,.45))}}
-/* galhos nos cantos do topo e lanterna balançando */
-.natal .ncan{display:block;position:absolute;top:0;z-index:3;width:clamp(110px,19vw,250px);aspect-ratio:640/652;pointer-events:none;background:url(img/natal/canto-esq.webp) 0 0/contain no-repeat}
-.natal .ncan.e{left:0}.natal .ncan.d{right:0;background-image:url(img/natal/canto-dir.webp);background-position:100% 0}
-.natal .nlan{display:block;position:absolute;top:0;right:clamp(150px,17vw,250px);z-index:3;width:74px;aspect-ratio:320/607;pointer-events:none;transform-origin:50% 0;background:url(img/natal/lanterna.webp) 0 0/contain no-repeat;animation:nbalanca 3.6s ease-in-out infinite alternate}
-@keyframes nbalanca{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
-/* brilhos em volta do título */
-.natal .nbri{display:block;position:absolute;width:30px;aspect-ratio:1;pointer-events:none;background:url(img/natal/brilho.webp) 50%/contain no-repeat;animation:nbrilha 2.2s ease-in-out infinite}
-.natal .nbri.b1{left:-18px;top:-16px}.natal .nbri.b2{right:-26px;top:-4px;width:22px;animation-delay:.7s;background-image:url(img/natal/brilho-p.webp)}.natal .nbri.b3{right:22%;bottom:-14px;width:18px;animation-delay:1.4s}
-@keyframes nbrilha{0%,100%{opacity:.25;transform:scale(.6) rotate(0)}50%{opacity:1;transform:scale(1) rotate(20deg)}}
-/* gorro no logo e no avatar do criador */
-.natal .logo{position:relative}
-.natal .logo::before{content:"";position:absolute;left:-9px;top:-17px;z-index:2;width:38px;aspect-ratio:320/229;background:url(img/natal/gorro.webp) 0 0/contain no-repeat;transform:rotate(-14deg);pointer-events:none}
-.natal .cria{position:relative}
-.natal .cria::before{content:"";position:absolute;left:8px;top:-12px;z-index:2;width:44px;aspect-ratio:320/229;background:url(img/natal/gorro.webp) 0 0/contain no-repeat;transform:rotate(-14deg);pointer-events:none}
-/* neve desenhada sob medida por script: acompanha o canto arredondado de cada card, sem imagem colada */
-.nsn{display:none}
-.natal .nsn{display:block;position:absolute;z-index:2;pointer-events:none;overflow:visible;filter:drop-shadow(0 2px 1.5px rgba(0,0,0,.4))}
-.natal :is(.nat,.hnow>*,.gld,.cta .btn,.facts div,.tag){position:relative}
-.natal .nat,.natal .hnow>*,.natal .gld{overflow:visible}
-.natal .nat{margin-top:26px}
-.natal .nat .ntx{padding-top:30px}
-.natal .hnow{margin-top:22px}
-.natal .gld{margin-top:26px}
-.natal .gld .gph{border-radius:inherit}
+.natal .neve{display:none!important}
 </style>
 <script>
 /* tema de Natal: de agora até 6 de janeiro; o botão no rodapé desliga e liga */
@@ -834,7 +807,7 @@ a{color:var(--acck)}
 <canvas id="sky" aria-hidden="true"></canvas><div id="foto" aria-hidden="true"></div><div id="dim" aria-hidden="true"></div><div class="neve" aria-hidden="true"><i></i><i></i></div>
 
 <div class="bar"><div class="in">
- <a class="logo" href="#topo" aria-label="LINK START! Wiki, ir ao topo"><i><svg width="26" height="26" viewBox="8 6 48 52" fill="#fff" aria-hidden="true"><path d="M32 7l2.4 6h-4.8z"/><path d="M28.6 14h6.8v5h-6.8zM26.4 20.5h11.2v5H26.4zM24 27h16v5H24zM21.5 33.5h21v4.5h-21z"/><path d="M8 39.5h48l-5 3.5H13z"/><path d="M20 44.5h24l-5.5 6-2.5 6-3-4.5-3.5 1.5-3.5-5z" opacity=".55"/></svg></i><b>LINK START! Wiki</b></a>
+ <a class="logo" href="#topo" aria-label="LINK START! Wiki, ir ao topo"><i class="xmas-santa-hat-target"><svg width="26" height="26" viewBox="8 6 48 52" fill="#fff" aria-hidden="true"><path d="M32 7l2.4 6h-4.8z"/><path d="M28.6 14h6.8v5h-6.8zM26.4 20.5h11.2v5H26.4zM24 27h16v5H24zM21.5 33.5h21v4.5h-21z"/><path d="M8 39.5h48l-5 3.5H13z"/><path d="M20 44.5h24l-5.5 6-2.5 6-3-4.5-3.5 1.5-3.5-5z" opacity=".55"/></svg></i><b>LINK START! Wiki</b></a>
  <button type="button" class="menub" id="menub" aria-expanded="false" aria-controls="tabs" aria-label="Menu"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>Menu</span></button>
  <nav class="tabs" id="tabs" aria-label="Seções"></nav>
  <div class="qbx"><input id="q" type="search" placeholder="Buscar…" aria-label="Buscar na wiki" role="combobox" aria-expanded="false" aria-controls="qop" aria-autocomplete="list" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><div class="fop qop" id="qop" role="listbox" aria-label="Buscar na wiki" hidden></div></div>
@@ -842,10 +815,10 @@ a{color:var(--acck)}
   <div class="lm" id="langm" role="menu"><button type="button" role="menuitemradio" data-l="en"><b>EN</b>English</button><button type="button" role="menuitemradio" data-l="pt"><b>PT</b>Português</button><button type="button" role="menuitemradio" data-l="es"><b>ES</b>Español</button></div></div>
  <a id="ctb" href="#conta"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c.6-4.5 4-7 8-7s7.4 2.5 8 7"/></svg><span>Entrar</span></a>
  <button class="x" id="up" type="button" aria-label="Voltar ao topo"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
-</div><i class="nluz" aria-hidden="true"></i></div>
+</div></div>
 
 <header class="hero" id="topo">
- <i class="ncan e" aria-hidden="true"></i><i class="ncan d" aria-hidden="true"></i><i class="nlan" aria-hidden="true"></i>
+ 
  <svg class="scene" id="scene" viewBox="0 -120 1200 720" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
  <svg class="scene cl" id="sceneC" viewBox="0 -120 1200 720" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
  <svg class="scene" id="sceneF" viewBox="0 -120 1200 720" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
@@ -856,7 +829,7 @@ a{color:var(--acck)}
   </div>
   <div class="title">
    <span class="tag">Fan wiki · não oficial</span> <a class="hcr" href="https://discord.gg/WX8FktBaAZ" target="_blank" rel="noopener"><span>Wiki criada por</span> <b data-noi18n>glzyzy</b></a>
-   <div class="h1w"><i class="nbri b1" aria-hidden="true"></i><i class="nbri b2" aria-hidden="true"></i><i class="nbri b3" aria-hidden="true"></i><span class="glow" aria-hidden="true">LINK START!</span><h1>LINK START!</h1></div>
+   <div class="h1w"><span class="glow" aria-hidden="true">LINK START!</span><h1 class="hero-title">LINK START!</h1></div>
    <p>Guia feito por fãs do RPG de mundo aberto do Roblox: suba os andares, domine as Sword Skills e não perca suas três vidas.</p>
    <div class="cdw" id="cdw" role="timer" hidden>
     <div id="cdon"><small>Lançamento completo em</small>
@@ -864,7 +837,7 @@ a{color:var(--acck)}
     <div id="cdoff" hidden><strong>Chegou a hora do lançamento!</strong><small>Se o jogo ainda não abriu, espere alguns minutos e tente de novo.</small></div>
     <div class="cdl" id="cdl"><span>No seu horário:</span> <b id="cdt" data-noi18n></b></div>
    </div>
-   <div class="cta"><a class="btn jg" href="https://www.roblox.com/games/126607615038559/Link-Start" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 3.5v17a1 1 0 0 0 1.5.9l14-8.5a1 1 0 0 0 0-1.8l-14-8.5A1 1 0 0 0 6 3.5z"/></svg><span>Jogar no Roblox</span></a><a class="btn o" href="#bestiario">Abrir o Bestiário</a><a class="btn" href="#inicio">Guia para começar</a></div>
+   <div class="cta"><a class="btn jg xmas-snow-btn" href="https://www.roblox.com/games/126607615038559/Link-Start" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 3.5v17a1 1 0 0 0 1.5.9l14-8.5a1 1 0 0 0 0-1.8l-14-8.5A1 1 0 0 0 6 3.5z"/></svg><span>Jogar no Roblox</span></a><a class="btn o xmas-snow-btn" href="#bestiario">Abrir o Bestiário</a><a class="btn xmas-snow-btn" href="#inicio">Guia para começar</a></div>
    <div class="facts"><div style="--i:0"><b>Lançado</b><span>em 11/12/2026</span></div><div style="--i:1"><b>3 andares</b><span>abertos no jogo</span></div><div style="--i:2"><b>3 vidas</b><span>por personagem</span></div><div style="--i:3"><b>24</b><span>jogadores/servidor</span></div></div>
   </div>
  </div>
@@ -875,12 +848,12 @@ a{color:var(--acck)}
 <div id="none"><p>Nada encontrado com essa busca.</p><button type="button" class="btn o" data-add="">Adicione você mesmo</button></div>
 
 <div id="home">
- <div class="nat" id="nat" hidden><div class="ntx"><span class="nk">Evento de Natal</span><h2 data-noi18n>Nicholas the Renegade: The First Christmas</h2><p>Começa na sexta, <b>18 de dezembro, às 20h</b>, e vai até segunda, <b>28 de dezembro, às 3h</b> (horário de Brasília).</p><p class="nfr">No seu horário: <b id="natl" data-noi18n></b></p></div><div class="nsd"><div class="nd"><b id="natn" data-noi18n></b><span id="natt"></span></div><a class="btn" href="https://www.roblox.com/events/3708110008926470813" target="_blank" rel="noopener">Ver o evento no Roblox</a></div></div>
+ <div class="nat xmas-event-banner" id="nat" hidden><div class="ntx"><span class="nk">Evento de Natal</span><h2 data-noi18n>Nicholas the Renegade: The First Christmas</h2><p>Começa na sexta, <b>18 de dezembro, às 20h</b>, e vai até segunda, <b>28 de dezembro, às 3h</b> (horário de Brasília).</p><p class="nfr">No seu horário: <b id="natl" data-noi18n></b></p></div><div class="nsd"><div class="nd"><b id="natn" data-noi18n></b><span id="natt"></span></div><a class="btn" href="https://www.roblox.com/events/3708110008926470813" target="_blank" rel="noopener">Ver o evento no Roblox</a></div></div>
  <div class="hnow">
-  <div class="alert"><span class="pill o">Aviso oficial</span><div><b>O jogo foi lançado em 11 de dezembro, e todo personagem voltou ao nível 1.</b> Ficam os slots comprados, os rerolls de raça, as configurações e a guilda, e cada slot mantém a raça da beta. Chegaram as <a href="#memorias">Memórias</a>, o nível máximo 40 e o código <b>RELEASE</b>. O próximo plano é o evento de Natal do anime, <b>Nicholas the Renegade</b>, de 18 a 28 de dezembro. <b>Patch 3.1:</b> a bolsa foi para 500 espaços e as armas tier Z ganharam regras novas. <a href="#mecanicas">Veja o que mudou</a>.</div></div>
- <div id="hcod"></div></div>
+  <div class="alert xmas-snow-card"><span class="pill o">Aviso oficial</span><div><b>O jogo foi lançado em 11 de dezembro, e todo personagem voltou ao nível 1.</b> Ficam os slots comprados, os rerolls de raça, as configurações e a guilda, e cada slot mantém a raça da beta. Chegaram as <a href="#memorias">Memórias</a>, o nível máximo 40 e o código <b>RELEASE</b>. O próximo plano é o evento de Natal do anime, <b>Nicholas the Renegade</b>, de 18 a 28 de dezembro. <b>Patch 3.1:</b> a bolsa foi para 500 espaços e as armas tier Z ganharam regras novas. <a href="#mecanicas">Veja o que mudou</a>.</div></div>
+ <div id="hcod" class="xmas-snow-card"></div></div>
  <div id="hgr"></div>
- <a class="gld" href="https://discord.gg/WX8FktBaAZ" target="_blank" rel="noopener"><span class="gph"><img class="gbf" src="img/miku-maphia.png" width="236" height="236" alt="Logo da guilda Miku Maphia" loading="lazy" decoding="async"></span><span class="gtx"><small>Procurando guilda?</small><b class="gnm" data-noi18n>Miku Maphia</b><span class="gds">A Miku Maphia é a guilda do criador desta wiki. Se quiser subir os andares com a gente, entre no nosso Discord.</span><span class="gtg">Raids, parties e andares · PT / EN / ES</span></span><span class="btn">Entrar na guilda</span></a>
+ <a class="gld xmas-snow-card" href="https://discord.gg/WX8FktBaAZ" target="_blank" rel="noopener"><span class="gph"><img class="gbf" src="img/miku-maphia.png" width="236" height="236" alt="Logo da guilda Miku Maphia" loading="lazy" decoding="async"></span><span class="gtx"><small>Procurando guilda?</small><b class="gnm" data-noi18n>Miku Maphia</b><span class="gds">A Miku Maphia é a guilda do criador desta wiki. Se quiser subir os andares com a gente, entre no nosso Discord.</span><span class="gtg">Raids, parties e andares · PT / EN / ES</span></span><span class="btn">Entrar na guilda</span></a>
 </div>
 <nav id="crumb" aria-label="Seções"></nav>
 <nav id="toc" aria-label="Nesta página" hidden></nav>
@@ -1593,7 +1566,7 @@ a{color:var(--acck)}
 </section>
 
 <nav id="pn" aria-label="Páginas"></nav>
-<footer><div class="cria"><img class="crn" src="img/glzyzy.png" alt="" width="46" height="46" loading="lazy" decoding="async"><div><small>Wiki criada por</small><b data-noi18n>glzyzy</b></div><a class="btn" href="https://discord.gg/WX8FktBaAZ" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.865-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.74 19.74 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.319 13.58.099 18.058a.082.082 0 0 0 .031.056 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.042-.106 13.1 13.1 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .078-.011c3.928 1.794 8.18 1.794 12.061 0a.074.074 0 0 1 .079.01c.12.099.246.198.373.292a.077.077 0 0 1-.007.128 12.3 12.3 0 0 1-1.873.891.077.077 0 0 0-.041.107c.36.698.772 1.363 1.225 1.993a.076.076 0 0 0 .084.029 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.055c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.029zM8.02 15.331c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg><span data-noi18n>Discord</span></a></div><p><a href="https://www.roblox.com/games/126607615038559/Link-Start" target="_blank" rel="noopener">Jogar no Roblox</a></p><p><b>LINK START! Fan Wiki</b> é feita por fãs, sem ligação com os criadores do jogo ou com o Roblox. Imagens das criaturas, raças e familiares: <a href="https://linkstart.fandom.com/wiki/LinkStart_Wiki">LinkStart Wiki (Fandom)</a>, licença CC BY-SA. As outras ilustrações são desta wiki. Informações da beta de dezembro de 2026, de prints do jogo e destas fontes: <a href="https://trello.com/b/RXPuVmHp/link-start-fan-made">Trello Link Start [Fan Made]</a> · <a href="https://linkstart.wiki/">linkstart.wiki</a> · <a href="https://link-start-game.wiki/">link-start-game.wiki</a> · <a href="https://www.treyexgaming.com/roblox-link-start-beginner-guide/">Treyex Gaming</a> · <a href="https://grindnstrat.com/link-start-weapon-tier-list/">Grind n Strat</a> · <a href="https://bloxidex.com/games/link-start/">Bloxidex</a></p><button type="button" class="natb" id="natb" hidden></button></footer>
+<footer><div class="cria"><span class="xmas-santa-hat-target"><img class="crn" src="img/glzyzy.png" alt="" width="46" height="46" loading="lazy" decoding="async"></span><div><small>Wiki criada por</small><b data-noi18n>glzyzy</b></div><a class="btn" href="https://discord.gg/WX8FktBaAZ" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.865-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.74 19.74 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.319 13.58.099 18.058a.082.082 0 0 0 .031.056 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.042-.106 13.1 13.1 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .078-.011c3.928 1.794 8.18 1.794 12.061 0a.074.074 0 0 1 .079.01c.12.099.246.198.373.292a.077.077 0 0 1-.007.128 12.3 12.3 0 0 1-1.873.891.077.077 0 0 0-.041.107c.36.698.772 1.363 1.225 1.993a.076.076 0 0 0 .084.029 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.055c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.029zM8.02 15.331c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg><span data-noi18n>Discord</span></a></div><p><a href="https://www.roblox.com/games/126607615038559/Link-Start" target="_blank" rel="noopener">Jogar no Roblox</a></p><p><b>LINK START! Fan Wiki</b> é feita por fãs, sem ligação com os criadores do jogo ou com o Roblox. Imagens das criaturas, raças e familiares: <a href="https://linkstart.fandom.com/wiki/LinkStart_Wiki">LinkStart Wiki (Fandom)</a>, licença CC BY-SA. As outras ilustrações são desta wiki. Informações da beta de dezembro de 2026, de prints do jogo e destas fontes: <a href="https://trello.com/b/RXPuVmHp/link-start-fan-made">Trello Link Start [Fan Made]</a> · <a href="https://linkstart.wiki/">linkstart.wiki</a> · <a href="https://link-start-game.wiki/">link-start-game.wiki</a> · <a href="https://www.treyexgaming.com/roblox-link-start-beginner-guide/">Treyex Gaming</a> · <a href="https://grindnstrat.com/link-start-weapon-tier-list/">Grind n Strat</a> · <a href="https://bloxidex.com/games/link-start/">Bloxidex</a></p><button type="button" class="natb" id="natb" hidden></button></footer>
 </main>
 
 <dialog id="pk" aria-labelledby="pkt" tabindex="-1">
@@ -3916,7 +3889,7 @@ $('tabs').innerHTML='<a href="#topo">Início</a>'+PAG.map(g=>`<div class="g" dat
 for(const g of PAG)for(const[id,,,a]of g.p){const s=$(id);s.dataset.g=g.g;s.querySelector('.wh').insertAdjacentHTML('beforeend',`<span class="wa" aria-hidden="true">${artOf(a)}</span>`)}
 /* tela inicial */
 $('hcod').innerHTML='<h3>Códigos ativos</h3>'+[...document.querySelectorAll('#codigos [data-code]')].map(b=>`<div class="hcl"><b>${b.dataset.code}</b><span>${b.closest('.card').querySelector('p b').textContent}</span><button type="button" class="btn sm o" data-code="${b.dataset.code}">Copiar</button></div>`).join('')+'<a href="#codigos">Como resgatar</a>';
-{const fl=[...document.querySelectorAll('#andares .card.ban')].slice(0,3).map((c,i)=>`<a class="hfa" href="#andares"><img src="img/b_andar${i+1}.jpg?3" alt="" loading="lazy" decoding="async"><span><small>Andar ${i+1}</small><b>${c.querySelector('h3').textContent}</b></span></a>`).join('');
+{const fl=[...document.querySelectorAll('#andares .card.ban')].slice(0,3).map((c,i)=>`<a class="hfa xmas-snow-card" href="#andares"><img src="img/b_andar${i+1}.jpg?3" alt="" loading="lazy" decoding="async"><span><small>Andar ${i+1}</small><b>${c.querySelector('h3').textContent}</b></span></a>`).join('');
  $('hgr').innerHTML=`<section class="hfl"><div class="hhd"><h2>Os andares</h2><a href="#andares">Ver todos</a></div><div class="hfls">${fl}</div></section><div class="hdir">`+PAG.map(g=>`<section class="hg" data-g="${g.g}"><h2>${g.n}</h2><ul>${g.p.map(([id,n,d,a])=>`<li><a href="#${id}"><img src="img/${a[0]}.webp" alt="" loading="lazy" decoding="async"${a[0].startsWith('r_')?' class="pic"':''}><span><b>${n}</b><small>${d}</small></span></a></li>`).join('')}</ul></section>`).join('')+'</div>'}
 /* troca de página */
 const closeNav=()=>{$('tabs').classList.remove('open');$('menub').setAttribute('aria-expanded','false');document.querySelectorAll('#tabs .g.open').forEach(g=>{g.classList.remove('open');g.querySelector('.gb').setAttribute('aria-expanded','false')})};
@@ -4334,83 +4307,7 @@ let l0=null;try{l0=localStorage.getItem('ls-idioma')}catch(_){}
 setLang(l0||'en');document.documentElement.classList.remove('wl');
 }
 </script>
-<script>
-/* Natal: neve e guirlanda desenhadas no tamanho exato de cada card (refaz quando o card muda de largura) */
-(()=>{
-const NS='http://www.w3.org/2000/svg',ALVO='.nat,.hnow>*,.gld,.cta .btn,.facts div,.tag,.hfa';
-let seq=0;
-const f=n=>Math.round(n*10)/10;
-function aleat(s){return()=>(s=(s*16807)%2147483647)/2147483647}
-function desenha(el){
- const W=el.offsetWidth,H=el.offsetHeight;if(!W||!H||el._nw===W)return;el._nw=W;
- const cs=getComputedStyle(el),corta=cs.overflow==='hidden';
- const pq=H<60,mini=H<34,ev=el.classList.contains('nat');
- const R=Math.min(parseFloat(cs.borderTopLeftRadius)||0,H/2,W/2);
- const th=R?(mini?2:pq?3:6):0,mo=mini?2:pq?3:6,d=mini?3:pq?4:7,gota=mini?2:pq?5:10;
- const ox=corta?0:th,T=th+mo,x0=ox,x1=ox+W,y0=T,r=aleat(el._ns||(el._ns=(++seq)*7919+13));
- const sag=ev?Math.min(24,W/30):0,alt=T+d+gota+(ev?sag+34:18);
- let s=el.querySelector(':scope>svg.nsn');
- if(!s){s=document.createElementNS(NS,'svg');s.setAttribute('class','nsn');s.setAttribute('aria-hidden','true');el.appendChild(s)}
- s.setAttribute('width',W+2*ox);s.setAttribute('height',alt);s.setAttribute('viewBox',`0 0 ${W+2*ox} ${alt}`);
- s.style.left=-ox+'px';s.style.top=(corta?0:-T)+'px';
- const id='n'+el._ns,dr=Math.min(R,mini?4:pq?7:16),a=R?Math.acos(Math.max(0,1-dr/R)):0;
- const Ro=R+th,Ri=Math.max(R-d,0);
- const pc=(cx,rr,ang,lado)=>[f(cx+lado*rr*Math.sin(ang)),f(y0+R-rr*Math.cos(ang))];
- // contorno de cima: desce pelo canto esquerdo, montinhos irregulares, sobe pelo canto direito
- let p;
- if(R){const[a1,b1]=pc(x0+R,Ro,a,-1);p=`M${a1} ${b1}A${f(Ro)} ${f(Ro)} 0 0 1 ${f(x0+R)} ${f(y0-th)}`}
- else p=`M${x0} ${y0+d}L${x0} ${y0}`;
- let x=x0+R;const fim=x1-R,passo=mini?[8,14]:pq?[12,22]:[22,46];
- while(x<fim){const nx=Math.min(fim,x+passo[0]+r()*(passo[1]-passo[0])),ny=y0-th-r()*mo*.35;
-  p+=`Q${f((x+nx)/2)} ${f(y0-th-mo*(.55+r()*.45))} ${f(nx)} ${f(nx>=fim?y0-th:ny)}`;x=nx}
- if(R){const[a2,b2]=pc(x1-R,Ro,a,1),[a3,b3]=pc(x1-R,Ri,a,1);
-  p+=`A${f(Ro)} ${f(Ro)} 0 0 1 ${a2} ${b2}Q${f((a2+a3)/2+1)} ${f(b2+3)} ${a3} ${b3}`;
-  p+=Ri?`A${f(Ri)} ${f(Ri)} 0 0 0 ${f(x1-R)} ${f(y0+d)}`:`L${f(x1-R)} ${f(y0+d)}`}
- else p+=`L${x1} ${y0+d}`;
- // borda de baixo com gotas de neve derretendo
- const pin=[];x=x1-R;const ini=x0+R;
- while(x>ini+4){const w=mini?4+r()*4:pq?6+r()*8:9+r()*16;if(x-w<ini)break;
-  if(r()<.55){const L=gota*(.35+r()*.65),bx=x-w;p+=`C${f(x)} ${f(y0+d+L*1.35)} ${f(bx)} ${f(y0+d+L*1.35)} ${f(bx)} ${f(y0+d)}`;
-   if(!mini&&r()<(pq?.35:.42))pin.push([bx+w*.5,y0+d+L*.9,2+r()*(pq?2:3),(pq?4:8)+r()*(pq?4:12)])}
-  else p+=`Q${f(x-w/2)} ${f(y0+d+1.5)} ${f(x-w)} ${f(y0+d)}`;x-=w}
- if(R){const[a4,b4]=pc(x0+R,Ri,a,-1),[a5,b5]=pc(x0+R,Ro,a,-1);
-  p+=`L${f(x0+R)} ${f(y0+d)}`+(Ri?`A${f(Ri)} ${f(Ri)} 0 0 0 ${a4} ${b4}`:`L${a4} ${b4}`)+`Q${f((a4+a5)/2-1)} ${f(b4+3)} ${a5} ${b5}Z`}
- else p+=`L${x0} ${y0+d}Z`;
- let g='';
- if(ev)g=guirlanda(x0+R*.6,x1-R*.6,y0+d-2,sag,r);
- // pingentes de gelo
- let pg='';for(const[cx,cy,w,L]of pin)pg+=`M${f(cx-w)} ${f(cy-1)}Q${f(cx-w*.3)} ${f(cy+L*.5)} ${f(cx)} ${f(cy+L)}Q${f(cx+w*.3)} ${f(cy+L*.5)} ${f(cx+w)} ${f(cy-1)}Z`;
- // brilho na crista da neve
-  s.innerHTML=`<defs><linearGradient id="${id}a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#f3f8ff"/><stop offset="1" stop-color="#c3d6ee"/></linearGradient><linearGradient id="${id}b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9f5ff"/><stop offset="1" stop-color="#9ccaf5" stop-opacity=".15"/></linearGradient></defs>${g}<path d="${pg}" fill="url(#${id}b)"/><path d="${p}" fill="url(#${id}a)"/>${ev?laços:''}`;
- laços='';
-}
-let laços='';
-// guirlanda de pinheiro em festões, com luzes e laços nos pontos de amarração
-function guirlanda(xa,xb,y,sag,r){
- const n=Math.max(2,Math.round((xb-xa)/280)),cores=['#123d22','#1a4f2b','#22603a','#2d7444','#3c8a52'],ram=cores.map(()=>''),luz=['#ff4f5e','#ffd257','#4fe08a','#62c4ff'];
- let neve='',lz='',bolas='';laços='';let k=0;
- for(let i=0;i<n;i++){
-  const ax=xa+(xb-xa)*i/n,bx=xa+(xb-xa)*(i+1)/n,cx=(ax+bx)/2,cy=y+sag*2;
-  const pt=t=>[(1-t)*(1-t)*ax+2*(1-t)*t*cx+t*t*bx,(1-t)*(1-t)*y+2*(1-t)*t*cy+t*t*y];
-  const L=Math.hypot(bx-ax,sag*2)*1.05,N=Math.ceil(L/2.2);
-  for(let j=0;j<=N;j++){const t=j/N,[px,py]=pt(t),[qx,qy]=pt(Math.min(1,t+.01)),ang=Math.atan2(qy-py,qx-px);
-   for(let m=0;m<4;m++){const lado=r()<.5?-1:1,aa=ang+lado*(.45+r()*1.15),l=7+r()*8,sx=px+(r()-.5)*3,sy=py+(r()-.5)*3;
-    ram[(r()*cores.length)|0]+=`M${f(sx)} ${f(sy)}l${f(Math.cos(aa)*l)} ${f(Math.sin(aa)*l)}`}
-   if(j%4===0&&r()<.75){const nx=-Math.sin(ang),ny=Math.cos(ang);neve+=`<ellipse cx="${f(px-nx*5+(r()-.5)*3)}" cy="${f(py-ny*5)}" rx="${f(2+r()*2.6)}" ry="${f(1.3+r()*1.2)}" transform="rotate(${f(ang*57.3)} ${f(px-nx*5)} ${f(py-ny*5)})"/>`}
-   if(j%15===7){const c=luz[k++%4],lx=px+(r()-.5)*4,ly=py+5;lz+=`<circle cx="${f(lx)}" cy="${f(ly+3)}" r="9" fill="${c}" opacity=".28"/><rect x="${f(lx-1.8)}" y="${f(ly-2.5)}" width="3.6" height="3" rx=".8" fill="#2b2f3a"/><ellipse cx="${f(lx)}" cy="${f(ly+3)}" rx="3" ry="4.3" fill="${c}"/><ellipse cx="${f(lx-1)}" cy="${f(ly+1.6)}" rx=".9" ry="1.5" fill="#fff" opacity=".7"/>`}}
-  const[mx,my]=pt(.5),bc=i%2?'#e9b43a':'#c9283a',bh=i%2?'#fff2c2':'#ff8a95';
-  bolas+=`<path d="M${f(mx)} ${f(my+4)}v7" stroke="#c9a64a" stroke-width="1"/><rect x="${f(mx-2.2)}" y="${f(my+10)}" width="4.4" height="3" rx="1" fill="#d7b35a"/><circle cx="${f(mx)}" cy="${f(my+19)}" r="7" fill="${bc}"/><circle cx="${f(mx-2.4)}" cy="${f(my+16.4)}" r="2.2" fill="${bh}" opacity=".75"/>`;
- }
- for(let i=0;i<=n;i++){const bx=xa+(xb-xa)*i/n;laços+=laco(bx,y+2,i===0||i===n?.85:1)}
- return`<g fill="none" stroke-linecap="round" stroke-width="1.9">${ram.map((d,i)=>`<path d="${d}" stroke="${cores[i]}"/>`).join('')}</g><g fill="#f4f9ff" opacity=".92">${neve}</g>${bolas}${lz}`;
-}
-function laco(x,y,e){return`<g transform="translate(${f(x)} ${f(y)}) scale(${e})"><path d="M-1 1L-8 17l4-2 2 4 3-17zM1 1l7 16-4-2-2 4-3-17z" fill="#a8172a"/><path d="M0 0C-6-9-17-8-15-1s9 4 15 1zM0 0c6-9 17-8 15-1s-9 4-15 1z" fill="#d42639" stroke="#8c1222" stroke-width="1"/><path d="M-3-2c-3-2-7-3-9-1M3-2c3-2 7-3 9-1" stroke="#ff7d8b" stroke-width="1.2" fill="none" stroke-linecap="round"/><ellipse cx="0" cy="0" rx="3.4" ry="3" fill="#b81c2f" stroke="#8c1222" stroke-width=".8"/></g>`}
-const ro=new ResizeObserver(es=>{for(const e of es)desenha(e.target)});
-function varre(){if(!document.documentElement.classList.contains('natal'))return;for(const el of document.querySelectorAll(ALVO))if(!el._nobs){el._nobs=1;ro.observe(el);desenha(el)}}
-let pend=0;const agenda=()=>{if(!pend){pend=1;requestAnimationFrame(()=>{pend=0;varre()})}};
-new MutationObserver(agenda).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['hidden','class']});
-agenda();
-})();
-</script>
+<canvas id="christmas-snow-canvas" aria-hidden="true"></canvas>
+<script src="christmas-theme.js"></script>
 </body>
 </html>
