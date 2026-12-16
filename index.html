@@ -633,7 +633,7 @@ main [hidden]{display:none!important}
 @media(max-width:1000px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.hnow{grid-template-columns:minmax(0,1fr)}}
 @media(min-width:601px) and (max-width:1040px){.ceu .title{max-width:430px}}@media(max-width:1040px){.wa{display:none}.hero{padding-bottom:26px}}@media(max-width:860px){.sec>.wh{min-height:0}.sec>.wh .sub{max-width:none}#crumb .hm,#crumb .sep,#crumb .cg{display:none}.sib{margin:0}}
 @media(max-width:600px){.ban .art{aspect-ratio:1.7}.ban .art .pill{left:auto;right:12px;bottom:12px;font-size:15px}.tiles{gap:10px}.tile{min-height:196px;padding:12px 13px}.tile b{font-size:18px}.tile small{font-size:13px}.ta{right:8px;height:96px}.ta img{height:96px;max-width:118px}.ta img.pic{width:88px;height:88px}.tile .ti{left:10px;top:10px;width:34px;height:34px}.wide .ta{height:170px}.wide .ta img{height:150px;max-width:150px}.wide .ta img:nth-child(1){display:none}.wide .ta img:nth-child(3){height:132px}.tile.wide small{max-width:15ch}.wide .ta img:nth-child(2){height:136px}.title .facts{display:none}.hero .wrap{display:flex;flex-direction:column}.hud{order:2;padding-top:20px}.player{width:100%;max-width:340px}.ceu .title{margin-top:clamp(200px,33vh,300px)}.ceu .hero::before{background:linear-gradient(transparent 38%,rgba(15,17,21,0.6) 62%);-webkit-mask-image:linear-gradient(#000 82%,transparent);mask-image:linear-gradient(#000 82%,transparent)}.hero{padding-bottom:30px;min-height:540px}.mm a:last-child:nth-child(odd){grid-column:1/-1}.tile.wide b{font-size:24px}.kv.two{grid-template-columns:1fr auto}.hnow .alert{flex-direction:column}#pn a{padding:12px;gap:10px}#pn .ti{display:none}.sec>.wh .ic{grid-row:1;width:42px;height:42px}.sec>.wh h2{align-self:center}.sec>.wh .sub{grid-column:1/-1}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}:not(.neve i),*::before,*::after{animation:none!important;transition:none!important}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}:not(.neve i,.nluz,.nlan,.nbri),*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -796,6 +796,56 @@ a{color:var(--acck)}
 @media(max-width:1040px){#foto::after{left:-6%;right:-6%;background:url(img/aincrad-ceu.webp) 50% 42%/cover no-repeat}#foto::before{background:rgba(14,16,19,.55)}}
 /* topo da home do tamanho do conteúdo, sem buraco antes do evento */
 .ceu .hero,.hero{min-height:0;padding-bottom:36px}
+/* ===== Natal com as artes do glzyzy (img/natal) ===== */
+.nluz,.ncan,.nlan,.nbri{display:none}
+.natal #foto::after{background-image:url(img/natal/aincrad-neve.webp)}
+/* pisca-pisca pendurado na barra do topo */
+.natal .nluz{display:block;position:absolute;left:8px;right:8px;top:calc(100% - 14px);height:62px;z-index:-1;pointer-events:none;background:url(img/natal/luzes.webp) 0 0/auto 62px repeat-x;animation:npisca 1.6s steps(2,jump-none) infinite alternate}
+@keyframes npisca{from{filter:brightness(.82) saturate(.85)}to{filter:brightness(1.22) saturate(1.25) drop-shadow(0 0 6px rgba(255,214,120,.45))}}
+/* galhos nos cantos do topo e lanterna balançando */
+.natal .ncan{display:block;position:absolute;top:0;z-index:3;width:clamp(110px,19vw,250px);aspect-ratio:640/652;pointer-events:none;background:url(img/natal/canto-esq.webp) 0 0/contain no-repeat}
+.natal .ncan.e{left:0}.natal .ncan.d{right:0;background-image:url(img/natal/canto-dir.webp);background-position:100% 0}
+.natal .nlan{display:block;position:absolute;top:0;right:clamp(150px,17vw,250px);z-index:3;width:74px;aspect-ratio:320/607;pointer-events:none;transform-origin:50% 0;background:url(img/natal/lanterna.webp) 0 0/contain no-repeat;animation:nbalanca 3.6s ease-in-out infinite alternate}
+@keyframes nbalanca{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
+/* brilhos em volta do título */
+.natal .nbri{display:block;position:absolute;width:30px;aspect-ratio:1;pointer-events:none;background:url(img/natal/brilho.webp) 50%/contain no-repeat;animation:nbrilha 2.2s ease-in-out infinite}
+.natal .nbri.b1{left:-18px;top:-16px}.natal .nbri.b2{right:-26px;top:-4px;width:22px;animation-delay:.7s;background-image:url(img/natal/brilho-p.webp)}.natal .nbri.b3{right:22%;bottom:-14px;width:18px;animation-delay:1.4s}
+@keyframes nbrilha{0%,100%{opacity:.25;transform:scale(.6) rotate(0)}50%{opacity:1;transform:scale(1) rotate(20deg)}}
+/* gorro no logo e no avatar do criador */
+.natal .logo{position:relative}
+.natal .logo::before{content:"";position:absolute;left:-9px;top:-17px;z-index:2;width:38px;aspect-ratio:320/229;background:url(img/natal/gorro.webp) 0 0/contain no-repeat;transform:rotate(-14deg);pointer-events:none}
+.natal .cria{position:relative}
+.natal .cria::before{content:"";position:absolute;left:8px;top:-12px;z-index:2;width:44px;aspect-ratio:320/229;background:url(img/natal/gorro.webp) 0 0/contain no-repeat;transform:rotate(-14deg);pointer-events:none}
+/* cartão do evento: festão com laço, sinos e presente */
+.natal .nat{overflow:visible;margin-top:46px}
+.natal .nat::after{content:"";position:absolute;left:50%;top:-34px;width:min(560px,88%);aspect-ratio:900/199;transform:translateX(-50%);background:url(img/natal/festao-laco.webp) 50% 0/contain no-repeat;pointer-events:none;z-index:2}
+.natal .nat .ntx{position:relative}
+.natal .nat .ntx::after{content:"";position:absolute;left:-46px;bottom:-40px;width:64px;aspect-ratio:291/300;background:url(img/natal/presente.webp) 0 0/contain no-repeat;transform:rotate(-8deg);pointer-events:none}
+/* neve com pingentes no aviso e nos códigos */
+.natal .hnow>*{position:relative}
+.natal .hnow>*::after{content:"";position:absolute;left:6px;right:6px;top:-10px;height:30px;background:url(img/natal/gelo.webp) 0 0/auto 30px repeat-x;pointer-events:none;z-index:1}
+/* guilda: festão de azevinho e biscoito */
+.natal .gld{overflow:visible;position:relative;margin-top:40px}
+.natal .gld .gph{border-radius:inherit}
+.natal .gld::before{content:"";position:absolute;left:50%;top:-26px;width:min(460px,80%);aspect-ratio:900/137;transform:translateX(-50%);background:url(img/natal/festao-azev.webp) 50% 0/contain no-repeat;pointer-events:none;z-index:2}
+.natal .gld::after{content:"";position:absolute;right:-14px;bottom:-22px;width:58px;aspect-ratio:176/220;background:url(img/natal/biscoito.webp) 0 0/contain no-repeat;transform:rotate(12deg);pointer-events:none;z-index:2}
+/* andares: gelo no topo de cada cartão e guirlanda sob o título */
+.natal .hfa::before{content:"";position:absolute;left:0;right:0;top:-4px;height:42px;z-index:1;background:url(img/natal/gelo.webp) 0 0/auto 42px repeat-x;pointer-events:none}
+.natal .hhd{padding-bottom:26px;background:url(img/natal/guirlanda-neve.webp) 0 100%/auto 26px repeat-x}
+/* grupos (Mundo, Itens...): azevinho no título, guirlanda embaixo e um enfeite solto em cada */
+.natal .hdir .hg{position:relative}
+.natal .hdir .hg h2{border-bottom:0;padding-bottom:24px;background:url(img/natal/guirlanda-sinos.webp) 0 100%/auto 24px repeat-x}
+.natal .hdir .hg h2::before{display:block;content:"";width:30px;height:30px;transform:none;background:url(img/natal/azevinho.webp) 50%/contain no-repeat}
+.natal .hdir .hg::after{content:"";position:absolute;top:-8px;right:4px;width:46px;aspect-ratio:1;background:50% 0/contain no-repeat;pointer-events:none;transform:rotate(8deg)}
+.natal .hdir .hg:nth-child(1)::after{background-image:url(img/natal/cacho.webp);width:44px;aspect-ratio:300/378;transform:none}
+.natal .hdir .hg:nth-child(2)::after{background-image:url(img/natal/bengala.webp);width:30px;aspect-ratio:121/260}
+.natal .hdir .hg:nth-child(3)::after{background-image:url(img/natal/meia.webp);width:36px;aspect-ratio:164/300}
+.natal .hdir .hg:nth-child(4)::after{background-image:url(img/natal/globo.webp);aspect-ratio:231/300;transform:none}
+.natal .hdir .hg:nth-child(5)::after{background-image:url(img/natal/sinos.webp);width:52px;aspect-ratio:300/281;transform:none}
+.natal .hdir .hg:nth-child(6)::after{background-image:url(img/natal/bolas.webp);width:36px;aspect-ratio:168/320;transform:none}
+/* rodapé */
+.natal footer{position:relative;padding-top:40px;background:url(img/natal/guirlanda-neve.webp) 50% 0/auto 34px repeat-x}
+@media(max-width:700px){.natal .nlan{display:none}.natal .nluz{height:44px;background-size:auto 44px}.natal .nat .ntx::after{display:none}.natal .gld::after{right:-4px;width:44px}}
 </style>
 <script>
 /* tema de Natal: de agora até 6 de janeiro; o botão no rodapé desliga e liga */
@@ -812,9 +862,10 @@ a{color:var(--acck)}
   <div class="lm" id="langm" role="menu"><button type="button" role="menuitemradio" data-l="en"><b>EN</b>English</button><button type="button" role="menuitemradio" data-l="pt"><b>PT</b>Português</button><button type="button" role="menuitemradio" data-l="es"><b>ES</b>Español</button></div></div>
  <a id="ctb" href="#conta"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c.6-4.5 4-7 8-7s7.4 2.5 8 7"/></svg><span>Entrar</span></a>
  <button class="x" id="up" type="button" aria-label="Voltar ao topo"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
-</div></div>
+</div><i class="nluz" aria-hidden="true"></i></div>
 
 <header class="hero" id="topo">
+ <i class="ncan e" aria-hidden="true"></i><i class="ncan d" aria-hidden="true"></i><i class="nlan" aria-hidden="true"></i>
  <svg class="scene" id="scene" viewBox="0 -120 1200 720" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
  <svg class="scene cl" id="sceneC" viewBox="0 -120 1200 720" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
  <svg class="scene" id="sceneF" viewBox="0 -120 1200 720" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
@@ -825,7 +876,7 @@ a{color:var(--acck)}
   </div>
   <div class="title">
    <span class="tag">Fan wiki · não oficial</span> <a class="hcr" href="https://discord.gg/WX8FktBaAZ" target="_blank" rel="noopener"><span>Wiki criada por</span> <b data-noi18n>glzyzy</b></a>
-   <div class="h1w"><span class="glow" aria-hidden="true">LINK START!</span><h1>LINK START!</h1></div>
+   <div class="h1w"><i class="nbri b1" aria-hidden="true"></i><i class="nbri b2" aria-hidden="true"></i><i class="nbri b3" aria-hidden="true"></i><span class="glow" aria-hidden="true">LINK START!</span><h1>LINK START!</h1></div>
    <p>Guia feito por fãs do RPG de mundo aberto do Roblox: suba os andares, domine as Sword Skills e não perca suas três vidas.</p>
    <div class="cdw" id="cdw" role="timer" hidden>
     <div id="cdon"><small>Lançamento completo em</small>
